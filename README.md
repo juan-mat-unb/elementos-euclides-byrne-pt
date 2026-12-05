@@ -7,7 +7,7 @@
   de Sergey Slyusarev.
 - **Edição original**: Oliver Byrne, *The First Six Books of the Elements of Euclid* (1847).
 - **Tradução para o português**: Juan Aguiar dos Santos, 2026. Traduzido a partir do texto inglês de
-  Oliver Byrne, *The First Six Books of the Elements of Euclid* (1847)
+  Oliver Byrne, *The First Six Books of the Elements of Euclid* (1847), disponível em : https://archive.org/details/firstsixbooksofe00byrn
 
 ## Licença
 
