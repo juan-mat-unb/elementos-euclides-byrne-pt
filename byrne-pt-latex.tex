@@ -1,0 +1,230 @@
+\documentclass[booklanguage=brazilian]{byrnebook}
+%\usepackage{lua-visual-debug}
+\usepackage[fontsize=10pt]{fontsize}
+\usepackage{needspace}
+
+\definecolor{fundoCreme}{HTML}{FFFDD0}
+%\pagecolor{fundoCreme}
+
+
+\begin{document}
+
+\newgeometry{left=3cm,right=3cm,bottom=3cm,top=3cm}
+
+\thispagestyle{empty}
+
+\begin{center}
+
+\Large \uppercase{Os primeiros seis livros de}
+
+\LARGE \uppercase{Os Elementos de Euclides}
+
+\vskip 0.5\baselineskip
+
+\normalsize \uppercase{Nos quais diagramas e símbolos coloridos são usados em vez de letras para maior facilidade dos estudantes}
+
+\vskip 0.75\baselineskip
+
+\Large \uppercase{Por Oliver Byrne}
+
+%{\uppercase{SURVEYOR OF HER MAJESTY'S SETTLEMENTS IN THE FALKLAND ISLANDS AND AUTHOR OF NUMEROUS MATHEMATICAL WORKS}}
+
+\defineNewPicture{
+textLabels := false;
+scaleFactor := 7/6;
+angleScale := 4/3;
+pair A, B, C, D, E, F, G, H, I, J, K, L, M, d[];
+A := (0, 0);
+B := A shifted (-7/10u, -8/7u);
+C = whatever[A, A shifted ((A-B) rotated 90)] = whatever[B, B shifted dir(0)];
+d1 := (B-A) rotated -90;
+D := A shifted d1;
+E := B shifted d1;
+d2 := (A-C) rotated -90;
+F := C shifted d2;
+G := A shifted d2;
+d3 := (C-B) rotated -90;
+H := B shifted d3;
+I := C shifted d3;
+J = whatever[A, A shifted dir(90)];
+J = whatever[B, C];
+K = whatever[A, A shifted dir(90)];
+K = whatever[H, I];
+L = whatever[B, F];
+L = whatever[A, C];
+M = whatever[A, I];
+M = whatever[B, C];
+draw byPolygon(A,B,E,D)(byblack);
+draw byPolygon(L,A,G,F)(byred);
+draw byPolygon(C,L,F)(byred);
+draw byPolygon(J,M,I,K)(byyellow);
+draw byPolygon (M,C,I)(byyellow);
+draw byPolygon(B,J,K,H)(byblue);
+byAngleDefine(F, C, A, byyellow, SOLID_SECTOR);
+byAngleDefine(B, C, I, byblue, SOLID_SECTOR);
+byAngleDefine(A, C, B, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLineFull(A, K, byred, 1, 0)(I, I, 1, 1, -1);
+draw byLineFull(B, F, byblack, 0, 0)(G, G, 1, 1, -1);
+draw byLineFull(A, I, byblack, 0, 0)(K, K, 1, 1, 1);
+byLineDefine(C, F, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, I, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CF,CI);
+byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(AB,BC,CA);
+byLineDefine.CAb(C, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (M, M, 1, 0, -1) (CAb);
+byLineDefine.AMb(A, M, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (C, C, 0, 1, -1) (AMb);
+byLineDefine.BCb(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (L, L, 0, 1, -1) (BCb);
+byLineDefine.BLb(L, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (C, C, 1, 0, -1) (BLb);
+draw byLabelsOnPolygon(B, E, D, A, G, F, C, I, K, H)(ALL_LABELS, -1);
+draw byLabelsOnPolygon(A, J, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+}
+
+\vfill\vfill
+
+~\hfill\drawCurrentPicture\hfill~
+
+\vfill\vfill\vfill
+
+\vskip 0.75\baselineskip
+
+\small{Esta versão de Os primeiros seis livros dos Elementos de Euclides, de Oliver Byrne, foi produzida por Sergey Slyusarev e é distribuída sob a licença CC-BY-SA 4.0. A tradução para o português é obra separada de seu respectivo tradutor e mantém as licenças originais da obra.}
+
+\newpage
+\thispagestyle{empty}
+
+
+\vskip -\baselineskip
+
+\normalsize
+\end{center}
+\pagebreak
+
+
+\thispagestyle{empty}
+
+\begin{center}
+
+\Large \uppercase{Os primeiros seis livros de}
+
+\LARGE \uppercase{Os Elementos de Euclides}
+
+\vskip 0.5\baselineskip
+
+\large \uppercase{Por Oliver Byrne}
+
+\vskip 1.5\baselineskip
+
+\vfill\vfill
+
+\vfill
+
+\normalsize
+
+\textbf{\uppercase{Licenças}}
+
+\vskip 0.5\baselineskip
+
+\begin{tabular}{@{}r@{\hskip 1em}l@{}}
+Texto do livro  & CC-BY-SA 4.0 \\
+Código-fonte    & GPLv3 ou posterior \\
+\end{tabular}
+
+\vskip 1.5\baselineskip
+
+\textbf{\uppercase{Tradução}}
+
+\vskip 0.5\baselineskip
+
+\begin{tabular}{@{}r@{\hskip 1em}l@{}}
+Idioma            & Português (Brasil) \\
+Título            & Os Primeiros Seis Livros dos Elementos de Euclides \\
+Tradução          & Juan Aguiar dos Santos \\
+Ano               & 2026 \\
+Licença           & CC-BY-SA 4.0 \\
+\end{tabular}
+
+
+\begin{tabular}{@{}r@{\hskip 1em}l@{}}
+Currículo Lattes  & \href{http://lattes.cnpq.br/4032275856525466}{lattes.cnpq.br/4032275856525466} \\
+E-mail            & \href{mailto:juan.matematica.unb@gmail.com}{juan.matematica.unb@gmail.com} \\
+\end{tabular}
+
+\vskip 1\baselineskip
+
+\vfill\vfill
+
+\large \href{https://github.com/jemmybutton}{github.com/jemmybutton}
+\vskip 0.25\baselineskip
+
+\Large 2026 ed.\,0.9-latex-alpha
+\vskip \baselineskip
+
+\ccbysa
+\vskip 0.25\baselineskip
+
+\small Esta versão de Os primeiros seis livros dos Elementos de Euclides, de Oliver Byrne, foi produzida por Sergey Slyusarev e é distribuída sob a licença CC-BY-SA 4.0. A tradução indicada acima é de responsabilidade de seu respectivo autor e mantém as licenças originais da obra.
+
+\newpage
+\thispagestyle{empty}
+
+\vskip -\baselineskip
+
+\normalsize
+\end{center}
+\pagebreak
+
+
+\restoregeometry
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{introdução.tex}
+
+\newpage
+
+ \tableofcontents
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Livro_1.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Livro_2.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Livro_3.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Livro_4.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Livro_5.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Livro_6.tex}
+
+\clearpage
+\thispagestyle{empty}   % sem número nem cabeçalho (fancyhdr)
+\null                   % conteúdo invisível que "ocupa" a página
+\newpage
+
+\end{document}

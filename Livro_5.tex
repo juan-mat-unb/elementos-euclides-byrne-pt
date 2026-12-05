@@ -1,0 +1,2115 @@
+\part{Livro V}
+
+\chapter*{Definições}
+
+\startdefinition[1]{}\bylabel{def:V.I} 
+A menor grandeza diz-se ser uma parte alíquota ou submúltipla de uma maior grandeza, quando a menor mede a maior; isto é, quando a menor está contida um certo número de vezes exatamente na maior.
+
+\startdefinition[2]{}\bylabel{def:V.II} 
+A maior grandeza diz-se ser um múltiplo de uma menor, quando a maior é medida pela menor; isto é, quando a maior contém a menor um certo número de vezes exatamente.
+
+\startdefinition[3]{}\bylabel{def:V.III} 
+Razão é a relação que uma quantidade tem para com outra da mesma espécie, com respeito à grandeza.
+
+\startdefinition[4]{}\bylabel{def:V.IV} 
+Diz-se que grandezas têm uma razão entre si, quando são da mesma espécie; e aquela que não é a maior pode ser multiplicada de modo a exceder a outra.
+
+\vskip \baselineskip
+
+\begin{center}
+\emph{As outras definições serão dadas ao longo do Livro onde o seu auxílio for primeiramente requerido.}
+\end{center}
+
+\chapter*{Axiomas}
+
+\startaxiom{}\bylabel{ax:V.I}
+Equimúltiplos ou equissubmúltiplos da mesma grandeza, ou de grandezas iguais, são iguais.
+
+\begin{center}
+$
+\begin{aligned}
+	\mbox{Se } A &= B \mbox{, então}\\
+	\mbox{o dobro de } A &= \mbox{o dobro de } B \mbox{,}\\
+	\mbox{isto é, }2A &= 2B \mbox{;}\\
+	3A &= 3B \mbox{;}\\
+	4A &= 4B \mbox{;}\\
+	\mbox{etc.} & \mbox{ etc.}\\
+	\mbox{e } \frac{1}{2} \mbox{ de } A &= \frac{1}{2} \mbox{ de } B \mbox{;}\\
+	\frac{1}{3} \mbox{ de } A &= \frac{1}{3} \mbox{ de } B \mbox{;}\\
+	\frac{1}{4} \mbox{ de } A &= \frac{1}{4} \mbox{ de } B \mbox{;}\\
+	\mbox{etc. } & \mbox{ etc.}\\
+\end{aligned}
+$
+\end{center}
+
+\startaxiom{}\bylabel{ax:V.II}
+Um múltiplo de uma grandeza maior é maior que o mesmo múltiplo de uma menor.
+
+\begin{center}
+$\begin{aligned}
+	\mbox{Seja } A &> B \mbox{,} \\
+	\mbox{ então } 2A &> 2B \mbox{;}\\
+	3A&> 3B \mbox{;} \\
+	4A &> 4B \mbox{;}\\
+	\mbox{etc. } &\mbox{etc.} \\
+\end{aligned}$
+\end{center}
+
+\startaxiom{}\bylabel{ax:V.III}
+Aquela grandeza, da qual um múltiplo é maior que o mesmo múltiplo de outra, é maior que a outra.
+
+\begin{center}
+$\begin{aligned}
+\mbox{Seja } 2A &> 2B \mbox{,}\\
+\mbox{então } A &> B \mbox{;}\\
+\mbox{ou, seja } 3A &> 3B \mbox{,}\\
+\mbox{então } A &> B \mbox{;}\\
+\mbox{ou, seja } mA &> mB  \mbox{,}\\
+\mbox{então } A &> B \mbox{.}\\
+\end{aligned}$
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. I. Teor.}\bylabel{prop:V.I}
+\defineNewPicture{
+magnitudeScale := 7/6;
+byMagnitudeSymbolDefine.ab("semicircleUp", byred, 1);
+byMagnitudeSymbolDefine.cd("wedgeDown", byyellow, 0);
+byMagnitudeSymbolDefine.ef("sectorDown", byblue, 1);
+byMagnitudeDefine.A(0, false)(5)(ab);
+byMagnitudeDefine.B(0, false)(1)(ab);
+byMagnitudeDefine.C(0, false)(5)(cd);
+byMagnitudeDefine.D(0, false)(1)(cd);
+byMagnitudeDefine.E(0, false)(5)(ef);
+byMagnitudeDefine.F(0, false)(1)(ef);
+}
+\problem{S}{e}{ qualquer número de grandezas forem equimúltiplos de tantas outras, cada uma de cada uma: qualquer que seja o múltiplo que qualquer uma das primeiras é da sua parte, o mesmo múltiplo serão as primeiras grandezas tomadas juntas de todas as outras tomadas juntas.}
+
+\begin{center}
+Seja \drawMagnitude{A} o mesmo múltiplo de \drawMagnitude{B},\\
+que \drawMagnitude{C} é de \drawMagnitude{D},\\
+que \drawMagnitude{E} é de \drawMagnitude{F}.\\
+
+Então é evidente que\\
+$\left.\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{A}}
+\nointerlineskip\hbox{\drawMagnitude{C}}
+\nointerlineskip\hbox{\drawMagnitude{E}}
+}\right\}$
+é o mesmo múltiplo de
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{B}}
+\nointerlineskip\hbox{\drawMagnitude{D}}
+\nointerlineskip\hbox{\drawMagnitude{F}}
+}\right.$\\
+que aquele que \drawMagnitude{A} é de \drawMagnitude{B};
+
+porque há tantas grandezas\\
+em
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{A}}
+\nointerlineskip\hbox{\drawMagnitude{C}}
+\nointerlineskip\hbox{\drawMagnitude{E}}
+}\right\}
+=
+\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{B}}
+\nointerlineskip\hbox{\drawMagnitude{D}}
+\nointerlineskip\hbox{\drawMagnitude{F}}
+}\right.$\\
+quantas há em $\drawMagnitude{A} = \drawMagnitude{B}$.
+\end{center}
+
+A mesma demonstração vale em qualquer número de grandezas, o que aqui foi aplicado a três.
+
+$\therefore$ Se qualquer número de grandezas, etc.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. II. Teor.}\bylabel{prop:V.II}
+\defineNewPicture{
+magnitudeScale := 7/6;
+byMagnitudeSymbolDefine.ab("circle", byyellow, 0);
+byMagnitudeSymbolDefine.cd("sectorUp", byred, 1);
+byMagnitudeSymbolDefine.e("circle", byblue, 0);
+byMagnitudeSymbolDefine.f("sectorUp", byblack, 1);
+byMagnitudeDefine.A(0, false)(3)(ab);
+byMagnitudeDefine.B(0, false)(1)(ab);
+byMagnitudeDefine.C(0, false)(3)(cd);
+byMagnitudeDefine.D(0, false)(1)(cd);
+byMagnitudeDefine.E(0, false)(4)(e);
+byMagnitudeDefine.F(0, false)(4)(f);
+}
+\problem{S}{e}{ a primeira grandeza for o mesmo múltiplo da segunda que a terceira é da quarta, e a quinta o mesmo múltiplo da segunda que a sexta é da quarta, então serão a primeira, juntamente com a quinta, o mesmo múltiplo da segunda que a terceira, juntamente com a sexta, é da quarta.}
+
+Seja \drawMagnitude{A}, a primeira, o mesmo múltiplo de \drawMagnitude{B}, a segunda, que \drawMagnitude{C}, a terceira, é de \drawMagnitude{D}, a quarta; e seja \drawMagnitude{E}, a quinta, o mesmo múltiplo de \drawMagnitude{B}, a segunda, que \drawMagnitude{F}, a sexta, é de \drawMagnitude{D}, a quarta.
+
+Então é evidente, que
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{A}}
+\nointerlineskip\hbox{\drawMagnitude{E}}
+}\right\}$,
+a primeira e a quinta juntas, é o mesmo múltiplo de \drawMagnitude{B}, a segunda, que
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{C}}
+\nointerlineskip\hbox{\drawMagnitude{F}}
+}\right\}$,
+a terceira e a sexta juntas, é do mesmo múltiplo de \drawMagnitude{D}, a quarta; porque há tantas grandezas em
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{A}}
+\nointerlineskip\hbox{\drawMagnitude{E}}
+}\right\} = \drawMagnitude{B}$
+quantas há em
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawMagnitude{C}}
+\nointerlineskip\hbox{\drawMagnitude{F}}
+}\right\} =\drawMagnitude{D}$.
+
+$\therefore$ Se a primeira grandeza, etc.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. III. Teor.}\bylabel{prop:V.III}
+\defineNewPicture{
+magnitudeScale := 8/6;
+byMagnitudeSymbolDefine.a("square", byyellow, 0);
+byMagnitudeSymbolDefine.be("square", byred, 0);
+byMagnitudeSymbolDefine.c("rhombus", byblack, 0);
+byMagnitudeSymbolDefine.df("rhombus", byblue, 0);
+byMagnitudeDefine.A(0, false)(1, 2, 1)(a);
+byMagnitudeDefine.B(0, false)(1)(be);
+byMagnitudeDefine.C(0, false)(2, 2)(c);
+byMagnitudeDefine.D(0, false)(1)(df);
+byMagnitudeDefine.E(0, false)(4, 4, 4, 4)(be);
+byMagnitudeDefine.F(0, false)(4, 4, 4, 4)(df);
+}
+\problem{S}{e}{ a primeira de quatro grandezas for o mesmo múltiplo da segunda que a terceira é da quarta, e se forem tomados quaisquer equimúltiplos da primeira e da terceira, esses serão equimúltiplos; um da segunda, e o outro da quarta.}
+
+\begin{center}
+Seja $\left\{\drawMagnitude{A}\right\}$ o mesmo múltiplo de \drawMagnitude{B}\\
+que $\left\{\drawMagnitude{C}\right\}$ é de \drawMagnitude{D};\\
+tome-se $\left\{\drawMagnitude{E}\right\}$ o mesmo múltiplo de $\left\{\drawMagnitude{A}\right.$,\\
+que $\left\{\drawMagnitude{F}\right\}$ é de $\left\{\drawMagnitude{C}\right.$.
+
+Então é evidente,\\
+que $\left\{\drawMagnitude{E}\right\}$ é o mesmo múltiplo de \drawMagnitude{B}\\
+que $\left\{\drawMagnitude{F}\right\}$ é de \drawMagnitude{D};\\
+$\because \left\{\drawMagnitude{E}\right\}$ contém $\left\{\drawMagnitude{A}\right\}$ contém \drawMagnitude{B} \\
+tantas vezes quantas \\
+$\left.\drawMagnitude{F}\right\}$ contém $\left\{\drawMagnitude{C}\right\}$ contém \drawMagnitude{D}.\\
+
+O mesmo raciocínio é aplicável em todos os casos.
+
+$\therefore$ Se a primeira de quatro, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\startdefinition{Definição V.}\bylabel{def:V.V} %ownnumber=5
+\defineNewPicture{
+byMagnitudeSymbolDefine.a("circle", byred, 0);
+byMagnitudeSymbolDefine.b("square", byyellow, 0);
+byMagnitudeSymbolDefine.c("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.d("wedgeDown", byblack, 0);
+byMagnitudeDefine.A(0, false)(1)(a);
+byMagnitudeDefine.B(0, false)(1)(b);
+byMagnitudeDefine.C(0, false)(1)(c);
+byMagnitudeDefine.D(0, false)(1)(d);
+byMagnitudeDefine.Am(1, false)(2, 3, 4, 5, 6)(a);
+byMagnitudeDefine.Bm(1, false)(2, 3, 4, 5, 6)(b);
+byMagnitudeDefine.Cm(1, false)(2, 3, 4, 5, 6)(c);
+byMagnitudeDefine.Dm(1, false)(2, 3, 4, 5, 6)(d);
+}
+
+Quatro grandezas, \drawMagnitude{A}, \drawMagnitude{B}, \drawMagnitude{C}, \drawMagnitude{D}, dizem-se ser proporcionais quando todo equimúltiplo da primeira e da terceira for tomado, e todo equimúltiplo da segunda e da quarta, como,
+
+\sepSpace
+
+\vbox{\hfill\hbox{
+\vbox{\hbox{da primeira}\hbox{\drawMagnitude{Am}}\hbox{etc.}}
+\vbox{\hbox{da terceira}\hbox{\drawMagnitude{Cm}}\hbox{etc.}}
+}\hfill\ }
+
+\sepSpace
+
+\vbox{\hfill\hbox{
+\vbox{\hbox{da segunda}\hbox{\drawMagnitude{Bm}}\hbox{etc.}}
+\vbox{\hbox{da quarta}\hbox{\drawMagnitude{Dm}}\hbox{etc.}}
+}\hfill\ }
+
+\sepSpace
+
+Então tomando cada par de equimúltiplos da primeira e da terceira, e cada par de equimúltiplos da segunda e da quarta,
+
+\begin{center}
+Se
+$\left\{\vcenter{
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Am} >, = \mbox{ou} < \drawMagnitude[middle][1]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Am} >, = \mbox{ou} < \drawMagnitude[middle][2]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Am} >, = \mbox{ou} < \drawMagnitude[middle][3]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Am} >, = \mbox{ou} < \drawMagnitude[middle][4]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Am} >, = \mbox{ou} < \drawMagnitude[middle][5]{Bm}$}
+}\right.$
+
+$\vcenter{\hbox{então}\hbox{será}}\left\{\vcenter{
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][1]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][2]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][3]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][4]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][1]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][5]{Dm}$}
+}\right.$
+\end{center}
+
+Isto é, se o dobro da primeira for maior, igual, ou menor que o dobro da segunda, o dobro da terceira será maior, igual, ou menor que o dobro da quarta; ou, se o dobro da primeira for maior, igual, ou menor que três vezes a segunda, o dobro da terceira será maior, igual, ou menor que três vezes a quarta, e assim por diante, como acima se expressou.
+
+\begin{center}
+Se
+$\left\{\vcenter{
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Am} >, = \mbox{ou} < \drawMagnitude[middle][1]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Am} >, = \mbox{ou} < \drawMagnitude[middle][2]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Am} >, = \mbox{ou} < \drawMagnitude[middle][3]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Am} >, = \mbox{ou} < \drawMagnitude[middle][4]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Am} >, = \mbox{ou} < \drawMagnitude[middle][5]{Bm}$}
+}\right.$
+
+$\vcenter{\hbox{então}\hbox{será}}\left\{\vcenter{
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][1]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][2]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][3]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][4]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][2]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][5]{Dm}$}
+}\right.$
+\end{center}
+
+Em outros termos, se três vezes a primeira for maior, igual, ou menor que o dobro da segunda, três vezes a terceira será maior, igual, ou menor que o dobro da quarta; ou, se três vezes a primeira for maior, igual, ou menor que três vezes a segunda, então será três vezes a terceira maior, igual, ou menor que três vezes a quarta; ou se três vezes a primeira for maior, igual, ou menor que quatro vezes a segunda, então será três vezes a terceira maior, igual, ou menor que quatro vezes a quarta, e assim por diante. Novamente,
+
+\begin{center}
+Se
+$\left\{\vcenter{
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Am} >, = \mbox{ou} < \drawMagnitude[middle][1]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Am} >, = \mbox{ou} < \drawMagnitude[middle][2]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Am} >, = \mbox{ou} < \drawMagnitude[middle][3]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Am} >, = \mbox{ou} < \drawMagnitude[middle][4]{Bm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Am} >, = \mbox{ou} < \drawMagnitude[middle][5]{Bm}$}
+}\right.$
+
+$\vcenter{\hbox{então}\hbox{será}}\left\{\vcenter{
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][1]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][2]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][3]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][4]{Dm}$}
+\nointerlineskip\hbox{$\drawMagnitude[middle][3]{Cm} >, = \mbox{ou} < \drawMagnitude[middle][5]{Dm}$}
+}\right.$
+\end{center}
+
+E assim por diante, com quaisquer outros equimúltiplos das quatro grandezas, tomados da mesma maneira.
+
+\vskip \baselineskip
+
+Euclides expressa esta definição como se segue :—
+
+Diz-se que a primeira de quatro grandezas tem a mesma razão para a segunda, que a terceira tem para a quarta, quando sendo tomados quaisquer equimúltiplos da primeira e da terceira, e quaisquer equimúltiplos da segunda e da quarta; se o múltiplo da primeira for menor que o da segunda, e o múltiplo da terceira é também menor que o da quarta; ou, se o múltiplo da primeira for igual ao da segunda, o múltiplo da terceira é também igual ao da quarta; ou, se o múltiplo da primeira for maior que o da segunda, o múltiplo da terceira é também maior que o da quarta.
+
+No futuro expressaremos esta definição geralmente, assim:
+
+\begin{center}
+$\begin{aligned}
+	\mbox{Se }M \drawMagnitude{A} &>, = \mbox{ ou } < m \drawMagnitude{B} \mbox{,}\\
+	\mbox{quando }M \drawMagnitude{C} &>, = \mbox{ ou } < m \drawMagnitude{D} \mbox{,}\\
+\end{aligned}$
+\end{center}
+
+Então inferimos que \drawMagnitude{A}, a primeira, tem a mesma razão para \drawMagnitude{B}, a segunda, que \drawMagnitude{C}, a terceira, tem para \drawMagnitude{D}, a quarta; expresso nas demonstrações seguintes assim:
+
+\begin{center}
+$\begin{aligned}
+\drawMagnitude{A} : \drawMagnitude{B} & :: \drawMagnitude{C} : \drawMagnitude{D} \mbox{;} \\
+\mbox{ou assim, } \drawMagnitude{A} : \drawMagnitude{B} &= \drawMagnitude{C} : \drawMagnitude{D} \mbox{;} \\
+\mbox{ou assim, } \dfrac{\drawMagnitude{A}}{\drawMagnitude{B}} &= \dfrac{\drawMagnitude{C}}{\drawMagnitude{D}} \mbox{:} \\
+\end{aligned}$
+
+e lê-se, \\
+\enquote{assim como \drawMagnitude{A} está para \drawMagnitude{B}, assim está \drawMagnitude{C} para \drawMagnitude{D}.}
+
+E se $\drawMagnitude{A} : \drawMagnitude{B} :: \drawMagnitude{C} : \drawMagnitude{D}$ inferiremos se \\
+$M \drawMagnitude{A} >, = \mbox{ ou } < m \drawMagnitude{B}$, então será \\
+$M \drawMagnitude{C} >, = \mbox{ ou } < m \drawMagnitude{D}$.
+\end{center}
+
+Isto é, se a primeira estiver para a segunda, assim como a terceira está para a quarta; então se $M$ vezes a primeira for maior que, igual a, ou menor que $m$ vezes a segunda, então será $M$ vezes a terceira maior que, igual a, ou menor que $m$ vezes a quarta, no qual $M$ e $m$ não devem ser considerados múltiplos particulares, mas todo par de múltiplos qualquer que seja; nem devem marcas tais como \drawMagnitude{A}, \drawMagnitude{D}, \drawMagnitude{B}, etc.\ ser consideradas mais do que representantes de grandezas geométricas.
+
+O estudante deve compreender cabalmente esta definição antes de prosseguir adiante.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. IV. Teor.}\bylabel{prop:V.IV}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("circle", byyellow, 0);
+byMagnitudeSymbolDefine.II("square", byblack, 0);
+byMagnitudeSymbolDefine.III("rhombus", byred, 0);
+byMagnitudeSymbolDefine.IV("wedgeDown", byblue, 0);
+}
+\problem{S}{e}{ a primeira de quatro grandezas tiver a mesma razão para a segunda que a terceira tem para a quarta, então quaisquer equimúltiplos da primeira e da terceira terão a mesma razão para quaisquer equimúltiplos da segunda e da quarta; a saber, o equimúltiplo da primeira terá a mesma razão para o da segunda, que o equimúltiplo da terceira tem para o da quarta.}
+
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$, então $3\drawMagnitude{I} : 2\drawMagnitude{II} :: 3\drawMagnitude{III} : 2\drawMagnitude{IV}$, todo equimúltiplo de $3\drawMagnitude{I}$ e $3\drawMagnitude{III}$ são equimúltiplos de \drawMagnitude{I} e \drawMagnitude{III}, e todo equimúltiplo de $2\drawMagnitude{II}$ e $2\drawMagnitude{IV}$, são equimúltiplos de \drawMagnitude{II} e \drawMagnitude{IV} \byref{prop:V.III}
+
+Isto é, $M$ vezes $3\drawMagnitude{I}$ e $M$ vezes $3\drawMagnitude{III}$ são equimúltiplos de \drawMagnitude{I} e \drawMagnitude{III}, e $m$ vezes $2\drawMagnitude{II}$ e $m 2\drawMagnitude{IV}$ são equimúltiplos de $2\drawMagnitude{II}$ e $2\drawMagnitude{IV}$; mas $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$ \byref{\hypref}; $\therefore$ se $M 3\drawMagnitude{I} <, =, \mbox{ ou } > m 2 \drawMagnitude{II}$, então $M 3\drawMagnitude{III} <, =, \mbox{ ou } > m 2 \drawMagnitude{IV}$ \byref{def:V.V} e portanto $3\drawMagnitude{I} : 2\drawMagnitude{II} :: 3\drawMagnitude{III} : 2\drawMagnitude{IV}$ \byref{def:V.V}
+
+O mesmo raciocínio mantém-se válido se algum outro equimúltiplo da primeira e da terceira for tomado, algum outro equimúltiplo da segunda e da quarta.
+
+$\therefore$ Se as primeiras quatro grandezas, etc.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. V. Teor.}\bylabel{prop:V.V}
+\defineNewPicture{
+byMagnitudeSymbolDefine.a("sectorDown", byblue, 1);
+byMagnitudeSymbolDefine.b("semicircleDown", byyellow, 1);
+byMagnitudeSymbolDefine.c("miniTriangleUp", byblack, 0);
+byMagnitudeSymbolDefine.d("miniSquare", byred, 0);
+byMagnitudeDefine.I(0, false)(1, 2, 1)(a, a, b);
+byMagnitudeDefine.II(0, false)(1, 1)(c, d);
+}
+\problem{S}{e}{ uma grandeza for o mesmo múltiplo de outra, que uma grandeza tirada da primeira é de uma grandeza tirada da outra, o resto será o mesmo múltiplo do resto, que o todo é do todo.}
+
+\begin{center}
+Seja $\drawMagnitude{I} = M' \drawMagnitude{II}$\\
+e $\drawMagnitude[middle][3]{I} = M' \drawMagnitude[middle][2]{II}$,
+
+$\therefore \drawMagnitude{I} - \drawMagnitude[middle][3]{I} = M' \drawMagnitude{II} - M' \drawMagnitude[middle][2]{II}$, % two times \mbox{ minus }
+
+$\therefore \drawMagnitude[middle][-3]{I} = M' (\drawMagnitude{II} - \drawMagnitude[middle][2]{II})$,\\ %\mbox{ minus }
+e $\therefore \drawMagnitude[middle][-3]{I} = M' \drawMagnitude[middle][-2]{II}$.
+
+$\therefore$ Se uma grandeza, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. VI. Teor.}\bylabel{prop:V.VI}
+\defineNewPicture{
+byMagnitudeSymbolDefine.a("sectorDown", byyellow, 1);
+byMagnitudeSymbolDefine.b("miniSquare", byred, 0);
+byMagnitudeSymbolDefine.c("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.d("miniTriangleUp", byblue, 0);
+byMagnitudeDefine.I(0, false)(1, 2, 1)(a);
+byMagnitudeDefine.II(0, false)(1)(b);
+byMagnitudeDefine.III(0, false)(2)(c);
+byMagnitudeDefine.IV(0, false)(1)(d);
+}
+\problem{S}{e}{ duas grandezas forem equimúltiplos de duas outras, e se equimúltiplos destas forem tirados das duas primeiras, os restos são ou iguais a estas outras, ou equimúltiplos delas.}
+
+\begin{center}
+Sejam $\drawMagnitude{I} = M'\drawMagnitude{II}$; e $\drawMagnitude{III} = M'\drawMagnitude{IV}$
+
+então $\drawMagnitude{I} - m'\drawMagnitude{II} = M'\drawMagnitude{II} -m'\drawMagnitude{II} = (M' - m') \drawMagnitude{II}$\\ % three times \mbox{ minus }
+e $\drawMagnitude{III} - m'\drawMagnitude{IV} = M'\drawMagnitude{IV} - m'\drawMagnitude{IV} = (M' - m') \drawMagnitude{IV}$. %three times \mbox{ minus }
+
+Daí, $(M' - m') \drawMagnitude{II}$ e $(M' - m') \drawMagnitude{IV}$ são equimúltiplos de \drawMagnitude{II} e \drawMagnitude{IV}, e iguais a \drawMagnitude{II} e \drawMagnitude{IV}, quando $M' - m' = 1$. %three times \mbox{ minus }
+
+$\therefore$ Se duas grandezas forem equimúltiplos, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. A. Teor.}\bylabel{prop:V.A} % Proposition with letters
+\defineNewPicture{
+byMagnitudeSymbolDefine.a("circle", byred, 0);
+byMagnitudeSymbolDefine.b("square", byblack, 0);
+byMagnitudeSymbolDefine.c("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.d("rhombus", byyellow, 0);
+byMagnitudeDefine.I(0, false)(1)(a);
+byMagnitudeDefine.II(0, false)(1)(b);
+byMagnitudeDefine.III(0, false)(1)(c);
+byMagnitudeDefine.IV(0, false)(1)(d);
+byMagnitudeDefine.dI(0, false)(2)(a);
+byMagnitudeDefine.dII(0, false)(2)(b);
+byMagnitudeDefine.dIII(0, false)(2)(c);
+byMagnitudeDefine.dIV(0, false)(2)(d);
+}
+\problem{S}{e}{ a primeira das quatro grandezas tem a mesma razão para a segunda que a terceira tem para a quarta, então se a primeira for maior que a segunda, a terceira é também maior que a quarta; e se igual, igual; se menor, menor.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$; portanto, pela quinta definição, se $\drawMagnitude{dI} > \drawMagnitude{dII}$, então será $\drawMagnitude{dIII} > \drawMagnitude{dIV}$;
+
+mas se $\drawMagnitude{I} > \drawMagnitude{II}$, então $\drawMagnitude{dI} > \drawMagnitude{dII}$ e $\drawMagnitude{dIII} > \drawMagnitude{dIV}$,\\
+e $\therefore \drawMagnitude{III} > \drawMagnitude{IV}$.
+
+Similarmente, se $\drawMagnitude{I} =, \mbox{ ou } < \drawMagnitude{II}$, então será $\drawMagnitude{III} =, \mbox{ ou } < \drawMagnitude{IV}$.
+
+$\therefore$ Se a primeira de quatro, etc.
+\end{center}
+
+\startdefinition[14]{Definição XIV}\bylabel[invert.]{def:V.XIV}
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byblack}{B}}
+\def\varC{\textcolor{byblue}{C}}
+\def\varD{\textcolor{byyellow}{D}}
+Os geômetras fazem uso do termo técnico \enquote{Invertendo,} por inversão, quando há quatro proporcionais, e infere-se, que a segunda está para a primeira assim como a quarta para a terceira.
+
+Seja $\varA : \varB :: \varC : \varD$, então, por \enquote{invertendo} infere-se $\varB : \varA :: \varD : \varC$
+
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. B. Teor.}\bylabel{prop:V.B} % Proposition with letters
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byred, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+}
+\problem{S}{e}{ quatro grandezas são proporcionais, são proporcionais também quando tomadas inversamente.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$,\\
+então, inversamente, $\magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$.
+
+Se $M \magnitudeI < m \magnitudeII$, então $M \magnitudeIII < m \magnitudeIV$\\
+pela quinta definição.
+
+Seja $M \magnitudeI < m \magnitudeII$, isto é, $m \magnitudeII > M \magnitudeI$,\\
+$\therefore M \magnitudeIII < m \magnitudeIV$, ou, $m \magnitudeIV > M \magnitudeIII$;
+
+$\therefore$ se $m \magnitudeII > M \magnitudeI$, então será $m \magnitudeIV > M \magnitudeIII$.
+
+Da mesma maneira pode ser mostrado,\\
+que se $m \magnitudeII = \mbox{ ou } < M \magnitudeI$,\\
+então será $m \magnitudeIV =, \mbox{ ou } < M \magnitudeIII$;
+
+e portanto, pela quinta definição, inferimos\\
+que $\magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$.
+
+$\therefore$ Se quatro grandezas, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. C. Teor.},\bylabel{prop:V.C} % Proposition with letters
+\defineNewPicture{
+byMagnitudeSymbolDefine.i("square", byblue, 0);
+byMagnitudeDefine.I(0, false)(2, 2)(i);
+byMagnitudeSymbolDefine.II("circle", byblack, 0);
+byMagnitudeSymbolDefine.iii("rhombus", byyellow, 0);
+byMagnitudeDefine.III(0, false)(2, 2)(iii);
+byMagnitudeSymbolDefine.IV("wedgeUp", byred, 0);
+}
+\problem{S}{e}{ a primeira for o mesmo múltiplo da segunda, ou a mesma parte dela, que a terceira é da quarta; a primeira está para a segunda, assim como a terceira está para a quarta.}
+
+\begin{center}
+Seja \drawMagnitude{I}, a primeira, o mesmo múltiplo de \drawMagnitude{II}, a segunda, \\
+que \drawMagnitude{III}, a terceira, é de \drawMagnitude{IV}, a quarta.
+
+Então $\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$
+
+tomem-se $M \magnitudeI$, $m \magnitudeII$, $M \magnitudeIII$, $m \magnitudeIV$;
+
+porque \magnitudeI\ é o mesmo múltiplo de \magnitudeII \\
+que \magnitudeIII é de \magnitudeIV\ (segundo a hipótese);
+
+e $M \magnitudeI$ é tomado o mesmo múltiplo de \magnitudeI \\
+que $M \magnitudeIII$ é de \magnitudeIII,
+
+$\therefore$ (segundo a terceira proposição),\\
+$M \magnitudeI$ é o mesmo múltiplo de \magnitudeII \\
+que $M \magnitudeIII$ é de \magnitudeIV.
+
+Portanto, se $M \magnitudeI$ for de \magnitudeII\ um múltiplo maior que $m \magnitudeII$ é, \\
+então $M \magnitudeIII$ é um múltiplo maior de \magnitudeIV\ que $m \magnitudeIV$ é;
+
+isto é, se $M \magnitudeI$ for maior que $m \magnitudeII$, então $M \magnitudeIII$ será maior que $m \magnitudeIV$;
+
+da mesma maneira pode ser mostrado, se $M \magnitudeI$ for igual a $m \magnitudeII$, então $M \magnitudeIII$ será igual a $m \magnitudeIV$.
+
+E, geralmente, se $M \magnitudeI >, = \mbox{ ou } < m \magnitudeII$\\
+então $M \magnitudeIII \mbox{ será } >, = \mbox{ ou } < m \magnitudeIV$;
+
+$\therefore$ pela quinta definição,\\
+$\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$
+
+A seguir, seja \magnitudeII a mesma parte de \magnitudeI \\
+que \magnitudeIV\ é de \magnitudeIII.
+
+Neste caso também $\magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$.
+
+Pois, porque \magnitudeII\ é a mesma parte de \magnitudeI\ que \magnitudeIV\ é de \magnitudeIII,
+
+portanto \magnitudeI\ é o mesmo múltiplo de \magnitudeII \\
+que \magnitudeIII\ é de \magnitudeIV.
+
+Portanto, pelo caso precedente, \\
+$\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$;
+
+e $\therefore \magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$, \\
+pela proposição B.
+
+$\therefore$ Se a primeira for o mesmo múltiplo, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. D. Teor.}\bylabel{prop:V.D}
+\defineNewPicture{
+byMagnitudeSymbolDefine.i("circle", byyellow, 0);
+byMagnitudeSymbolDefine.ii("square", byblack, 0);
+byMagnitudeSymbolDefine.iii("rhombus", byred, 0);
+byMagnitudeSymbolDefine.iv("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.va("semicircleDown", byred, 1);
+byMagnitudeSymbolDefine.vb("semicircleUp", byred, 1);
+byMagnitudeSymbolDefine.via("sectorDown", byblack, 1);
+byMagnitudeSymbolDefine.vib("sectorUp", byblack, 1);
+byMagnitudeDefine.I(0, false)(1, 2)(i);
+byMagnitudeDefine.II(0, false)(1)(ii);
+byMagnitudeDefine.III(0, false)(2, 2)(iii);
+byMagnitudeDefine.IV(0, false)(1)(iv);
+byMagnitudeDefine.V(0, false)(1, 2)(va, vb);
+byMagnitudeDefine.VI(0, false)(2, 2)(via, vib);
+}
+\problem{S}{e}{ a primeira estiver para a segunda assim como a terceira para a quarta, e se a primeira for um múltiplo, ou uma parte da segunda; a terceira é o mesmo múltiplo, ou a mesma parte da quarta.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$;\\
+e primeiro, seja \magnitudeI\ um múltiplo de \magnitudeII;\\
+\magnitudeIII\ será o mesmo múltiplo de \magnitudeIV.
+
+%\unprotect
+%\ \hfill\vbox{\halign{\hfil # \hfil & \hfil # \hfil & \hfil # \hfil & \hfil # \hfil \\
+\begin{tabular}{c c c c}
+{\footnotesize Primeira} & {\footnotesize Segunda} & {\footnotesize Terceira} & {\footnotesize Quarta} \\
+\magnitudeI\ & \magnitudeII\ & \magnitudeIII\ & \magnitudeIV \\
+&\drawMagnitude{V}\ &\drawMagnitude{VI}\ & \\
+\end{tabular}
+%}}\hfill\
+%\protect
+
+Tome-se $\magnitudeV = \magnitudeI$.
+
+Qualquer que seja o múltiplo que \magnitudeI\ é de \magnitudeII\\
+tome-se \magnitudeVI\ o mesmo múltiplo de \magnitudeIV, \\
+então, $\because \magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$\\ %because
+e da segunda e da quarta, tomamos equimúltiplos,\\
+\magnitudeI\ e \magnitudeVI\ portanto \byref{prop:V.IV}\\
+ $\magnitudeI : \magnitudeV :: \magnitudeIII : \magnitudeVI$, mas \byref{\constref},\\
+ $\magnitudeI = \magnitudeV \therefore$ \byref{prop:V.A} $\magnitudeIII = \magnitudeVI$\\
+ e \magnitudeVI\ é o mesmo múltiplo de \magnitudeIV\\
+ que \magnitudeI\ é de \magnitudeII.
+
+ A seguir, seja $\magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$,\\
+ e também \magnitudeII\ uma parte de \magnitudeI;\\
+ então \magnitudeIV\ será a mesma parte de \magnitudeIII.
+
+Inversamente \byref{prop:V.B}, $\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$,\\ % improvement: in the original there was a reference to "B. 5." which doesn't make much sense
+mas \magnitudeII\ é uma parte de \magnitudeI;\\
+isto é, \magnitudeI\ é um múltiplo de \magnitudeII;\\
+$\therefore$ pelo caso precedente, \magnitudeIII\ é o mesmo múltiplo de \magnitudeIV\\
+isto é, \magnitudeIV\ é a mesma parte de \magnitudeIII\\
+que \magnitudeII\ é de \magnitudeI.
+
+$\therefore$ se a primeira estiver para a segunda, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. VII. Teor.}\bylabel{prop:V.VII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("circle", byred, 0);
+byMagnitudeSymbolDefine.II("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+}
+\problem{G}{randezas}{ iguais têm a mesma razão para a mesma grandeza, e a mesma tem a mesma razão para grandezas iguais.}
+
+\begin{center}
+Seja $\drawMagnitude{I} = \drawMagnitude{II}$ e \drawMagnitude{III} qualquer outra grandeza;\\
+então $\magnitudeI : \magnitudeIII = \magnitudeII : \magnitudeIII$ e $\magnitudeIII : \magnitudeI = \magnitudeIII : \magnitudeII$.
+
+$\because \magnitudeI = \magnitudeII$,\\ %Because
+$\therefore M \magnitudeI = M \magnitudeII$;
+
+$\therefore$ se $M \magnitudeI >, = \mbox{ ou } < m \magnitudeIII$, então\\
+$M \magnitudeII >, = \mbox{ ou } < m \magnitudeIII$,\\
+e $\therefore \magnitudeI : \magnitudeIII = \magnitudeII : \magnitudeIII$ \byref{def:V.V}.
+
+Pelo raciocínio precedente é evidente que,\\
+se $m \magnitudeIII >, = \mbox{ ou } < M \magnitudeI$, então\\
+$m \magnitudeIII >, = \mbox{ ou } < M \magnitudeII$\\
+$\therefore \magnitudeIII : \magnitudeI = \magnitudeIII : \magnitudeII$ \byref{def:V.V}.
+
+$\therefore$ Grandezas iguais, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\startdefinition{Definição VII.}\bylabel{def:V.VII} %ownnumber=7
+\defineNewPicture{
+magnitudeScale := 4/5;
+byMagnitudeSymbolDefine.i("circle", byred, 0);
+byMagnitudeSymbolDefine.ii("square", byyellow, 0);
+byMagnitudeSymbolDefine.iii("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.iv("wedgeDown", byblack, 0);
+byMagnitudeDefine.I(0, false)(5)(i);
+byMagnitudeDefine.II(0, false)(4)(ii);
+byMagnitudeDefine.III(0, false)(5)(iii);
+byMagnitudeDefine.IV(0, false)(4)(iv);
+byMagnitudeSymbolDefine.Ia("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.IIa("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.IIIa("square", byblue, 0);
+byMagnitudeSymbolDefine.IVa("rhombus", byyellow, 0);
+}
+
+Quando dos equimúltiplos de quatro grandezas (tomados como na quinta definição), o múltiplo da primeira for maior que o da segunda, mas o múltiplo da terceira não for maior que o múltiplo da quarta; então diz-se que a primeira tem para a segunda uma razão maior do que a terceira grandeza tem para a quarta: e, ao contrário, diz-se que a terceira tem para a quarta uma razão menor do que a primeira tem para a segunda.
+
+Se, entre os equimúltiplos de quatro grandezas, comparados na quinta definição, acharmos $\drawMagnitude{I} > \drawMagnitude{II}$, mas $\drawMagnitude{III} = \mbox{ ou } > \drawMagnitude{IV}$, ou se acharmos algum múltiplo particular $M'$ da primeira e da terceira, e um múltiplo particular $m'$ da segunda e da quarta, tais, que $M'$ vezes a primeira é $> m'$ vezes a segunda, mas $M'$ vezes a terceira não é $> m'$ vezes a quarta, i.\ e.\ $= \mbox{ ou } < m'$ vezes a quarta; então diz-se que a primeira tem para a segunda uma razão maior do que a terceira tem para a quarta; ou a terceira tem para a quarta, sob tais circunstâncias, uma razão menor do que a primeira tem para a segunda: embora vários outros equimúltiplos possam tender a mostrar que as quatro grandezas são proporcionais.
+
+Esta definição será no futuro expressa assim :—
+
+\begin{center}
+Se $M' \drawMagnitude{Ia} > m' \drawMagnitude{IIa}$, mas $M' \drawMagnitude{IIIa} = \mbox{ ou } < m' \drawMagnitude{IVa}$,\\
+então $\magnitudeIa : \magnitudeIIa > \magnitudeIIIa : \magnitudeIVa$.
+\end{center}
+
+Na expressão geral acima, $M'$ e $m'$ não devem ser considerados múltiplos particulares, não como os múltiplos $M$ e $m$ introduzidos na quinta definição, os quais são nessa definição considerados como todo par de múltiplos que possa ser tomado. Deve também ser aqui observado, que \magnitudeIa, \magnitudeIIa, \magnitudeIIIa, e símbolos semelhantes devem ser considerados meramente os representantes de grandezas geométricas.
+
+De um modo aritmético parcial, isto pode ser exposto como se segue:
+
+Tomemos os quatro números $\textcolor{byred}{8}$, $\textcolor{byblack}{7}$, $\textcolor{byblue}{10}$, e $\textcolor{byyellow}{9}$.
+
+\begin{center}
+%\unprotect
+%\ \hfill\vbox{
+%\offinterlineskip
+%\tabskip=0pt
+%\halign{\vrule height1.9ex depth0.9ex
+%	\hfil \textcolor{byred} { # } \hfil &
+%	\hfil \textcolor{byblack} { # } \hfil &
+%	\hfil \textcolor{byblue} { # } \hfil &
+%	\hfil \textcolor{byyellow} { # } \hfil \vrule \\
+%
+\begin{tabular}{>{\color{byred}}c >{\color{byblack}}c >{\color{byblue}}c >{\color{byyellow}}c}
+	\noalign{\hrule}
+	\textcolor{byblack}{Primeira}&
+	\textcolor{byblack}{Segunda}&
+	\textcolor{byblack}{Terceira}&
+	\textcolor{byblack}{Quarta}\\
+	8 	& 7 		& 10 	& 9 \\
+	\noalign{\hrule}
+	16 	& 14 	& 20 	& 18 \\
+	24 	& 21 	& 30 	& 27 \\
+	32 	& 28 	& 40 	& 36 \\
+	40 	& 35 	& 50 	& 45 \\
+	48 	& 42 	& 60 	& 54 \\
+	56 	& 49 	& 70 	& 63 \\
+	64 	& 56 	& 80 	& 72 \\
+	72 	& 63 	& 90 	& 81 \\
+	80 	& 70 	& 100 	& 90 \\
+	88 	& 77 	& 110 	& 99 \\
+	96 	& 84 	& 120 	& 108 \\
+	104 	& 91 	& 130 	& 117 \\
+	112 	& 98 	& 140 	& 126 \\
+	\textcolor{byblack}{ etc.} &
+	\textcolor{byblack}{ etc.} &
+	\textcolor{byblack}{ etc.} &
+	\textcolor{byblack}{ etc.} \\
+	\noalign{\hrule}
+\end{tabular}
+%}}\hfill\
+%\protect
+\end{center}
+
+Entre os múltiplos acima achamos $\textcolor{byred}{16} > \textcolor{byblack}{14}$ e $\textcolor{byblue}{20} > \textcolor{byyellow}{18}$; isto é, o dobro da primeira é maior que o dobro da segunda, e o dobro da terceira é maior que o dobro da quarta; e $\textcolor{byred}{16} < \textcolor{byblack}{21}$ e $\textcolor{byblue}{20} < \textcolor{byyellow}{27}$; isto é, o dobro da primeira é menor que três vezes a segunda, e o dobro da terceira é menor que três vezes a quarta; e entre os mesmos múltiplos podemos achar $\textcolor{byred}{72} > \textcolor{byblack}{56}$ e $\textcolor{byblue}{90} > \textcolor{byyellow}{72}$; isto é, 9 vezes a primeira é maior que 8 vezes a segunda, e 9 vezes a terceira é maior que 8 vezes a quarta. Muitos outros equimúltiplos poderiam ser selecionados, os quais tenderiam a mostrar que os números $\textcolor{byred}{8}$, $\textcolor{byblack}{7}$, $\textcolor{byblue}{10}$, e $\textcolor{byyellow}{9}$ eram proporcionais, mas não o são, pois podemos achar um múltiplo da primeira $>$ um múltiplo da segunda, mas o mesmo múltiplo da terceira que foi tomado da primeira não $>$ o mesmo múltiplo da quarta que foi tomado para a segunda; por exemplo, 9 vezes a primeira é $>$ 10 vezes a segunda, mas 9 vezes a terceira não é $>$ 10 vezes a quarta, isto é $\textcolor{byred}{72} > \textcolor{byblack}{70}$, mas $\textcolor{byblue}{90} \ngtr \textcolor{byyellow}{90}$, ou 8 vezes a primeira achamos $>$ 9 vezes a segunda, mas 8 vezes a terceira não é maior que 9 vezes a quarta, isto é, $\textcolor{byred}{64} > \textcolor{byblack}{63}$, mas $\textcolor{byblue}{80} \mbox{ não } > \textcolor{byyellow}{81}$. Quando quaisquer múltiplos tais como estes podem ser achados, diz-se que a primeira $\textcolor{byred}{(8)}$ tem para a segunda $\textcolor{byblack}{(7)}$ uma razão maior do que a terceira $\textcolor{byblue}{(10)}$ tem para a quarta $\textcolor{byyellow}{(9)}$, e ao contrário diz-se que a terceira $\textcolor{byblue}{(10)}$ tem para a quarta $\textcolor{byyellow}{(9)}$ uma razão menor do que a primeira $\textcolor{byred}{(8)}$ tem para a segunda $\textcolor{byblack}{(7)}$.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. VIII. Teor.}\bylabel{prop:V.VIII}
+\defineNewPicture{
+magnitudeScale := 7/6;
+byMagnitudeSymbolDefine.Ia("miniTriangleUp", byblack, 0);
+byMagnitudeSymbolDefine.Ib("square", byred, 0);
+byMagnitudeDefine.I(0, false)(1, 1)(Ia, Ib);
+byMagnitudeSymbolDefine.II("square", byyellow, 0);
+byMagnitudeSymbolDefine.III("circle", byblue, 0);
+}
+\problem{D}{e}{ grandezas desiguais a maior tem uma razão maior para a mesma do que a menor tem: e a mesma grandeza tem uma razão maior para a menor que tem para a maior.}
+
+\begin{center}
+Sejam \drawMagnitude[bottom]{I} e \drawMagnitude{II} duas grandezas desiguais,\\
+e \drawMagnitude{III} qualquer outra.
+\end{center}
+
+Mostraremos primeiro que \magnitudeI\ que é a maior das duas grandezas desiguais, tem uma razão maior para \magnitudeIII\ do que \magnitudeII, a menor, tem para \magnitudeIII; isto é, $\magnitudeI : \magnitudeIII > \magnitudeII : \magnitudeIII$;
+
+\begin{center}
+tomem-se $M' \magnitudeI$, $m' \magnitudeIII$, $M' \magnitudeII$, $m' \magnitudeIII$;\\
+tais, que $M' \drawMagnitude{Ia}$ e $M' \drawMagnitude{Ib}$ sejam cada uma $>$ \magnitudeIII;\\
+também tome-se $m' \magnitudeIII$ o menor múltiplo de \magnitudeIII,\\
+que fará $m' \magnitudeIII > M' \magnitudeII = M' \magnitudeIb$;
+
+$\therefore M' \magnitudeII \mbox{ é } \ngtr m' \magnitudeIII$,\\ %\mbox{is not} >
+mas $M' \magnitudeI \mbox{ é } > m' \magnitudeIII$, pois,\\
+como $m' \magnitudeIII$ é o primeiro múltiplo que primeiro se torna $> M' \magnitudeIb$, então $(m' - 1)\magnitudeIII$ ou $m' \magnitudeIII - \magnitudeIII$ é $\ngtr M' \magnitudeIa$, e $\magnitudeIII \ngtr M' \magnitudeIa$ %two times\mbox{ minus } and \mbox{is not} >
+
+$\therefore m' \magnitudeIII - \magnitudeIII + \magnitudeIII$ deve ser $< M' \magnitudeIb + M' \magnitudeIa$;\\ %\mbox{ minus }
+isto é, $m' \magnitudeIII$ deve ser $< M' \magnitudeI$;
+
+$\therefore M' \magnitudeI \mbox{ é } > m' \magnitudeIII$; mas foi mostrado acima que $M' \magnitudeII \mbox{ é } \ngtr m' \magnitudeIII$, portanto, pela sétima definição, \magnitudeI\ tem para \magnitudeIII\ uma razão maior do que $\magnitudeII : \magnitudeIII$. % \mbox{ is not } >
+
+A seguir mostraremos que \magnitudeIII\ tem uma razão maior para \magnitudeII, a menor, do que tem para \magnitudeI, a maior;\\
+ou, $\magnitudeIII : \magnitudeII > \magnitudeIII : \magnitudeI$.
+
+Tomem-se $m' \magnitudeIII$, $M' \magnitudeII$, $m' \magnitudeIII$ e $M' \magnitudeI$,\\
+os mesmos que no primeiro caso, tais que\\
+$M' \magnitudeIa$ e $M' \magnitudeIb$ serão cada uma $> \magnitudeIII$, e $m' \magnitudeIII$ o menor múltiplo de \magnitudeIII, que primeiro se torna maior que $M' \magnitudeIb = M' \magnitudeII$.
+
+$\therefore m' \magnitudeIII - \magnitudeIII \mbox{ é } \ngtr M' \magnitudeIb$,\\ % \mbox{ minus },  \mbox{ is not } >
+e \magnitudeIII é $\ngtr M' \magnitudeIa$; consequentemente\\ % not $>
+$m' \magnitudeIII - \magnitudeIII + \magnitudeIII \mbox{ é } < M' \magnitudeIb + M' \magnitudeIa$; % \mbox{ minus }
+
+$\therefore m' \magnitudeIII \mbox{ é } < M' \magnitudeI$, e $\therefore$ pela sétima definição, \magnitudeIII\ tem para \magnitudeII\ uma razão maior do que \magnitudeIII\ tem para \magnitudeI.
+
+$\therefore$ De grandezas desiguais, etc.
+\end{center}
+
+O artifício empregado nesta proposição para achar entre os múltiplos tomados, como na quinta definição, um múltiplo da primeira maior que o múltiplo da segunda, mas o mesmo múltiplo da terceira que foi tomado da primeira, não maior que o mesmo múltiplo da quarta que foi tomado da segunda, pode ser ilustrado numericamente como se segue :—
+
+O número $\textcolor{byblack}{9}$ tem uma razão maior para $\textcolor{byblue}{7}$ do que $\textcolor{byyellow}{8}$ tem para $\textcolor{byblue}{7}$: isto é, $\textcolor{byblack}{9} : \textcolor{byblue}{7} > \textcolor{byyellow}{8} : \textcolor{byblue}{7}$; ou $\textcolor{byred}{8} + \textcolor{byblack}{1} : \textcolor{byblue}{7} > \textcolor{byyellow}{8} : \textcolor{byblue}{7}$.
+
+O múltiplo de $\textcolor{byblack}{1}$, que primeiro se torna maior que $\textcolor{byblue}{7}$, é $8$ vezes, portanto, podemos multiplicar a primeira e a terceira por $8$, $9$, $10$, ou qualquer outro número maior; neste caso, multipliquemos a primeira e a terceira por $8$, e temos $\textcolor{byred}{64} + \textcolor{byblack}{8}$ e $\textcolor{byyellow}{64}$: novamente, o primeiro múltiplo de $\textcolor{byblue}{7}$ que se torna maior que $64$ é $10$ vezes; então, multiplicando a segunda e a quarta por $10$, teremos $\textcolor{byblue}{70}$ e $\textcolor{byblue}{70}$; então, dispondo estes múltiplos, temos—
+
+\begin{center}
+%\unprotect
+%\ \hfill\vbox{
+%\offinterlineskip\lineskip3pt
+%\halign{\hfil # \hfil & \hfil # \hfil & \hfil # \hfil & \hfil # \hfil\\
+{\renewcommand{\arraystretch}{0.75}
+\begin{tabular}{c c c c}
+{\footnotesize 8 vezes} & {\footnotesize 10 vezes} & {\footnotesize 8 vezes} & {\footnotesize 10 vezes} \\
+{\footnotesize a primeira} & {\footnotesize a segunda} & {\footnotesize a terceira} & {\footnotesize a quarta} \\
+$\textcolor{byred}{64} + \textcolor{byblack}{8}$ & $\textcolor{byblue}{70}$ & $\textcolor{byyellow}{64}$ & $\textcolor{byblue}{70}$ \\
+\end{tabular}
+}
+%}}\hfill\
+%\protect
+\end{center}
+
+Consequentemente $\textcolor{byred}{64} + \textcolor{byblack}{8}$, ou $72$, é maior que $\textcolor{byblue}{70}$, mas $\textcolor{byyellow}{64}$ não é maior que $\textcolor{byblue}{70}$, $\therefore$ pela sétima definição $\textcolor{byblack}{9}$ tem uma razão maior para $\textcolor{byblue}{7}$ do que $\textcolor{byyellow}{8}$ tem para $\textcolor{byblue}{7}$.
+
+O exposto acima é meramente ilustrativo da demonstração precedente, pois esta propriedade poderia ser mostrada destes ou de outros números muito prontamente da maneira seguinte; porque, se um antecedente contém o seu consequente um número maior de vezes do que outro antecedente contém o seu consequente, ou quando uma fração é formada de um antecedente para o numerador, e o seu consequente para o denominador for maior que outra fração que é formada de outro antecedente para o numerador e o seu consequente para o denominador, a razão do primeiro antecedente para o seu consequente é maior que a razão do último antecedente para o seu consequente.
+
+Assim, o número $9$ tem uma razão maior para $7$, do que $8$ tem para $7$, pois $\frac{9}{7}$ é maior que $\frac{8}{7}$.
+
+Novamente, $17 : 19$ é uma razão maior do que $13 : 15$, porque $\frac{17}{19} = \frac{17 \times 15}{19 \times 15} = \frac{255}{185}$, e $\frac{13}{15} = \frac{13 \times 19}{15 \times 19} = \frac{247}{185}$, daí é evidente que $\frac{255}{185}$ é maior que $\frac{247}{185}$, $\therefore \frac{17}{19}$ é maior que $\frac{13}{15}$, e, de acordo com o que foi mostrado acima, $17$ tem para $19$ uma razão maior do que $13$ tem para $15$.
+
+De modo que os termos gerais sobre os quais existe uma razão maior, igual, ou menor são como se segue :—
+
+Se $\frac{A}{B}$ for maior que $\frac{C}{D}$, diz-se que $A$ tem para $B$ uma razão maior do que $C$ tem para $D$; se $\frac{A}{B}$ for igual a $\frac{C}{D}$, então $A$ tem para $B$ a mesma razão que $C$ tem para $D$; e se $\frac{A}{B}$ for menor que $\frac{C}{D}$, diz-se que $A$ tem para $B$ uma razão menor do que $C$ tem para $D$.
+
+O estudante deve compreender tudo até esta proposição perfeitamente antes de prosseguir adiante, a fim de compreender plenamente as proposições seguintes deste Livro. Recomendamos portanto fortemente ao aprendiz que comece novamente, e leia até aqui lentamente, e raciocine cuidadosamente a cada passo, à medida que avança, resguardando-se particularmente contra o sistema pernicioso de depender inteiramente da memória. Seguindo estas instruções, achará que as partes que costumam apresentar consideráveis dificuldades não apresentarão dificuldade alguma, ao prosseguir o estudo deste importante Livro.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. IX. Teor.}\bylabel{prop:V.IX}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.II("circle", byred, 0);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+}
+\problem{G}{randezas}{ que têm a mesma razão para a mesma grandeza são iguais umas às outras; e aquelas para as quais a mesma grandeza tem a mesma razão são iguais umas às outras.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{III} :: \drawMagnitude{II} : \drawMagnitude{III}$, então $\magnitudeI = \magnitudeII$.
+
+Pois, se não, seja $\magnitudeI > \magnitudeII$, então será\\
+$\magnitudeI : \magnitudeIII > \magnitudeII : \magnitudeIII$ \byref{prop:V.VIII},
+o que é absurdo segundo a hipótese.
+
+$\therefore \magnitudeI \mbox{ não é } > \magnitudeII$. % \mbox{ is not } >
+
+Da mesma maneira pode ser mostrado, que\\
+$\magnitudeII \mbox{ não é } > \magnitudeI$, % \mbox{ is not } >
+
+$\therefore \magnitudeI = \magnitudeII$.
+
+Novamente, seja $\magnitudeIII : \magnitudeI :: \magnitudeIII : \magnitudeII$,\\
+então será $\magnitudeI = \magnitudeII$.
+
+Pois \byref{def:V.XIV} $\magnitudeI : \magnitudeIII :: \magnitudeII : \magnitudeIII$,\\
+portanto, pelo primeiro caso, $\magnitudeI = \magnitudeII$.
+
+$\therefore$ Grandezas que têm a mesma razão, etc.
+\end{center}
+
+Isto pode ser mostrado de outro modo, como se segue :—
+
+Seja $\textcolor{byyellow}{A} : \textcolor{byblue}{B} = \textcolor{byyellow}{A} : \textcolor{byred}{C}$, então $\textcolor{byblue}{B} = \textcolor{byred}{C}$, pois, como a fração $\frac{\textcolor{byyellow}{A}}{\textcolor{byblue}{B}} = \mbox{ a fração } \frac{\textcolor{byyellow}{A}}{\textcolor{byred}{C}}$, e o numerador de uma é igual ao numerador da outra, portanto, os denominadores dessas frações são iguais, isto é $\textcolor{byblue}{B} = \textcolor{byred}{C}$.
+
+Novamente, se $\textcolor{byblue}{B} : \textcolor{byyellow}{A} = \textcolor{byred}{C} : \textcolor{byyellow}{A}$, $\textcolor{byblue}{B} = \textcolor{byred}{C}$. Pois, como $\frac{\textcolor{byblue}{B}}{\textcolor{byyellow}{A}} = \frac{\textcolor{byred}{C}}{\textcolor{byyellow}{A}}$, $\textcolor{byblue}{B} \mbox{ deve ser } = \textcolor{byred}{C}$.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. X. Teor.}\bylabel{prop:V.X}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.II("circle", byred, 0);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+}
+\problem{A}{quela}{ grandeza que tem uma razão maior do que outra tem para a mesma grandeza, é a maior das duas; e aquela grandeza para a qual a mesma tem uma razão maior do que tem para outra grandeza, é a menor das duas.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{III} > \drawMagnitude{II} : \drawMagnitude{III}$, então $\magnitudeI > \magnitudeII$.
+
+Pois se não, seja $\magnitudeI = \mbox{ ou } < \magnitudeII$;\\
+então, $\magnitudeI : \magnitudeIII = \magnitudeII : \magnitudeIII$ \byref{prop:V.VII} ou\\
+$\magnitudeI : \magnitudeIII < \magnitudeII : \magnitudeIII$ \byref{prop:V.VIII,def:V.XIV}, o que é absurdo segundo a hipótese.
+
+$\therefore \magnitudeI \mbox{ não é } = \mbox{ ou } < \magnitudeII$, e\\
+$\therefore \magnitudeI \mbox{ deve ser } >\magnitudeII$.
+
+Novamente, seja $\magnitudeIII : \magnitudeII > \magnitudeIII : \magnitudeI$,\\
+então, $\magnitudeII < \magnitudeI$.
+
+Pois se não, $\magnitudeII \mbox{ deve ser } > \mbox{ ou } = \magnitudeI$,\\
+então $\magnitudeIII : \magnitudeII < \magnitudeIII : \magnitudeI$ \byref{prop:V.VIII,def:V.XIV};\\
+ou $\magnitudeIII : \magnitudeII = \magnitudeIII : \magnitudeI$ \byref{prop:V.VII}, o que é absurdo \byref{\hypref};
+
+$\therefore \magnitudeII \mbox{ não é } > \mbox{ ou } = \magnitudeI$,\\ %  \mbox{ is not } >
+e $\therefore \magnitudeII \mbox{ deve ser } < \magnitudeI$.
+
+$\therefore$ Aquela grandeza que tem, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XI. Teor.}\bylabel{prop:V.XI}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.II("square", byblue, 0);
+byMagnitudeSymbolDefine.III("miniTriangleUp", byblack, 0);
+byMagnitudeSymbolDefine.IV("miniCircle", byblack, 0);
+byMagnitudeSymbolDefine.V("circle", byred, 0);
+byMagnitudeSymbolDefine.VI("wedgeDown", byyellow, 0);
+}
+\problem{R}{azões}{ que são as mesmas para a mesma razão, são as mesmas entre si.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} = \drawMagnitude{V} : \drawMagnitude{VI}$ e $\magnitudeV : \magnitudeVI = \drawMagnitude{III} : \drawMagnitude{IV}$,\\
+então será $\magnitudeI : \magnitudeII = \magnitudeIII : \magnitudeIV$.
+
+Pois se $M \magnitudeI >, = \mbox{ ou } < m \magnitudeII$,\\
+então $M \magnitudeV >, = \mbox{ ou } < m \magnitudeVI$,\\
+e se $M \magnitudeV >, = \mbox{ ou } < m \magnitudeVI$,\\
+então $M \magnitudeIII >, = \mbox{ ou } < m \magnitudeIV$ \byref{def:V.V};
+
+$\therefore$ se $M \magnitudeI >, = \mbox{ ou } < m \magnitudeII$, $M \magnitudeIII >, = \mbox{ ou } < m \magnitudeIV$\\
+e $\therefore$ \byref{def:V.V} $\magnitudeI : \magnitudeII = \magnitudeIII : \magnitudeIV$.
+
+$\therefore$ Razões que são as mesmas etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XII. Teor.}\bylabel{prop:V.XII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("square", byred, 0);
+byMagnitudeSymbolDefine.II("circle", byred, 0);
+byMagnitudeSymbolDefine.III("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.IV("sectorUp", byblack, 1);
+byMagnitudeSymbolDefine.V("rhombus", byyellow, 0);
+byMagnitudeSymbolDefine.VI("wedgeDown", byyellow, 0);
+byMagnitudeSymbolDefine.VII("miniCircle", byblue, 0);
+byMagnitudeSymbolDefine.VIII("miniTriangleDown", byblue, 0);
+byMagnitudeSymbolDefine.IX("miniTriangleUp", byblack, 0);
+byMagnitudeSymbolDefine.X("miniCircle", byblack, 0);
+}
+\problem{S}{e}{ qualquer número de grandezas forem proporcionais, assim como um dos antecedentes está para o seu consequente, assim serão todos os antecedentes tomados juntos para todos os consequentes.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} =
+\drawMagnitude{III} : \drawMagnitude{IV} =
+\drawMagnitude{V} : \drawMagnitude{VI} =
+\drawMagnitude{VII} : \drawMagnitude{VIII} =
+\drawMagnitude{IX} : \drawMagnitude{X}$;\\
+então será $\magnitudeI : \magnitudeII =
+\magnitudeI + \magnitudeIII + \magnitudeV + \magnitudeVII + \magnitudeIX :
+\magnitudeII + \magnitudeIV + \magnitudeVI + \magnitudeVIII + \magnitudeX$.
+
+Pois se $M \magnitudeI > m \magnitudeII$, então $M \magnitudeIII > m \magnitudeIV$,\\
+e $M \magnitudeV > m \magnitudeVI$, $M \magnitudeVII > m \magnitudeVIII$,\\
+também $M \magnitudeIX > m \magnitudeX$ \byref{def:V.V}
+
+Portanto, se $M \magnitudeI > m \magnitudeII$, então será\\
+$M \magnitudeI + M \magnitudeIII + M \magnitudeV + M \magnitudeVII + M \magnitudeIX$, ou $M (\magnitudeI + \magnitudeIII + \magnitudeV + \magnitudeVII + \magnitudeIX)$ maior que $m \magnitudeII + m \magnitudeIV + m \magnitudeVI + m \magnitudeVIII + m \magnitudeX$, ou $m (\magnitudeII + \magnitudeIV + \magnitudeVI + \magnitudeVIII + \magnitudeX)$.
+\end{center}
+
+Da mesma maneira pode ser mostrado, se $M$ vezes um dos antecedentes for igual a ou menor que $m$ vezes um dos consequentes, $M$ vezes todos os antecedentes tomados juntos, será igual a ou menor que $m$ vezes todos os consequentes tomados juntos. Portanto, pela quinta definição, assim como um dos antecedentes está para o seu consequente, assim estão todos os antecedentes tomados juntos para todos os consequentes tomados juntos.
+
+$\therefore$ Se qualquer número de grandezas, etc.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XIII. Teor.}\bylabel{prop:V.XIII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblue, 1);
+byMagnitudeSymbolDefine.III("square", byred, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+byMagnitudeSymbolDefine.V("sectorUp", byblack, 1);
+byMagnitudeSymbolDefine.VI("circle", byblack, 0);
+}
+\problem{S}{e}{ a primeira tiver para a segunda a mesma razão que a terceira tem para a quarta, mas a terceira para a quarta uma razão maior do que a quinta tem para a sexta; a primeira terá também para a segunda uma razão maior do que a quinta para a sexta.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} = \drawMagnitude{III} : \drawMagnitude{IV}$, mas $\magnitudeIII : \magnitudeIV > \drawMagnitude{V} : \drawMagnitude{VI}$,\\
+então $\magnitudeI : \magnitudeII > \magnitudeV : \magnitudeVI$
+
+Pois, $\because \magnitudeIII : \magnitudeIV > \magnitudeV : \magnitudeVI$, há alguns múltiplos ($M'$ e $m'$) de \magnitudeIII\ e \magnitudeV, e de \magnitudeIV\ e \magnitudeVI,\\ %because
+tais que $M' \magnitudeIII > m' \magnitudeIV$,\\
+mas $M' \magnitudeV \ngtr m' \magnitudeVI$, pela sétima definição. %\mbox{ not } >
+
+Sejam tomados estes múltiplos, e tomem-se os mesmos múltiplos de \magnitudeI\ e \magnitudeII.
+
+$\therefore$ \byref{def:V.V} se $M' \magnitudeI >, =, \mbox{ ou } < m' \magnitudeII$;\\
+então será $M' \magnitudeIII >, =, \mbox{ ou } < m' \magnitudeIV$,\\
+mas $M' \magnitudeIII > m' \magnitudeIV$ (construção);
+
+$\therefore M' \magnitudeI > m' \magnitudeII$,\\
+mas $M' \magnitudeV \mbox{ é } \ngtr m' \magnitudeVI$ (construção);\\ %  \mbox{ is not } >
+e portanto pela sétima definição,\\
+$\magnitudeI : \magnitudeII > \magnitudeV : \magnitudeVI$
+
+$\therefore$ Se a primeira tiver para a segunda, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XIV. Teor.}\bylabel{prop:V.XIV}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byblue, 0);
+}
+\problem{S}{e}{ a primeira tiver a mesma razão para a segunda que a terceira tem para a quarta; então, se a primeira for maior que a terceira, a segunda será maior que a quarta; e se igual, igual; e se menor, menor.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$, e primeiro suponha-se\\
+$\magnitudeI > \magnitudeIII$, então será $\magnitudeII > \magnitudeIV$.
+
+Pois $\magnitudeI : \magnitudeII > \magnitudeIII : \magnitudeII$ \byref{prop:V.VIII}, e pela hipótese $\magnitudeI : \magnitudeII = \magnitudeIII : \magnitudeIV$;\\
+$\therefore \magnitudeIII : \magnitudeIV > \magnitudeIII : \magnitudeII$ \byref{prop:V.XIII},\\
+$\therefore \magnitudeIV < \magnitudeII$ \byref{prop:V.X}, ou $\magnitudeII > \magnitudeIV$.
+
+Em segundo lugar, seja $\magnitudeI = \magnitudeIII$, então será $\magnitudeII = \magnitudeIV$.
+
+Pois $\magnitudeI : \magnitudeII = \magnitudeIII : \magnitudeII$ \byref{prop:V.VII},\\
+e $\magnitudeI : \magnitudeII = \magnitudeIII : \magnitudeIV$ \byref{\hypref};\\
+$\therefore \magnitudeIII : \magnitudeII = \magnitudeIII : \magnitudeIV$ \byref{prop:V.XI},\\
+e $\therefore \magnitudeII = \magnitudeIV$ \byref{prop:V.IX}.
+
+Em terceiro lugar, se $\magnitudeI < \magnitudeIII$, então será $\magnitudeII < \magnitudeIV$;\\
+$\because \magnitudeIII > \magnitudeI$ e $\magnitudeIII : \magnitudeIV = \magnitudeI : \magnitudeII$;\\ %because
+$\therefore \magnitudeIV > \magnitudeII$, pelo primeiro caso,\\
+isto é, $\magnitudeII < \magnitudeIV$.
+
+$\therefore$ Se a primeira tiver a mesma razão, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XV. Teor.}\bylabel{prop:V.XV}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("circle", byred, 0);
+byMagnitudeSymbolDefine.II("square", byyellow, 0);
+}
+\problem{G}{randezas}{ têm a mesma razão entre si que os seus equimúltiplos têm.}
+
+\begin{center}
+Sejam \drawMagnitude{I} e \drawMagnitude{II} duas grandezas;\\
+então, $\magnitudeI : \magnitudeII :: M' \magnitudeI : M' \magnitudeII$.
+
+$\begin{aligned}
+\mbox{Pois } \magnitudeI : \magnitudeII &= \magnitudeI : \magnitudeII \\
+&= \magnitudeI : \magnitudeII \\
+&= \magnitudeI : \magnitudeII \\
+\end{aligned}$\\
+$\therefore \magnitudeI : \magnitudeII :: 4 \magnitudeI : 4 \magnitudeII$. \byref{prop:V.XII}.
+
+E como o mesmo raciocínio é geralmente aplicável, temos\\
+$\magnitudeI : \magnitudeII :: M' \magnitudeI : M' \magnitudeII$.
+
+$\therefore$ Grandezas têm a mesma razão, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\startdefinition[13]{Definição XIII}\bylabel[alter.]{def:V.XIII} 
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("circle", byyellow, 0);
+byMagnitudeSymbolDefine.II("rhombus", byblack, 0);
+byMagnitudeSymbolDefine.III("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.IV("square", byblue, 0);
+}
+O termo técnico permutando, ou alternando, por permutação ou alternadamente, é usado quando há quatro proporcionais, e infere-se que a primeira tem a mesma razão para a terceira que a segunda tem para a quarta; ou que a primeira está para a terceira assim como a segunda para a quarta: como se mostra na proposição seguinte :—
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$,\\
+por \enquote{permutando} ou \enquote{alternando} infere-se\\
+$\magnitudeI : \magnitudeIII :: \magnitudeII : \magnitudeIV$.
+\end{center}
+
+Pode ser necessário aqui observar que as grandezas \magnitudeI, \magnitudeII, \magnitudeIII, \magnitudeIV, devem ser homogêneas, isto é, da mesma natureza ou similitude de espécie; devemos portanto, em tais casos, comparar linhas com linhas, superfícies com superfícies, sólidos com sólidos, etc. Daí o estudante perceberá prontamente que uma linha e uma superfície, uma superfície e um sólido, ou outras grandezas heterogêneas, nunca podem estar na relação de antecedente e consequente.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XVI. Teor.}\bylabel{prop:V.XVI}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byblue, 0);
+}
+\problem{S}{e}{ quatro grandezas da mesma espécie forem proporcionais, são também proporcionais quando tomadas alternadamente.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$, então $\magnitudeI : \magnitudeIII :: \magnitudeII : \magnitudeIV$.
+
+Pois $M \magnitudeI : M \magnitudeII :: \magnitudeI : \magnitudeII$ \byref{prop:V.XV},\\
+e $M \magnitudeI : M \magnitudeII :: \magnitudeIII : \magnitudeIV$ \byref{\hypref} e \byref{prop:V.XI};\\
+também $m \magnitudeIII : m \magnitudeIV :: \magnitudeIII : \magnitudeIV$ \byref{prop:V.XV};
+
+$\therefore M \magnitudeI : M \magnitudeII :: m \magnitudeIII : m \magnitudeIV$ \byref{prop:V.XIV},\\
+e $\therefore$ se $M \magnitudeI >, = \mbox { ou } < m \magnitudeIII$,\\
+então será $M \magnitudeII >, =, \mbox{ ou } < m \magnitudeIV$ \byref{prop:V.XIV};
+
+portanto, pela quinta definição,\\
+ $\magnitudeI : \magnitudeIII :: \magnitudeII : \magnitudeIV$
+
+ $\therefore$ Se quatro grandezas da mesma espécie, etc.
+\end{center}
+
+\startdefinition[16]{Definição XVI}\bylabel[divid.]{def:V.XVI} 
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byblack}{B}}
+\def\varC{\textcolor{byblue}{C}}
+\def\varD{\textcolor{byyellow}{D}}
+Dividendo, por divisão, quando há quatro proporcionais, e infere-se, que o excesso da primeira sobre a segunda está para a segunda, assim como o excesso da terceira sobre a quarta, está para a quarta.
+
+\begin{center}
+Seja $\varA : \varB :: \varC : \varD$;\\
+por \enquote{dividendo} infere-se\\
+$\varA - \varB : \varB :: \varC - \varD : \varD$. % two times \mbox{ minus }
+\end{center}
+
+Segundo o exposto acima, supõe-se que $\varA$ seja maior que $\varB$, e $\varC$ maior que $\varD$; se este não for o caso, mas ter $\varB$ maior que $\varA$, e $\varD$ maior que $\varC$, $\varB$ e $\varD$ podem ser feitos ficar como antecedentes, e $\varA$ e $\varC$ como consequentes, por \enquote{invertion}
+
+\begin{center}
+$\varB : \varA :: \varD : \varC$;\\
+então, por \enquote{dividendo,} inferimos\\
+$\varB - \varA : \varA :: \varD - \varC : \varC$ % two times \mbox{ minus }
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XVII. Teor.}\bylabel{prop:V.XVII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byblue, 0);
+}
+\problem{S}{e}{ grandezas, tomadas conjuntamente, forem proporcionais, serão também proporcionais quando tomadas separadamente: isto é, se duas grandezas juntas tiverem para uma delas a mesma razão que duas outras têm para uma destas, a restante das duas primeiras terá para a outra a mesma razão que a restante das duas últimas tem para a outra destas.}
+
+\begin{center}
+Seja $\drawMagnitude{I} + \drawMagnitude{II} : \magnitudeII :: \drawMagnitude{III} + \drawMagnitude{IV} : \magnitudeIV$,\\
+então será $\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$.
+
+Tome-se $\magnitudeI > m \magnitudeII$ a cada uma adicione-se $M \magnitudeII$,\\
+então temos $M \magnitudeI + M \magnitudeII > m \magnitudeII + M \magnitudeII$,\\
+ou $M (\magnitudeI + \magnitudeII) > (m + M) \magnitudeII$:\\
+mas $\because \magnitudeI + \magnitudeII: \magnitudeII :: \magnitudeIII + \magnitudeIV: \magnitudeIV$ \byref{\hypref},\\ %because
+e $M (\magnitudeI + \magnitudeII) > (m + M) \magnitudeII$;\\
+$\therefore M(\magnitudeIII + \magnitudeIV) > (m + M) \magnitudeIV$ \byref{def:V.V};\\
+$\therefore M \magnitudeIII + M \magnitudeIV > m \magnitudeIV + M \magnitudeIV$;\\
+$\therefore M \magnitudeIII > m \magnitudeIV$, tirando $M \magnitudeIV$ de ambos os lados:\\
+isto é, quando $M \magnitudeI > m \magnitudeII$, então $M \magnitudeIII > m \magnitudeIV$.
+
+Da mesma maneira pode ser provado, que se $M \magnitudeI = \mbox{ ou } < m \magnitudeII$, então será $M \magnitudeIII = \mbox{ ou } < m \magnitudeIV$;\\
+e $\therefore \magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$ \byref{def:V.V}
+
+$\therefore$ Se grandezas tomadas conjuntamente, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\startdefinition[15]{Definição XV}\bylabel[compo.]{def:V.XV} 
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byblack}{B}}
+\def\varC{\textcolor{byyellow}{C}}
+\def\varD{\textcolor{byblue}{D}}
+O termo componendo, por composição, é usado quando há quatro proporcionais; e infere-se que a primeira juntamente com a segunda está para a segunda assim como a terceira juntamente com a quarta está para a quarta.
+
+\begin{center}
+Seja $\varA : \varB :: \varC : \varD$;
+
+então, pelo termo \enquote{componendo,} infere-se que\\
+$\varA + \varB : \varB :: \varC + \varD: \varD$
+\end{center}
+
+Por \enquote{invertion} $\varB$ e $\varD$ podem tornar-se a primeira e a terceira, e $\varA$ e $\varC$ a segunda e a quarta, como
+
+\begin{center}
+$\varB : \varA :: \varD : \varC$,
+
+então, por \enquote{componendo,} inferimos que\\
+$\varB + \varA : \varA :: \varD + \varC : \varC$.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XVIII. Teor.}\bylabel{prop:V.XVIII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.V("circle", byblack, 0);
+}
+\problem{S}{e}{ grandezas, tomadas separadamente, forem proporcionais, serão também proporcionais tomadas conjuntamente: isto é, se a primeira estiver para a segunda assim como a terceira está para a quarta, a primeira e a segunda juntas estarão para a segunda assim como a terceira e a quarta juntas estão para a quarta.}
+
+\begin{center}
+Seja $\drawMagnitude{I} : \drawMagnitude{II} :: \drawMagnitude{III} : \drawMagnitude{IV}$,\\
+então $\magnitudeI + \magnitudeII : \magnitudeII :: \magnitudeIII + \magnitudeIV : \magnitudeIV$;
+
+pois se não, seja $\magnitudeI + \magnitudeII : \magnitudeII :: \magnitudeIII + \drawMagnitude{V} : \magnitudeV$,\\
+supondo $\magnitudeV \neq \magnitudeIV$; %\mbox{ not } =
+
+$\therefore \magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeV$ \byref{prop:V.XVII}\\
+mas $\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$ \byref{\hypref};
+
+$\therefore \magnitudeIII : \magnitudeV :: \magnitudeIII : \magnitudeIV$ \byref{prop:V.XI};
+
+$\therefore \magnitudeV = \magnitudeIV$ \byref{prop:V.IX},\\
+o que é contrário à suposição;
+
+$\therefore \magnitudeV \mbox{ não é desigual a } \magnitudeIV$;\\
+isto é $\magnitudeV = \magnitudeIV$;
+
+$\therefore \magnitudeI + \magnitudeII : \magnitudeII :: \magnitudeIII + \magnitudeIV : \magnitudeIV$.
+
+$\therefore$ Se grandezas, tomadas separadamente, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XIX. Teor.}\bylabel{prop:V.XIX}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byblue, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+}
+\problem{S}{e}{ uma grandeza inteira estiver para uma inteira, assim como uma grandeza tirada da primeira, está para uma grandeza tirada da outra; o resto estará para o resto, assim como a inteira para a inteira.}
+
+\begin{center}
+Seja $\drawMagnitude{I} + \drawMagnitude{II} : \drawMagnitude{III} + \drawMagnitude{IV} :: \magnitudeI : \magnitudeIII$,\\
+então será $\magnitudeII : \magnitudeIV :: \magnitudeI + \magnitudeII : \magnitudeIII + \magnitudeIV$.
+
+Pois $\magnitudeI + \magnitudeII : \magnitudeI :: \magnitudeIII + \magnitudeIV : \magnitudeIII$ \byref{def:V.XIII},
+
+$\therefore \magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$ \byref{def:V.XVI},
+
+novamente $\magnitudeII : \magnitudeIV :: \magnitudeI : \magnitudeIII$ \byref{def:V.XIII},
+
+mas $\magnitudeI + \magnitudeII : \magnitudeIII + \magnitudeIV :: \magnitudeI : \magnitudeIII$ \byref{\hypref};
+
+portanto $\magnitudeII : \magnitudeIV :: \magnitudeI + \magnitudeII : \magnitudeIII + \magnitudeIV$ \byref{prop:V.XI}.
+
+$\therefore$ Se uma grandeza inteira estiver para uma inteira, etc.
+\end{center}
+
+\startdefinition[17]{Definição XVII}\bylabel{def:V.XVII} 
+O termo \enquote{convertendo,} por conversão, é empregado pelos geômetras, quando há quatro proporcionais, e infere-se, que a primeira está para o seu excesso sobre a segunda, assim como a terceira está para o seu excesso sobre a quarta. Veja a proposição seguinte :—
+
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. E. Teor.}\bylabel{prop:V.E} % Proposition with letters
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("circle", byblue, 0);
+byMagnitudeSymbolDefine.II("sectorUp", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byred, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+}
+\problem{S}{e}{ quatro grandezas forem proporcionais, são também proporcionais por conversão: isto é, a primeira está para o seu excesso sobre a segunda, assim como a terceira está para o seu excesso sobre a quarta.}
+
+\begin{center}
+Seja $ \drawMagnitude{I} + \drawMagnitude{II} : \drawMagnitude{II} ::  \drawMagnitude{III} + \drawMagnitude{IV} : \drawMagnitude{IV}$,\\
+então será $\magnitudeI + \magnitudeII : \drawMagnitude{I} :: \magnitudeIII + \magnitudeIV : \drawMagnitude{III}$.
+
+$\because \magnitudeI + \magnitudeII : \magnitudeII :: \magnitudeIII + \magnitudeIV : \magnitudeIV$;\\ %Because
+$\therefore \magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$ \byref{def:V.XVI}, %therefore
+
+$\therefore \magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$ \byref{def:V.XIV},
+
+$\therefore \magnitudeI + \magnitudeII : \magnitudeI :: \magnitudeIII + \magnitudeIV : \magnitudeIII$ \byref{def:V.XV}.
+
+$\therefore$ Se quatro grandezas, etc.
+\end{center}
+
+\startdefinition[18]{Definição XVIII}\bylabel{def:V.XVIII} 
+\enquote{Ex æquali} (sc.\ distantiâ), ou ex æquo, por igualdade de distância: quando há qualquer número de grandezas mais de duas, e tantas outras, tais que são proporcionais quando tomadas duas a duas de cada ordem, e infere-se que a primeira está para a última da primeira ordem de grandezas, assim como a primeira está para a última das outras: \enquote{desta há duas espécies seguintes, que surgem da diferente ordem na qual as grandezas são tomadas, duas a duas.}
+
+\vfill\pagebreak
+
+\startdefinition[19]{Definição XIX}\bylabel{def:V.XIX} 
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byred}{B}}
+\def\varC{\textcolor{byyellow}{C}}
+\def\varD{\textcolor{byyellow}{D}}
+\def\varE{\textcolor{byblue}{E}}
+\def\varF{\textcolor{byblue}{F}}
+\def\varL{\textcolor{byred}{L}}
+\def\varM{\textcolor{byred}{M}}
+\def\varN{\textcolor{byyellow}{N}}
+\def\varO{\textcolor{byyellow}{O}}
+\def\varP{\textcolor{byblue}{P}}
+\def\varQ{\textcolor{byblue}{Q}}
+\enquote{Ex æquali,} por igualdade. Este termo é usado simplesmente por si mesmo, quando a primeira grandeza está para a segunda da primeira ordem, assim como a primeira para a segunda da outra ordem; e assim como a segunda está para a terceira da primeira ordem, assim está a segunda para a terceira da outra; e assim em ordem: e a inferência é como mencionada na definição precedente; donde esta é chamada proposição ordenada. É demonstrada em \byref{prop:V.XXII}.
+
+\begin{center}
+Assim, se houver duas ordens de grandezas,\\
+$\varA, \varB, \varC, \varD, \varE, \varF$, a primeira ordem,
+e $\varL, \varM, \varN, \varO, \varP, \varQ$, a segunda,
+tais que $\varA : \varB :: \varL : \varM$, $\varB : \varC :: \varM : \varN$, $\varC : \varD :: \varN : \varO$, $\varD : \varE :: \varO : \varP$, $\varE : \varF :: \varP : \varQ$;\\
+inferimos pelo termo \enquote{ex~æquali} que $\varA : \varF :: \varL : \varQ$
+\end{center}
+
+\startdefinition[20]{Definição XX}\bylabel{def:V.XX} 
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byred}{B}}
+\def\varC{\textcolor{byblue}{C}}
+\def\varD{\textcolor{byblue}{D}}
+\def\varE{\textcolor{byyellow}{E}}
+\def\varF{\textcolor{byyellow}{F}}
+\def\varL{\textcolor{byyellow}{L}}
+\def\varM{\textcolor{byyellow}{M}}
+\def\varN{\textcolor{byblue}{N}}
+\def\varO{\textcolor{byblue}{O}}
+\def\varP{\textcolor{byred}{P}}
+\def\varQ{\textcolor{byred}{Q}}
+\enquote{Ex æquali in proportione perturbatâ seu inordinatâ,} por igualdade em proporção perturbada ou desordenada. Este termo é usado quando a primeira grandeza está para a segunda da primeira ordem assim como a penúltima está para a última da segunda ordem; e assim como a segunda está para a terceira da primeira ordem, assim está a antepenúltima para a penúltima da segunda ordem; e assim como a terceira está para a quarta da primeira ordem, assim está a terceira a partir da última para a antepenúltima da segunda ordem; e assim por diante em uma ordem cruzada: e a inferência está na 18ª definição. É demonstrada em \byref{prop:V.XXIII}.
+
+\begin{center}
+Assim, se houver duas ordens de grandezas,\\
+$\varA, \varB, \varC, \varD, \varE, \varF$, a primeira ordem,
+e $\varL, \varM, \varN, \varO, \varP, \varQ$, a segunda,
+tais que $\varA : \varB :: \varP : \varQ$, $\varB : \varC :: \varO : \varP$, $\varC : \varD :: \varN : \varO$, $\varD : \varE :: \varM : \varN$, $\varE : \varF :: \varL : \varM$;\\
+o termo \enquote{ex æquali in proportione perturbatâ seu inordinatâ} infere que $\varA : \varF :: \varL : \varQ$
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XX. Teor.}\bylabel{prop:V.XX}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byred, 1);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.V("sectorUp", byred, 1);
+byMagnitudeSymbolDefine.VI("circle", byyellow, 0);
+}
+\problem{S}{e}{ houver três grandezas, e outras três, que tomadas duas a duas, têm a mesma razão; então, se a primeira for maior que a terceira, a quarta será maior que a sexta; e se igual, igual; e se menor, menor.}
+
+\begin{center}
+Sejam \drawMagnitude{I}, \drawMagnitude{II}, \drawMagnitude{III}, as primeiras três grandezas,\\
+e \drawMagnitude{IV}, \drawMagnitude{V}, \drawMagnitude{VI}, sejam as outras três,\\
+tais que $\magnitudeI : \magnitudeII :: \magnitudeIV : \magnitudeV$, e $\magnitudeII : \magnitudeIII :: \magnitudeV : \magnitudeVI$.
+
+Então, se $\magnitudeI >, =, \mbox{ ou } < \magnitudeIII$,\\
+então será $\magnitudeIV >, =, \mbox{ ou } < \magnitudeVI$.
+
+Pela hipótese, por alternando, temos\\
+$\magnitudeI : \magnitudeIV :: \magnitudeII : \magnitudeV$,\\
+e $\magnitudeII : \magnitudeV :: \magnitudeIII : \magnitudeVI$
+
+$\therefore \magnitudeI : \magnitudeIV :: \magnitudeIII : \magnitudeVI$ \byref{prop:V.XI};
+
+$\therefore$ se $\magnitudeI >, =, \mbox{ ou } < \magnitudeIII$,\\
+então será $\magnitudeIV >, =, \mbox{ ou } < \magnitudeVI$ \byref{prop:V.XIV}.
+
+$\therefore$ Se houver três grandezas, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XXI. Teor.}\bylabel{prop:V.XXI}
+\defineNewPicture{
+magnitudeScale := 7.5/6;
+byMagnitudeSymbolDefine.I("wedgeDown", byyellow, 0);
+byMagnitudeSymbolDefine.II("wedgeUp", byred, 0);
+byMagnitudeSymbolDefine.III("square", byblue, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.V("sectorUp", byred, 1);
+byMagnitudeSymbolDefine.VI("circle", byyellow, 0);
+}
+\problem{S}{e}{ houver três grandezas, e outras três que têm a mesma razão, tomadas duas a duas, mas em uma ordem cruzada; então se a primeira grandeza for maior que a terceira, a quarta será maior que a sexta; e se igual, igual, e se menor, menor.}
+\unskip
+
+\begin{center}
+Sejam \drawMagnitude{I}, \drawMagnitude{II}, \drawMagnitude{III}, as primeiras três grandezas,\\
+e \drawMagnitude{IV}, \drawMagnitude{V}, \drawMagnitude{VI}, as outras três,\\
+tais que $\magnitudeI : \magnitudeII :: \magnitudeV : \magnitudeVI$,\\
+e $\magnitudeII : \magnitudeIII :: \magnitudeIV : \magnitudeV$.
+
+Então se $\magnitudeI >, =, \mbox{ ou } < \magnitudeIII$,\\
+então será $\magnitudeIV >, =, \mbox{ ou } < \magnitudeVI$.
+
+Primeiro, seja $\magnitudeI \mbox{ maior que } \magnitudeIII$:\\
+então, porque \magnitudeII\ é qualquer outra grandeza,\\
+$\magnitudeI : \magnitudeII > \magnitudeIII : \magnitudeII$ \byref{prop:V.VIII};\\
+mas $\magnitudeV : \magnitudeVI :: \magnitudeI : \magnitudeII$ \byref{\hypref};\\
+$\therefore \magnitudeV : \magnitudeVI > \magnitudeIII : \magnitudeII$ \byref{prop:V.XIII};\\
+e $\because \magnitudeII : \magnitudeIII :: \magnitudeIV : \magnitudeV$ \byref{\hypref};\\ %because
+$\therefore \magnitudeIII : \magnitudeII :: \magnitudeV : \magnitudeIV$ \byref{def:V.XIV},\\
+e foi mostrado que $\magnitudeV : \magnitudeVI > \magnitudeIII : \magnitudeII$,
+$\therefore \magnitudeV : \magnitudeVI > \magnitudeV : \magnitudeIV$ \byref{prop:V.XIII};\\
+$\therefore \magnitudeVI < \magnitudeIV$,\\
+isto é $\magnitudeIV > \magnitudeVI$.
+
+Em segundo lugar, seja $\magnitudeI = \magnitudeIII$; então será $\magnitudeIV = \magnitudeVI$.\\
+Pois $\because \magnitudeI = \magnitudeIII$,\\ %because
+$\magnitudeI : \magnitudeII = \magnitudeIII : \magnitudeII$ \byref{prop:V.VII};\\
+mas $\magnitudeI : \magnitudeII = \magnitudeV : \magnitudeVI$ \byref{\hypref},\\
+e $\magnitudeIII : \magnitudeII = \magnitudeV : \magnitudeIV$ \byref{\hypref,def:V.XIV},\\
+$\therefore \magnitudeV : \magnitudeVI = \magnitudeV : \magnitudeIV$ \byref{prop:V.XI},\\
+$\therefore \magnitudeIV = \magnitudeVI$ \byref{prop:V.IX}.
+
+A seguir, seja $\magnitudeI \mbox{ menor que } \magnitudeIII$, então $\magnitudeIV \mbox{ será menor que } \magnitudeVI$;\\
+pois $\magnitudeIII > \magnitudeI$,\\
+e foi mostrado que $\magnitudeIII : \magnitudeII = \magnitudeV : \magnitudeIV$,\\
+e $\magnitudeII : \magnitudeI = \magnitudeVI : \magnitudeV$;\\
+$\therefore$ pelo primeiro caso $\magnitudeVI \mbox{ é maior que } \magnitudeIV$,\\
+isto é, $\magnitudeIV < \magnitudeVI$.
+
+$\therefore$ Se houver três, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XXII. Teor.}\bylabel{prop:V.XXII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("rhombus", byblue, 0);
+byMagnitudeSymbolDefine.III("square", byyellow, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byred, 0);
+byMagnitudeSymbolDefine.V("sectorUp", byblue, 1);
+byMagnitudeSymbolDefine.VI("circle", byyellow, 0);
+byMagnitudeSymbolDefine.Ia("wedgeDown", byblue, 0);
+byMagnitudeSymbolDefine.IIa("rhombus", byblack, 0);
+byMagnitudeSymbolDefine.IIIa("square", byyellow, 0);
+byMagnitudeSymbolDefine.IVa("rhombus", byred, 0);
+byMagnitudeSymbolDefine.Va("sectorUp", byblue, 1);
+byMagnitudeSymbolDefine.VIa("circle", byblack, 0);
+byMagnitudeSymbolDefine.VIIa("halfsquare", byyellow, 0);
+byMagnitudeSymbolDefine.VIIIa("halfrhombusUp", byred, 0);
+}
+\problem{S}{e}{ houver qualquer número de grandezas, e tantas outras, que, tomadas duas a duas em ordem, têm a mesma razão; a primeira terá para a última das primeiras grandezas a mesma razão que a primeira das outras tem para a última das mesmas.\\
+N.B.— Isto é usualmente citado pelas palavras \enquote{ex æquali,} ou \enquote{ex æquo.}}
+
+\begin{center}
+Primeiro, haja grandezas \drawMagnitude{I}, \drawMagnitude{II}, \drawMagnitude{III},\\
+e tantas outras \drawMagnitude{IV}, \drawMagnitude{V}, \drawMagnitude{VI},\\
+tais que\\
+$\magnitudeI : \magnitudeII :: \magnitudeIV : \magnitudeV$,\\
+e $\magnitudeII : \magnitudeIII :: \magnitudeV : \magnitudeVI$,\\
+então será $\magnitudeI : \magnitudeIII :: \magnitudeIV : \magnitudeVI$.\\
+\end{center}
+
+Fiquem estas grandezas, bem como quaisquer equimúltiplos dos antecedentes e consequentes das razões, dispostos como se segue :—
+
+\begin{center}
+$\magnitudeI, \magnitudeII, \magnitudeIII, \magnitudeIV, \magnitudeV, \magnitudeVI,$\\
+e\\
+$M \magnitudeI, m \magnitudeII, N \magnitudeIII, M \magnitudeIV, m \magnitudeV, N \magnitudeVI,$\\
+$\because \magnitudeI : \magnitudeII :: \magnitudeIV : \magnitudeV$,\\ %because
+$\therefore M \magnitudeI : m \magnitudeII :: M \magnitudeIV : m \magnitudeV$ \byref{prop:V.IV}.
+
+Pela mesma razão\\
+$m \magnitudeII : N \magnitudeIII :: m \magnitudeV : N \magnitudeVI$;\\
+e porque há três grandezas\\
+$M \magnitudeI, m \magnitudeII, N \magnitudeIII$,\\
+e outras três, $M \magnitudeIV, m \magnitudeV, N \magnitudeVI$,\\
+que, tomadas duas a duas, têm a mesma razão;
+
+$\therefore$ se $M \magnitudeI >, = \mbox{ ou } < N \magnitudeIII$\\
+então será $M \magnitudeIV >, = \mbox{ ou } < N \magnitudeVI$, por \byref{prop:V.XX},\\
+e $\therefore \magnitudeI : \magnitudeIII :: \magnitudeIV : \magnitudeVI$ \byref{def:V.V}.
+
+A seguir, haja quatro grandezas, \drawMagnitude{Ia}, \drawMagnitude{IIa}, \drawMagnitude{IIIa}, \drawMagnitude{IVa},\\
+e outras quatro, \drawMagnitude{Va}, \drawMagnitude{VIa}, \drawMagnitude{VIIa}, \drawMagnitude{VIIIa},\\
+que, tomadas duas a duas, têm a mesma razão,\\
+isto é, $\magnitudeIa : \magnitudeIIa :: \magnitudeVa : \magnitudeVIa$,\\
+$\magnitudeIIa : \magnitudeIIIa :: \magnitudeVIa : \magnitudeVIIa$,\\
+e $\magnitudeIIIa : \magnitudeIVa :: \magnitudeVIIa : \magnitudeVIIIa$,\\
+então será $\magnitudeIa : \magnitudeIVa :: \magnitudeVa : \magnitudeVIIIa$;\\
+pois, $\because \magnitudeIa, \magnitudeIIa, \magnitudeIIIa$, são três grandezas,\\ %because
+e $\magnitudeVa, \magnitudeVIa, \magnitudeVIIa$, outras três,\\
+que, tomadas duas a duas, têm a mesma razão;\\
+portanto, pelo caso precedente $\magnitudeIa : \magnitudeIIIa :: \magnitudeVa : \magnitudeVIIa$,\\
+mas $\magnitudeIIIa : \magnitudeIVa :: \magnitudeVIIa : \magnitudeVIIIa$;\\
+portanto novamente, pelo primeiro caso, $\magnitudeIa : \magnitudeIVa :: \magnitudeVa : \magnitudeVIIIa$;\\
+e assim por diante, qualquer que seja o número de grandezas.
+
+$\therefore$ Se houver qualquer número, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XXIII. Teor.}\bylabel{prop:V.XXIII}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byyellow, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblue, 1);
+byMagnitudeSymbolDefine.III("square", byred, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+byMagnitudeSymbolDefine.V("sectorUp", byblue, 1);
+byMagnitudeSymbolDefine.VI("circle", byred, 0);
+byMagnitudeSymbolDefine.VII("halfsquare", byblack, 0);
+byMagnitudeSymbolDefine.VIII("halfrhombusUp", byblack, 0);
+}
+\problem{S}{e}{ houver qualquer número de grandezas, e tantas outras, que, tomadas duas a duas em uma ordem cruzada, têm a mesma razão; a primeira terá para a última das primeiras grandezas a mesma razão que a primeira das outras tem para a última das mesmas.\\
+N.B.— Isto é usualmente citado pelas palavras \enquote{ex æquali in proportione perturbatâ;} ou \enquote{ex æquo perturbato.}}
+
+\begin{center}
+Primeiro, haja três grandezas \drawMagnitude{I}, \drawMagnitude{II}, \drawMagnitude{III},\\
+e outras três, \drawMagnitude{IV}, \drawMagnitude{V}, \drawMagnitude{VI},\\
+que, tomadas duas a duas em uma ordem cruzada, têm a mesma razão;
+
+isto é, $\magnitudeI : \magnitudeII :: \magnitudeV : \magnitudeVI$,\\
+e $\magnitudeII : \magnitudeIII :: \magnitudeIV : \magnitudeV$,\\
+então será $\magnitudeI : \magnitudeIII :: \magnitudeIV : \magnitudeVI$.
+\end{center}
+
+Sejam estas grandezas e os seus respectivos equimúltiplos dispostos como se segue :—
+
+\begin{center}
+$\magnitudeI, \magnitudeII, \magnitudeIII, \magnitudeIV, \magnitudeV, \magnitudeVI,$\\
+$M \magnitudeI, M \magnitudeII, m \magnitudeIII, M \magnitudeIV, m \magnitudeV, m \magnitudeVI,$\\
+então $\magnitudeI : \magnitudeII :: M \magnitudeI : M \magnitudeII$ \byref{prop:V.XV};\\
+e pela mesma razão\\
+$\magnitudeV : \magnitudeVI :: m \magnitudeV : m \magnitudeVI$;\\
+mas $\magnitudeI : \magnitudeII :: \magnitudeV : \magnitudeVI$ \byref{\hypref},\\
+$\therefore M \magnitudeI : M \magnitudeII :: \magnitudeV : \magnitudeVI$ \byref{prop:V.XI};\\
+e $\because \magnitudeII : \magnitudeIII :: \magnitudeIV : \magnitudeV$ \byref{\hypref},\\ %because
+$\therefore M \magnitudeII : m \magnitudeIII :: M \magnitudeIV : m \magnitudeV$ \byref{prop:V.IV};\\
+então, porque há três grandezas,\\
+$M \magnitudeI, M \magnitudeII, m \magnitudeII$,\\
+e outras três $M \magnitudeIV, m \magnitudeV, m \magnitudeVI$,\\
+que, tomadas duas a duas em uma ordem cruzada, têm a mesma razão;\\
+portanto, se $M \magnitudeI >, =, \mbox{ ou } < m \magnitudeIII$,\\
+então será $M \magnitudeIV >, =, \mbox{ ou } < m \magnitudeVI$ \byref{prop:V.XXI},\\
+e $\therefore \magnitudeI : \magnitudeIII :: \magnitudeIV : \magnitudeIV$ \byref{def:V.V}.
+
+A seguir, haja quatro grandezas,\\
+\magnitudeI, \magnitudeII, \magnitudeIII, \magnitudeIV,\\
+e outras quatro,\\
+\magnitudeV, \magnitudeVI, \drawMagnitude{VII}, \drawMagnitude{VIII},\\
+que, quando tomadas duas a duas em uma ordem cruzada, têm a mesma razão;\\
+a saber, $\magnitudeI : \magnitudeII :: \magnitudeVII : \magnitudeVIII$,\\
+$\magnitudeII : \magnitudeIII :: \magnitudeVI : \magnitudeVII$,\\
+e $\magnitudeIII : \magnitudeIV :: \magnitudeV : \magnitudeVI$,\\
+então será $\magnitudeIII : \magnitudeIV :: \magnitudeV : \magnitudeVI$.\\
+Pois, $\because \magnitudeI, \magnitudeII, \magnitudeIII$ são três grandezas,\\ %because
+e $\magnitudeVI, \magnitudeVII, \magnitudeVIII$, outras três,\\
+que, tomadas duas a duas em uma ordem cruzada têm a mesma razão,\\
+portanto, pelo primeiro caso, $\magnitudeI : \magnitudeIII :: \magnitudeVI : \magnitudeVIII$,\\
+mas $\magnitudeIII : \magnitudeIV :: \magnitudeV : \magnitudeVI$,\\
+portanto novamente, pelo primeiro caso,\\
+$\magnitudeIII : \magnitudeIV :: \magnitudeV : \magnitudeVI$;\\
+e assim por diante, qualquer que seja o número de tais grandezas.
+
+$\therefore$ Se houver qualquer número, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XXIV. Teor.}\bylabel{prop:V.XXIV}
+\defineNewPicture{
+byMagnitudeSymbolDefine.I("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.II("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.III("square", byblue, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+byMagnitudeSymbolDefine.V("sectorUp", byred, 1);
+byMagnitudeSymbolDefine.VI("circle", byblue, 0);
+}
+\problem{S}{e}{ a primeira tiver para a segunda a mesma razão que a terceira tem para a quarta, e a quinta para a segunda a mesma que a sexta tem para a quarta, a primeira e a quinta juntas terão para a segunda a mesma razão que a terceira e a sexta juntas têm para a quarta.}
+
+\begin{center}
+%\unprotect
+%\ \hfill\vbox{
+%\offinterlineskip\lineskip3pt
+%\halign{\hfil # \hfil & \hfil # \hfil & \hfil # \hfil & \hfil # \hfil\\
+\begin{tabular}{c c c c}
+{\footnotesize Primeira} & {\footnotesize Segunda} & {\footnotesize Terceira} & {\footnotesize Quarta} \\
+\drawMagnitude{I} & \drawMagnitude{II} & \drawMagnitude{III} & \drawMagnitude{IV} \\
+{\footnotesize Quinta} & & {\footnotesize Sexta} & \\
+\drawMagnitude{V} & & \drawMagnitude{VI} & \\
+\end{tabular}
+%}}\hfill\
+%\protect
+\end{center}
+
+\begin{center}
+Seja $\magnitudeI : \magnitudeII :: \magnitudeIII : \magnitudeIV$,\\
+e $\magnitudeV : \magnitudeII :: \magnitudeVI : \magnitudeIV$,\\
+então $\magnitudeI + \magnitudeV : \magnitudeII :: \magnitudeIII + \magnitudeVI : \magnitudeIV$.
+
+Pois $\magnitudeV : \magnitudeII :: \magnitudeVI : \magnitudeIV$ \byref{\hypref},\\
+e $\magnitudeII : \magnitudeI :: \magnitudeIV : \magnitudeIII$ \byref{\hypref,def:V.XIV},
+
+$\therefore \magnitudeV : \magnitudeI :: \magnitudeVI : \magnitudeIII$ \byref{prop:V.XXII};\\
+e, porque estas grandezas são proporcionais, são proporcionais quando tomadas conjuntamente,
+
+$\therefore \magnitudeI + \magnitudeV : \magnitudeV :: \magnitudeVI + \magnitudeIII : \magnitudeVI$ \byref{prop:V.XVIII},\\
+mas $\magnitudeV : \magnitudeII :: \magnitudeVI : \magnitudeIV$ \byref{\hypref},
+
+$\therefore \magnitudeI + \magnitudeV : \magnitudeII :: \magnitudeVI + \magnitudeIII : \magnitudeIV$ \byref{prop:V.XXII}
+
+$\therefore$ Se a primeira, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheorem{Prop. XXV. Teor.}\bylabel{prop:V.XXV}
+\defineNewPicture{
+byMagnitudeSymbolDefine.Ia("wedgeDown", byred, 0);
+byMagnitudeSymbolDefine.III("semicircleDown", byblack, 1);
+byMagnitudeSymbolDefine.IIa("square", byblue, 0);
+byMagnitudeSymbolDefine.IV("rhombus", byyellow, 0);
+}
+\problem{S}{e}{ quatro grandezas da mesma espécie forem proporcionais, a maior e a menor delas juntas são maiores que as outras duas juntas.}
+
+\begin{center}
+Sejam quatro grandezas, $\drawMagnitude{Ia} + \drawMagnitude{III}, \drawMagnitude{IIa} + \drawMagnitude{IV}, \magnitudeIII, \mbox{ e } \magnitudeIV$, da mesma espécie, proporcionais, isto é,\\
+$\magnitudeIa + \magnitudeIII : \magnitudeIIa + \magnitudeIV :: \magnitudeIII : \magnitudeIV$,\\
+e seja $\magnitudeIa + \magnitudeIII$ a maior das quatro, e consequentemente por \byref{prop:V.A,prop:V.XIV}, \magnitudeIV\ é a menor;\\
+então será $\magnitudeIa + \magnitudeIII + \magnitudeIV \mbox{ maior que } \magnitudeIIa + \magnitudeIV + \magnitudeIII$;\\
+$\because \magnitudeIa + \magnitudeIII : \magnitudeIIa + \magnitudeIV :: \magnitudeIII : \magnitudeIV$, %because
+
+$\therefore \magnitudeIa : \magnitudeIIa :: \magnitudeIa + \magnitudeIII : \magnitudeIIa + \magnitudeIV$ \byref{prop:V.XIX},\\
+mas $\magnitudeIa + \magnitudeIII > \magnitudeIIa + \magnitudeIV$ \byref{\hypref},
+
+$\therefore \magnitudeIa > \magnitudeIIa$ \byref{prop:V.A};\\
+a cada uma destas adicione-se $\magnitudeIII + \magnitudeIV$,\\
+$\therefore \magnitudeIa + \magnitudeIII + \magnitudeIV > \magnitudeIIa + \magnitudeIII + \magnitudeIV$.
+
+$\therefore$ Se quatro grandezas, etc.
+\end{center}
+
+\vfill\pagebreak
+
+\startdefinition[10]{Definição X}\bylabel{def:V.X} 
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byyellow}{B}}
+\def\varC{\textcolor{byblue}{C}}
+\def\vararS{\textcolor{byred}{ar^2}}
+\def\varar{\textcolor{byyellow}{ar}}
+\def\vara{\textcolor{byblue}{a}}
+Quando três grandezas são proporcionais, diz-se que a primeira tem para a terceira a razão duplicada daquela que tem para a segunda.
+
+Por exemplo, se $\varA$, $\varB$, $\varC$, forem proporcionais contínuas, isto é, $\varA : \varB :: \varB : \varC$, diz-se que $\varA$ tem para $\varC$ a razão duplicada de $\varA : \varB$;
+
+\begin{center}
+ou $\dfrac{\varA}{\varC} = \mbox{ o quadrado de } \dfrac{\varA}{\varB}$.
+
+Esta propriedade será mais prontamente vista das quantidades $\vararS$, $\varar$, $\vara$, pois $\vararS : \varar :: \varar : \vara$;
+
+e $\dfrac{\vararS}{\vara} = r^2 = \mbox{ o quadrado de } \dfrac{\vararS}{\varar} = r$,\\
+ou de $\vara$, $\varar$, $\vararS$;\\
+pois $\dfrac{\vara}{\vararS} = \dfrac{1}{r^2} = \mbox{ o quadrado de } \dfrac{\vara}{\varar} = \dfrac{1}{r}$.
+\end{center}
+
+\vfill\pagebreak
+
+\startdefinition[11]{Definição XI}\bylabel{def:V.XI} 
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byyellow}{B}}
+\def\varC{\textcolor{byblue}{C}}
+\def\varD{\textcolor{byblack}{D}}
+\def\vararQ{\textcolor{byred}{ar^3}}
+\def\vararS{\textcolor{byyellow}{ar^2}}
+\def\varar{\textcolor{byblue}{ar}}
+\def\vara{\textcolor{byblack}{a}}
+Quando quatro grandezas são proporcionais contínuas, diz-se que a primeira tem para a quarta a razão triplicada daquela que tem para a segunda; e assim por diante, quadruplicada, etc.\ aumentando a denominação ainda pela unidade, em qualquer número de proporcionais.
+
+Por exemplo, sejam $\varA$, $\varB$, $\varC$, $\varD$, quatro proporcionais contínuas, isto é, $\varA : \varB :: \varB : \varC :: \varC : \varD$; diz-se que $\varA$ tem para $\varD$, a razão triplicada de $\varA$ para $\varB$;
+
+\begin{center}
+ou $\dfrac{\varA}{\varD} = \mbox{ o cubo de } \dfrac{\varA}{\varB}$.
+\end{center}
+
+Esta definição será mais bem compreendida, e aplicada a um número maior de grandezas do que quatro que são proporcionais contínuas, como se segue :—
+
+\begin{center}
+Sejam $\vararQ$, $\vararS$, $\varar$, $\vara$, quatro grandezas em proporção contínua, isto é, $\vararQ : \vararS :: \vararS : \varar :: \varar : \vara$,\\
+então $\dfrac{\vararQ}{\vara} = r^3 = \mbox{ o cubo de } \dfrac{\vararQ}{\vararS} = r$.
+\end{center}
+
+Ou, sejam $ar^5$, $ar^4$, $ar^3$, $ar^2$, $ar$, $a$, seis grandezas em proporção, isto é
+
+\begin{center}
+$ar^5 : ar^4 :: ar^4 : ar^3 :: ar^3 : ar^2 :: ar^2 : ar :: ar : a$,\\
+então a razão $\dfrac{ar^5}{a} = r^5 = \mbox{ a quinta potência de } \dfrac{ar^5}{ar^4} = r$
+\end{center}
+
+Ou, sejam $a$, $ar$, $ar^2$, $ar^3$, $ar^4$, cinco grandezas em proporção contínua; então $\dfrac{a}{ar^4} = \dfrac{1}{r^4} = \mbox{ a quarta potência de } \dfrac{a}{ar} = \dfrac{1}{r}$.
+
+\vfill\pagebreak
+
+\startdefinitionAZ[1]{Definição A}\bylabel{def:V.A}
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byred}{B}}
+\def\varC{\textcolor{byred}{C}}
+\def\varD{\textcolor{byred}{D}}
+\def\varE{\textcolor{byblue}{E}}
+\def\varF{\textcolor{byblue}{F}}
+\def\varG{\textcolor{byblue}{G}}
+\def\varH{\textcolor{byblue}{H}}
+\def\varK{\textcolor{byblue}{K}}
+\def\varL{\textcolor{byblue}{L}}
+\def\varM{\textcolor{byyellow}{M}}
+\def\varN{\textcolor{byyellow}{N}}
+Para conhecer uma razão composta :—
+
+Quando há qualquer número de grandezas da mesma espécie, diz-se que a primeira tem para a última delas a razão composta da razão que a primeira tem para a segunda, e da razão que a segunda tem para a terceira, e da razão que a terceira tem para a quarta; e assim por diante, até a última grandeza.
+
+\marginpar{
+~\hfill\fbox{\parbox{0.5\marginparwidth}{\centering
+~$\varA\ \varB\ \varC\ \varD$~\\
+~$\varE\ \varF\ \varG\ \varH\ \varK\ \varL$~\\
+~$\varM\ \varN$~
+}}\hfill~}
+Por exemplo, se $\varA, \varB, \varC, \varD$, forem quatro grandezas da mesma espécie, diz-se que a primeira $\varA$ tem para a última $\varD$ a razão composta da razão de $\varA$ para $\varB$, e da razão de $\varB$ para $\varC$, e da razão de $\varC$ para $\varD$; ou, diz-se que a razão de $\varA$ para $\varD$ é composta das razões de $\varA$ para $\varB$, $\varB$ para $\varC$, e $\varC$ para $\varD$.
+
+E se $\varA$ tiver para $\varB$ a mesma razão que $\varE$ tem para $\varF$, e $\varB$ para $\varC$ a mesma razão que $\varG$ tem para $\varH$, e $\varC$ para $\varD$ a mesma que $\varK$ tem para $\varL$; então por esta definição, diz-se que $\varA$ tem para $\varD$ a razão composta de razões que são as mesmas com as razões de $\varE$ para $\varF$, $\varG$ para $\varH$, e $\varK$ para $\varL$. E a mesma coisa é dizer, $\varA$ tem para $\varD$ a razão composta das razões de $\varE$ para $\varF$, $\varG$ para $\varH$, e $\varK$ para $\varL$.
+
+Do mesmo modo, sendo supostas as mesmas coisas; se $\varM$ tiver para $\varN$ a mesma razão que $\varA$ tem para $\varD$, então por brevidade, diz-se que $\varM$ tem para $\varN$ a razão composta das razões $\varE$ para $\varF$, $\varG$ para $\varH$, e $\varK$ para $\varL$.
+
+\vskip \baselineskip
+
+Esta definição pode ser mais bem compreendida a partir de uma ilustração aritmética ou algébrica; pois, de fato, uma razão composta de várias outras razões, nada mais é do que uma razão que tem por seu antecedente o produto contínuo de todos os antecedentes das razões compostas, e por seu consequente o produto contínuo de todos os consequentes das razões compostas.
+
+\begin{center}
+Assim, a razão composta das razões de\\
+$\textcolor{byred}{2} : \textcolor{byred}{3}$, $\textcolor{byyellow}{4} : \textcolor{byyellow}{7}$, $\textcolor{byblue}{6} : \textcolor{byblue}{11}$, $\textcolor{byblack}{2} : \textcolor{byblack}{5}$,\\
+é a razão de $\textcolor{byred}{2} \times \textcolor{byyellow}{4} \times \textcolor{byblue}{6} \times \textcolor{byblack}{2} : \textcolor{byred}{3} \times \textcolor{byyellow}{7} \times \textcolor{byblue}{11} \times \textcolor{byblack}{5}$,\\
+ou a razão de $96 : 1155$, ou $32 : 385$.
+\end{center}
+
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byred}{B}}
+\def\varC{\textcolor{byyellow}{C}}
+\def\varD{\textcolor{byyellow}{D}}
+\def\varE{\textcolor{byblue}{E}}
+\def\varF{\textcolor{byblue}{F}}
+E das grandezas $\varA, \varB, \varC, \varD, \varE, \varF$, da mesma espécie, $\varA : \varF$ é a razão composta das razões de
+
+\begin{center}
+$\varA : \varB$, $\varB : \varC$, $\varC : \varD$, $\varD : \varE$, $\varE : \varF$;\\
+pois $\varA \times \varB \times \varC \times \varD \times \varE : \varB \times \varC \times \varD \times \varE \times \varF$,\\
+ou $\dfrac{\varA \times \varB \times \varC \times \varD \times \varE}{\varB \times \varC \times \varD \times \varE \times \varF} = \dfrac{\varA}{\varF}$, ou a razão de $\varA : \varF$.
+\end{center}
+
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. F. Teor.}\bylabel{prop:V.F} % Proposition with letters
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byyellow}{B}}
+\def\varC{\textcolor{byyellow}{C}}
+\def\varD{\textcolor{byyellow}{D}}
+\def\varE{\textcolor{byred}{E}}
+\def\varF{\textcolor{byblue}{F}}
+\def\varG{\textcolor{byyellow}{G}}
+\def\varH{\textcolor{byyellow}{H}}
+\def\varK{\textcolor{byyellow}{K}}
+\def\varL{\textcolor{byblue}{L}}
+\problem{R}{azões}{ que são compostas das mesmas razões são as mesmas entre si.}
+
+\begin{center}
+Sejam $\varA : \varB :: \varF : \varG$,\\
+ $\varB : \varC :: \varG : \varH$,\\
+$\varC : \varD :: \varH : \varK$,\\
+e $\varD : \varE :: \varK : \varL$,
+\end{center}
+
+\marginpar{
+~\hfill\fbox{\parbox{0.5\marginparwidth}{\centering
+~$\varA\ \varB\ \varC\ \varD\ \varE$~\\
+~$\varF\ \varG\ \varH\ \varK\ \varL$~
+}}\hfill~}
+Então a razão que é composta pelas razões de $\varA : \varB$, $\varB : \varC$, $\varC : \varD$, $\varD : \varE$, ou a razão de $\varA : \varE$, é a mesma que a razão composta das razões $\varF : \varG$, $\varG : \varH$, $\varH : \varK$, $\varK : \varL$, ou a razão de $\varF : \varL$.
+
+\begin{center}
+Pois $\dfrac{\varA}{\varB} = \dfrac{\varF}{\varG}$,\\
+$\dfrac{\varB}{\varC} = \dfrac{\varG}{\varH}$,\\
+$\dfrac{\varC}{\varD} = \dfrac{\varH}{\varK}$,\\
+e $\dfrac{\varD}{\varE} = \dfrac{\varK}{\varL}$;\\
+$\therefore \dfrac{\varA \times \varB \times \varC \times \varD}{\varB \times \varC \times \varD \times \varE} = \dfrac{\varF \times \varG \times \varH \times \varK}{\varG \times \varH \times \varK \times \varL}$,\\
+e $\therefore \dfrac{\varA}{\varE} = \dfrac{\varF}{\varL}$,\\
+ou a razão de $\varA : \varE$ é a mesma que a razão $\varF : \varL$.
+\end{center}
+
+O mesmo pode ser demonstrado de qualquer número de razões assim circunstanciadas.
+
+\begin{center}
+A seguir, sejam $\varA : \varB :: \varK : \varL$,\\
+ $\varB : \varC :: \varH : \varK$,\\
+$\varC : \varD :: \varG : \varH$,\\
+$\varD : \varE :: \varF : \varG$,
+\end{center}
+
+Então a razão que é composta das razões de $\varA : \varB$, $\varB : \varC$, $\varC : \varD$, $\varD : \varE$, ou a razão de $\varA : \varE$, é a mesma que a razão composta das razões de $\varK : \varL$, $\varH : \varK$, $\varG : \varH$, $\varF : \varG$, ou a razão de $\varF : \varL$
+
+\begin{center}
+Pois $\dfrac{\varA}{\varB} = \dfrac{\varK}{\varL}$,\\
+$\dfrac{\varB}{\varC} = \dfrac{\varH}{\varK}$,\\
+$\dfrac{\varC}{\varD} = \dfrac{\varG}{\varH}$,\\
+e $\dfrac{\varD}{\varE} = \dfrac{\varF}{\varG}$;\\
+$\therefore \dfrac{\varA \times \varB \times \varC \times \varD}{\varB \times \varC \times \varD \times \varE} = \dfrac{\varK \times \varH \times \varG \times \varF}{\varL \times \varK \times \varH \times \varG}$,\\
+e $\therefore \dfrac{\varA}{\varE} = \dfrac{\varF}{\varL}$,\\
+ou a razão de $\varA : \varE$ é a mesma que a razão $\varF : \varL$.
+
+$\therefore$ Razões que são compostas, etc.
+\end{center}
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. G. Teor.}\bylabel{prop:V.G} % Proposition with letters
+\def\varA{\textcolor{byblue}{A}}
+\def\varB{\textcolor{byblue}{B}}
+\def\varC{\textcolor{byblue}{C}}
+\def\varD{\textcolor{byblue}{D}}
+\def\varE{\textcolor{byblue}{E}}
+\def\varF{\textcolor{byblue}{F}}
+\def\varG{\textcolor{byblue}{G}}
+\def\varH{\textcolor{byblue}{H}}
+\def\varP{\textcolor{byred}{P}}
+\def\varQ{\textcolor{byred}{Q}}
+\def\varR{\textcolor{byred}{R}}
+\def\varS{\textcolor{byred}{S}}
+\def\varT{\textcolor{byred}{T}}
+\def\varV{\textcolor{byyellow}{V}}
+\def\varW{\textcolor{byyellow}{W}}
+\def\varX{\textcolor{byyellow}{X}}
+\def\varY{\textcolor{byyellow}{Y}}
+\def\varZ{\textcolor{byyellow}{Z}}
+\problem{S}{e}{ várias razões forem as mesmas para várias razões, cada uma a cada uma, a razão que é composta de razões que são as mesmas para as primeiras razões, cada uma a cada uma, será a mesma para a razão composta de razões que são as mesmas para as outras razões, cada uma a cada uma.}
+
+\begin{center}
+%\unprotect
+%~\hfill\vbox{\halign{\vrule height2.2ex depth1ex\ \hskip 5pt\ # & # & # & # & # & # & # & # \hskip 20pt & # & # & # & # & # \hskip 5pt \vrule \\
+\begin{tabular}{c c c c c c c c c c c c c}
+\noalign{\hrule}
+$\varA$ & $\varB$ & $\varC$ & $\varD$ & $\varE$ & $\varF$ & $\varG$ & $\varH$ &
+$\varP$ & $\varQ$ & $\varR$ & $\varS$ & $\varT$ \\
+$a$ & $b$ & $c$ & $d$ & $e$ & $f$ & $g$ & $h$ &
+$\varV$ & $\varW$ & $\varX$ & $\varY$ & $\varZ$ \\
+\noalign{\hrule}
+%}}\hfill~
+%\protect
+\end{tabular}
+\vskip 0.5\baselineskip
+
+%\unprotect
+\setbox0\vbox{
+%\halign{ # & # & # \\
+\begin{tabular}{c c c}
+$\begin{aligned}
+\mbox{ Se \ } \varA : \varB & :: a : b\\
+\varC : \varD & :: c : d\\
+\varE : \varF & :: e : f\\
+\mbox{ e \ } \varG : \varH & :: g : h\\
+\end{aligned}$ &
+$\begin{aligned}
+\mbox{ e \ } \varA : \varB & :: \varP : \varQ\\
+\varC : \varD & :: \varQ : \varR\\
+\varE : \varF & :: \varR : \varS\\
+\varG : \varH & :: \varS : \varT\\
+\end{aligned}$ &
+$\begin{aligned}
+\mbox{ e \ } a : b & :: \varV : \varW\\
+c : d & :: \varW : \varX\\
+e : f & :: \varX : \varY\\
+f : h & :: \varY : \varZ\\
+\end{aligned}$ \\
+%}
+\end{tabular}
+}
+%\protect
+\box0\hskip-\wd0\hskip\textwidth\box0
+
+então $\varP : \varT = \varV : \varZ$.
+
+$\begin{aligned}
+\mbox{ Pois } \frac{\varP}{\varQ} = \frac{\varA}{\varB}
+	& = \frac{a}{b} = \frac{\varV}{\varW} \\
+\frac{\varQ}{\varR} = \frac{\varC}{\varD}
+	& = \frac{c}{d} = \frac{\varW}{\varX} \\
+\frac{\varR}{\varS} = \frac{\varE}{\varF}
+	& = \frac{e}{f} = \frac{\varX}{\varY} \\
+\frac{\varS}{\varT} = \frac{\varG}{\varH}
+	& = \frac{g}{h} = \frac{\varY}{\varZ} \\
+\end{aligned}$
+
+e $\therefore
+\dfrac{\varP \times \varQ \times \varR \times \varS}
+	{\varQ \times \varR \times \varS \times \varT} =
+\dfrac{\varV \times \varW \times \varX \times \varY}
+	{\varW \times \varX \times \varY \times \varZ}$,
+
+e $\therefore \dfrac{\varP}{\varT} = \dfrac{\varV}{\varZ}$,
+
+ou $\varP : \varT = \varV : \varZ$.
+
+$\therefore$ Se várias razões, etc.
+\end{center}
+\vfill\pagebreak
+
+\starttheoremAZ{Prop. H. Teor.}\bylabel{prop:V.H} % Proposition with letters
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byred}{B}}
+\def\varC{\textcolor{byred}{C}}
+\def\varD{\textcolor{byred}{D}}
+\def\varE{\textcolor{byred}{E}}
+\def\varF{\textcolor{byred}{F}}
+\def\varG{\textcolor{byred}{G}}
+\def\varH{\textcolor{byred}{H}}
+\def\varP{\textcolor{byblue}{P}}
+\def\varQ{\textcolor{byblue}{Q}}
+\def\varR{\textcolor{byblue}{R}}
+\def\varS{\textcolor{byblue}{S}}
+\def\varT{\textcolor{byblue}{T}}
+\def\varX{\textcolor{byblue}{X}}
+\problem{S}{e}{ uma razão que é composta de várias razões for a mesma para uma razão que é composta de várias outras razões; e se uma das primeiras razões, ou a razão que é composta de várias delas, for a mesma para uma das últimas razões, ou para a razão que é composta de várias delas; então a razão restante das primeiras, ou, se houver mais de uma, a razão composta das razões restantes, será a mesma para a razão restante das últimas, ou, se houver mais de uma, para a razão, composta destas razões restantes.}
+
+\marginpar{
+~\hfill\fbox{\parbox{0.5\marginparwidth}{\centering
+~$\varA\ \varB\ \varC\ \varD\ \varE\ \varF\ \varG\ \varH$~\\
+~$\varP\ \varQ\ \varR\ \varS\ \varT\ \varX$~\\
+}}\hfill~}
+Sejam $\varA : \varB$, $\varB : \varC$, $\varC : \varD$, $\varD : \varE$, $\varE : \varF$, $\varF : \varG$, $\varG : \varH$, as primeiras razões, e $\varP : \varQ$, $\varQ : \varR$, $\varR : \varS$, $\varS : \varT$, $\varT : \varX$, as outras razões; também, seja $\varA : \varH$, que é composta das primeiras razões, a mesma que a razão de $\varP : \varX$, que é a razão composta das outras razões; e, seja a razão de $\varA : \varE$, que é composta das razões de $\varA : \varB$, $\varB : \varC$, $\varC : \varD$, $\varD : \varE$, a mesma que a razão de $\varP : \varR$, que é composta das razões $\varP : \varQ$, $\varQ : \varR$.
+
+Então a razão que é composta das primeiras razões restantes, isto é, a razão composta das razões $\varE : \varF$, $\varF : \varG$, $\varG : \varH$, isto é, a razão de $\varE : \varH$, será a mesma que a razão de $\varR : \varX$, que é composta das razões de $\varR : \varS$, $\varS : \varT$, $\varT : \varX$, as outras razões restantes.
+
+\begin{center}
+Porque $\dfrac
+{\varA \times \varB \times \varC \times \varD \times \varE \times \varF \times \varG}
+{\varB \times \varC \times \varD \times \varE \times \varF \times \varG \times \varH} =
+\dfrac
+{\varP \times \varQ \times \varR \times \varS \times \varT}
+{\varQ \times \varR \times \varS \times \varT \times \varX}$,
+
+ou $\dfrac
+{\varA \times \varB \times \varC \times \varD}
+{\varB \times \varC \times \varD \times \varE}
+\times
+\dfrac
+{\varE \times \varF \times \varG}
+{\varF \times \varG \times \varH} =
+\dfrac
+{\varP \times \varQ}
+{\varQ \times \varR}
+\times
+\dfrac
+{\varR \times \varS \times \varT}
+{\varS \times \varT \times \varX}$,
+
+e $\dfrac
+{\varA \times \varB \times \varC \times \varD}
+{\varB \times \varC \times \varD \times \varE} =
+\dfrac
+{\varP \times \varQ}
+{\varQ \times \varR}$
+
+$\therefore \dfrac
+{\varE \times \varF \times \varG}
+{\varF \times \varG \times \varH} =
+\dfrac
+{\varR \times \varS \times \varT}
+{\varS \times \varT \times \varX}$,
+
+$\therefore \dfrac{\varE}{\varH} = \dfrac{\varR}{\varX}$,
+
+$\therefore \varE : \varH = \varR : \varX$.
+
+$\therefore$ Se uma razão que, etc.
+\end{center}
+\vfill\pagebreak
+
+\starttheoremAZ[11]{Prop. K. Teor.}\bylabel{prop:V.K} % Proposition with letters
+\def\varA{\textcolor{byred}{A}}
+\def\varB{\textcolor{byred}{B}}
+\def\varC{\textcolor{byred}{C}}
+\def\varD{\textcolor{byred}{D}}
+\def\varE{\textcolor{byred}{E}}
+\def\varF{\textcolor{byred}{F}}
+\def\varG{\textcolor{byred}{G}}
+\def\varH{\textcolor{byred}{H}}
+\def\varK{\textcolor{byred}{K}}
+\def\varL{\textcolor{byred}{L}}
+\def\varM{\textcolor{byred}{M}}
+\def\varN{\textcolor{byred}{N}}
+\def\varO{\textcolor{byyellow}{O}}
+\def\varP{\textcolor{byyellow}{P}}
+\def\varQ{\textcolor{byyellow}{Q}}
+\def\varR{\textcolor{byyellow}{R}}
+\def\varS{\textcolor{byyellow}{S}}
+\def\varT{\textcolor{byyellow}{T}}
+\def\varV{\textcolor{byyellow}{V}}
+\def\varW{\textcolor{byyellow}{W}}
+\def\varX{\textcolor{byyellow}{X}}
+\def\varY{\textcolor{byyellow}{Y}}
+\def\vara{\textcolor{byblue}{a}}
+\def\varb{\textcolor{byblue}{b}}
+\def\varc{\textcolor{byblue}{c}}
+\def\vard{\textcolor{byblue}{d}}
+\def\vare{\textcolor{byblue}{e}}
+\def\varf{\textcolor{byblue}{f}}
+\def\varg{\textcolor{byblue}{g}}
+\problem{S}{e}{ houver qualquer número de razões, e qualquer número de outras razões, tais que a razão que é composta de razões, que são as mesmas para as primeiras razões, cada uma a cada uma, é a mesma para a razão que é composta de razões, que são as mesmas, cada uma a cada uma, para as últimas razões—e se uma das primeiras razões, ou a razão que é composta de razões, que são as mesmas para várias das primeiras razões, cada uma a cada uma, for a mesma para uma das últimas razões, ou para a razão que é composta de razões, que são as mesmas, cada uma a cada uma, para várias das últimas razões—então a razão restante das primeiras; ou, se houver mais de uma, a razão que é composta de razões, que são as mesmas, cada uma a cada uma, para as razões restantes das primeiras, será a mesma para a razão restante das últimas; ou, se houver mais de uma, para a razão que é composta de razões, que são as mesmas, cada uma a cada uma, para estas razões restantes.}
+
+%\unprotect
+%~\hfill\vbox{\halign{\vrule height2.2ex depth1ex\ \hskip 2pt\
+%#&#& #&#& #&#& #&#& #&#& #&# & \hfil#\hfil
+%\hskip 2pt \vrule \\
+\begin{center}
+\noindent\begin{tabular}{c c c c c c c c c c c c c}
+\noalign{\hrule}
+& & & & & & & $h$ & $k$ & $m$ & $n$ & $s$ & \\
+$\varA$ & $\varB$, & $\varC$ & $\varD$, & $\varE$ & $\varF$, & $\varG$ & $\varH$, & $\varK$ & $\varL$, & $\varM$ & $\varN$ & $\vara\ \varb\ \varc\ \vard\ \vare\ \varf\ \varg$ \\
+$\varO$ & $\varP$, & $\varQ$ & $\varR$, & $\varS$ & $\varT$, & $\varV$ & $\varW$, & $\varX$ & $\varY$ & & & $h\ k\ l\ m\ n\ p$ \\
+& & $a$ & $b$ & $k$ & $m$ & & $e$ & $f$ & $g$ & & & \\
+\noalign{\hrule}
+\end{tabular}
+\end{center}
+%}}\hfill~
+%\protect
+
+Sejam $\varA : \varB$, $\varC : \varD$, $\varE : \varF$, $\varG : \varH$, $\varK : \varL$, $\varM : \varN$, as primeiras razões, e $\varO : \varP$, $\varQ : \varR$, $\varS : \varT$, $\varV : \varW$, $\varX : \varY$, as outras razões;
+
+\begin{center}
+$\begin{aligned}
+\mbox{e sejam }
+\varA : \varB &= \vara : \varb ,\\
+\varC : \varD &= \varb : \varc ,\\
+\varE : \varF &= \varc : \varf ,\\
+\varG : \varH &= \vard : \vare ,\\
+\varK : \varL &= \vare : \varf ,\\
+\varM : \varN &= \varf : \varg .
+\end{aligned}$
+\end{center}
+
+Então, pela definição de uma razão composta, a razão de $\vara : \varg$ é composta das razões de $\vara : \varb$, $\varb : \varc$, $\varc : \vard$, $\vard : \vare$, $\vare : \varf$, $\varf : \varg$, que são as mesmas que a razão de $\varA : \varB$, $\varC : \varD$, $\varE : \varF$, $\varG : \varH$, $\varK : \varL$, $\varM : \varN$, cada uma a cada uma.
+
+\begin{center}
+$\begin{aligned}
+\mbox{Também, }
+\varO : \varP &= h : k ,\\
+\varQ : \varR &= k : l ,\\
+\varS : \varT &= l : m ,\\
+\varV : \varW &= m : n ,\\
+\varX : \varY &= n : p ,\\
+\end{aligned}$
+\end{center}
+
+Então será a razão de $h : p$ a razão composta das razões de $h : k$, $k : l$, $l : m$, $m : n$, $n : p$, que são as mesmas que as razões de $\varO : \varP$, $\varQ : \varR$, $\varS : \varT$, $\varV : \varW$, $\varX : \varY$, cada uma a cada uma.
+
+\begin{center}
+$\therefore$ pela hipótese $\vara : \varg = h : p$.
+\end{center}
+
+Também, seja a razão que é composta das razões de $\varA : \varB$, $\varC : \varD$, duas das primeiras razões (ou as razões de $\vara : \varc$ pois $\varA : \varB = \vara : \varb$, e $\varC : \varD = \varb : \varc$), a mesma que a razão de $a : d$, que é composta das razões de $a : b$, $b : c$, $c : d$, que são as mesmas que as razões de $\varO : \varP$, $\varQ : \varR$, $\varS : \varT$, três das outras razões.
+
+E sejam as razões de $h : s$, que é composta das razões de $h : k$, $k : m$, $m : n$, $n : s$, que são as mesmas que as primeiras razões restantes, a saber, $\varE : \varF$, $\varG : \varH$, $\varK : \varL$, $\varM : \varN$; também, seja a razão de $e : g$, aquela que é composta das razões $e : f$ , $f : g$, que são as mesmas, cada uma a cada uma, para as outras razões restantes, a saber $\varV : \varW$, $\varX : \varY$. Então as razões de $h : s$ serão as mesmas que a razão de $e : g$; ou $h : s = e : g$.
+
+\begin{center}
+Pois $\dfrac
+{\varA \times \varC \times \varE \times \varG \times \varK \times \varM}
+{\varB \times \varD \times \varF \times \varH \times \varL \times \varN}
+=
+\dfrac
+{\vara \times \varb \times \varc \times \vard \times \vare \times \varf}
+{\varb \times \varc \times \vard \times \vare \times \varf \times \varg}$,
+
+e $\dfrac
+{\varO \times \varQ \times \varS \times \varV \times \varX}
+{\varP \times \varR \times \varT \times \varW \times \varY}
+=
+\dfrac
+{h \times k \times l \times m \times n}
+{k \times l \times m \times n \times p}$,\\
+pela composição das razões;
+
+$\therefore \dfrac
+{\vara \times \varb \times \varc \times \vard \times \vare \times \varf}
+{\varb \times \varc \times \vard \times \vare \times \varf \times \varg}
+=
+\dfrac
+{h \times k \times l \times m \times n}
+{k \times l \times m \times n \times p}$ \byref{\hypref},
+
+ou $\dfrac{\vara \times \varb}{\varb \times \varc}
+\times
+\dfrac
+{\varc \times \vard \times \vare \times \varf}
+{\vard \times \vare \times \varf \times \varg}
+=
+\dfrac
+{h \times k \times l}
+{k \times l \times m}
+\times
+\dfrac
+{m \times n}
+{n \times p}$,
+
+mas $\dfrac{\vara \times \varb}{\varb \times \varc} = \dfrac{\varA \times \varC}{\varB \times \varD}
+=
+\dfrac
+{\varO \times \varQ \times \varS}
+{\varP \times \varR \times \varT}
+=
+\dfrac{a \times b \times c}{b \times c \times d}
+=
+\dfrac{h \times k \times l}{k \times l \times m}$;
+
+$\therefore
+\dfrac
+{\varc \times \vard \times \vare \times \varf}
+{\vard \times \vare \times \varf \times \varg}
+=
+\dfrac
+{m \times n}
+{n \times p}$.
+
+E $\dfrac
+{\varc \times \vard \times \vare \times \varf}
+{\vard \times \vare \times \varf \times \varg}
+= \dfrac
+{h \times k \times l \times m \times n}
+{k \times l \times m \times n \times p}$ \byref{\hypref},
+
+e $\dfrac
+{m \times n}
+{n \times p}
+=
+\dfrac
+{e \times f}
+{f \times g}$ \byref{\hypref},
+
+$\therefore \dfrac
+{h \times k \times l \times m \times n}
+{k \times l \times m \times n \times p}
+= \dfrac{e f}{f g}$,
+
+$\therefore \dfrac{h}{s} = \dfrac{e}{g}$,\\
+$\therefore h : s = e : g$.
+
+$\therefore$ Se houver qualquer número, etc.
+\end{center}
+\newpage
+\thispagestyle{empty}

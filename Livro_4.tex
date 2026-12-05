@@ -1,0 +1,1254 @@
+\part{Livro IV}
+
+\chapter*{Definições}
+
+\startdefinition{}\bylabel{def:IV.I}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H;
+A := (0, 0);
+B := (1/2u, u);
+C := (2u, 3/2u);
+D := (4/3u, -1/2u);
+E := 1/2[A, B];
+F := 1/2[B, C];
+G := 1/2[C, D];
+H := 1/2[D, A];
+draw byPolygon(E,F,G,H)(byred);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(AB,BC,CD,DA);
+}\drawCurrentPictureInMargin[inside]
+Diz-se que uma figura retilínea está \emph{inscrita em} outra, quando todos os pontos angulares da figura inscrita estão sobre os lados da figura na qual se diz que ela está inscrita.
+
+\startdefinition{}\bylabel{def:IV.II}
+Diz-se que uma figura está \emph{circunscrita em torno de} outra figura, quando todos os lados da figura circunscrita passam pelos pontos angulares da outra figura.
+
+\startdefinition{}\bylabel{def:IV.III}
+\defineNewPicture{
+angleScale := 3/4;
+pair A, B, C, D, O;
+numeric r;
+r := 4/5u;
+A := (r, 0);
+B := (0, r);
+C := (-r, 0);
+D := (0, -r);
+O := (0, 0);
+byAngleDefine(A, B, C, byred, SOLID_SECTOR);
+byAngleDefine(B, C, D, byred, SOLID_SECTOR);
+byAngleDefine(C, D, A, byred, SOLID_SECTOR);
+byAngleDefine(D, A, B, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(-1)(DA,CD,BC,AB);
+draw byCircleR(O, r, byblack, 0, 0, 1);
+}
+\drawCurrentPictureInMargin[inside]
+Diz-se que uma figura retilínea está \emph{inscrita em} um círculo, quando o vértice de cada ângulo de uma figura está em uma circunferência do círculo.
+
+\startdefinition{}\bylabel{def:IV.IV}
+\defineNewPicture{
+pair A, B, C, D, O;
+numeric r;
+r := 2/3u;
+A := (r, r);
+B := (-r, r);
+C := (-r, -r);
+D := (r, -r);
+O := (0, 0);
+draw byPolygon(A,B,C,D)(byred);
+draw byArbitraryFigure.ABCDo(A--B--C--D--cycle, byred, 0, 0);
+draw byFilledCircleSector(O, r, 0, 8, white);
+}\drawCurrentPictureInMargin[inside]
+Diz-se que uma figura retilínea está \emph{circunscrita em torno de} um círculo, quando cada um dos seus lados é uma tangente ao círculo.
+
+\startdefinition{}\bylabel{def:IV.V}
+\defineNewPicture{
+pair A, B, C, D, E, F, O;
+numeric r[];
+r1 := 3/4u;
+A := dir(0)*r1;
+B := dir(60)*r1;
+C := dir(120)*r1;
+D := dir(180)*r1;
+E := dir(240)*r1;
+F := dir(300)*r1;
+r2 := abs(1/2[A, B]);
+O := (0, 0);
+draw byPolygon(A,B,C,D,E,F)(byblue);
+draw byArbitraryFigure.ABCDEFo(A--B--C--D--E--F--cycle, byblue, 0, 0);
+draw byFilledCircleSector(O, r2, 0, 8, white);
+}\drawCurrentPictureInMargin[inside]
+Diz-se que um círculo está \emph{inscrito em} uma figura retilínea, quando cada lado da figura é uma tangente ao círculo.
+
+\vfill\pagebreak
+
+\startdefinition{}\bylabel{def:IV.VI}
+\defineNewPicture[1/2]{
+pair A, B, C, D, E, F, G, H, K, I;
+numeric r;
+A := (0, 0);
+B := (3u, 7/3u);
+C := (7/2u, 0);
+D = whatever[A, B] = whatever[C, C shifted dir(angle(C-A)) shifted dir(angle(C-B))];
+E = whatever[B, C] = whatever[A, A shifted dir(angle(A-B)) shifted dir(angle(A-C))];
+F = whatever[C, A] = whatever[B, B shifted dir(angle(B-C)) shifted dir(angle(B-A))];
+I = whatever[C, D] = whatever[A, E];
+G = whatever[A, B] = whatever[I, I shifted ((A-B) rotated 90)];
+H = whatever[B, C] = whatever[I, I shifted ((B-C) rotated 90)];
+K = whatever[C, A] = whatever[I, I shifted ((C-A) rotated 90)];
+r := abs(D-I);
+draw byPolygon(G,H,K)(byblue);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(AB,BC,CA);
+draw byCircleR(I, r, byblack, 0, 0, -1);
+}\drawCurrentPictureInMargin[inside]
+Diz-se que um círculo está \emph{circunscrito em torno de} uma figura retilínea, quando uma circunferência passa pelo vértice de cada ângulo de uma figura.
+
+\drawPolygon{GHK} está circunscrito.
+
+\startdefinition{}\bylabel{def:IV.VII}
+\defineNewPicture{
+pair A, B, O;
+numeric r;
+r := 3/4u;
+O := (0, 0);
+A := dir(0)*r;
+B := dir(100)*r;
+draw byLine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byCircleR(O, r, byblue, 0, 0, 0);
+}\drawCurrentPictureInMargin[inside]
+Diz-se que uma linha reta está \emph{inscrita em} um círculo, quando as suas extremidades estão em uma circunferência.
+
+\vskip 1cm
+
+O quarto Livro dos Elementos é dedicado à solução de problemas, principalmente relativos à inscrição e circunscrição de polígonos regulares e círculos.
+
+Um polígono regular é aquele cujos ângulos e lados são iguais.
+
+\vfill\pagebreak
+
+\startproblem{Prop. I. Prob.}\bylabel{prop:IV.I}
+\defineNewPicture{
+pair A, B, C, E, G, H, O;
+numeric r[];
+path cr[];
+r1 := 4/3u;
+r2 := 7/4u;
+O := (0, 0);
+B := (r1, 0) shifted O;
+C := (-r1, 0) shifted O;
+cr1 := (fullcircle scaled 2r1) shifted O;
+cr2 := (fullcircle scaled 2r2) shifted C;
+A := cr1 intersectionpoint (subpath (0, 2) of cr2);
+E := (B--C) intersectionpoint cr2;
+G := (xpart(lrcorner(cr1)), ypart(lrcorner(cr2)));
+H := G shifted (-r2, 0);
+draw byLine(B, E, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, C, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(A, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byCircleR(O, r1, byyellow, 0, 0, 0);
+draw byCircle.C(C, E, byblue, 0, 0, 0);
+draw byLabelsOnCircle(C, B)(O);
+draw byLabelsOnPolygon(C, A, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(C, E, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+draw byLabelsOnPolygon(G, H, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{ um círculo dado \drawCircle{O} colocar uma linha reta, igual a uma linha reta dada (\drawUnitLine{GH}), não maior que o diâmetro do círculo.}
+
+\begin{center}
+Trace \drawUnitLine{CB}, o diâmetro de \circleO;\\
+e se $\drawUnitLine{CB} = \drawUnitLine{GH}$, então o problema está resolvido.
+
+Mas se \drawUnitLine{CB} não for igual a \drawUnitLine{GH},\\
+$\drawUnitLine{CB} > \drawUnitLine{GH}$ \byref{\hypref};
+
+faça $\drawUnitLine{EC} = \drawUnitLine{GH}$ \byref{prop:I.III}\\
+com \drawUnitLine{EC} como raio,\\
+descreva \drawCircle{C}, cortando \circleO, \\
+e trace \drawUnitLine{AC}, que é uma linha requerida.
+
+Pois $\drawUnitLine{AC} = \drawUnitLine{EC} = \drawUnitLine{GH}$ \byref{def:I.XV,\constref}.
+\end{center}
+
+\qed
+
+\startproblem{Prop. II. Prob.}\bylabel{prop:IV.II}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, O, d;
+numeric r;
+path cr;
+r := 7/4u;
+O := (0, 0);
+cr := (fullcircle scaled 2r) shifted O;
+A := (0, -r) shifted O;
+G := (-r, -r) shifted O;
+H := (r, -r) shifted O;
+D := (0, 0);
+E := (-1/2r, 4/3r);
+F := (3/4r, r);
+d := -1/2[ulcorner(D--E--F), lrcorner(D--E--F)] shifted (0, -2r);
+D := D shifted d;
+E := E shifted d;
+F := F shifted d;
+C := (subpath (-1, 5) of cr) intersectionpoint (A -- A shifted (dir(angleValue(F, E, D))*2r));
+B := (subpath (-1, 5) of cr) intersectionpoint (A -- A shifted (dir(180-angleValue(D, F, E))*2r));
+byAngleDefine(C, B, A, byblack, SOLID_SECTOR);
+byAngleDefine(A, C, B, byblack, ARC_SECTOR);
+byAngleDefine(G, A, B, byyellow, SOLID_SECTOR);
+byAngleDefine(B, A, C, byred, SOLID_SECTOR);
+byAngleDefine(C, A, H, byblue, SOLID_SECTOR);
+byAngleDefine(F, E, D, byblue, SOLID_SECTOR);
+byAngleDefine(E, D, F, byred, SOLID_SECTOR);
+byAngleDefine(D, F, E, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byArbitraryFigure.BAC(B--A--C, byblack, 0, 1);
+draw byArbitraryFigure.BAC(D--E--F--cycle, byblack, 0, 1);
+draw byLine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byCircleR(O, r, byblack, 0, 0, 0);
+draw byLabelsOnCircle(A, B, C)(O);
+draw byLabelsOnPolygon(D, E, F)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(H, G, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{ um círculo dado \drawCircle{O} inscrever um triângulo equiângulo a um triângulo dado.}
+
+\begin{center}
+A qualquer ponto do círculo dado trace \drawUnitLine{GH}, uma tangente \byref{prop:III.XVII};
+
+e no ponto de contato faça $\drawAngle{CAH} = \drawAngle{E}$ \byref{prop:I.XXIII}
+
+e do mesmo modo $\drawAngle{GAB} = \drawAngle{F}$,
+
+e trace \drawUnitLine{BC}.
+
+$\because \drawAngle{CAH} = \drawAngle{E}$ \byref{\constref}\\ %Because
+e $\drawAngle{CAH} = \drawAngle{B}$ \byref{prop:III.XXXII}\\
+$\therefore \drawAngle{B} = \drawAngle{E}$;\\
+também $\drawAngle{C} = \drawAngle{F}$ pela mesma razão.
+
+$\therefore \drawAngle{BAC} = \drawAngle{D}$ \byref{prop:I.XXXII},
+\end{center}
+
+\noindent e portanto o triângulo inscrito no círculo é equiângulo ao dado.
+
+\qed
+
+\startproblem{Prop. III. Prob.}\bylabel{prop:IV.III}
+\defineNewPicture[3/5]{
+byAngleMacroName[3] := "byAngleMSectors";
+vardef byAngleMSectors (expr angleArc, angleColor)(suffix angleOptionalColors) =
+    save p;
+    path p[];
+    p1 := (subpath(0, arctime (1/3arclength(angleArc)) of angleArc) of angleArc) scaled (angleSize*angleScale);
+    p2 := (subpath(arctime (1/3arclength(angleArc)) of angleArc, arctime(2/3arclength(angleArc)) of angleArc) of angleArc) scaled (angleSize*angleScale);
+    p3 := (subpath(arctime (2/3arclength(angleArc)) of angleArc, length(angleArc)) of angleArc) scaled (angleSize*angleScale);
+    image(
+        fill ((0, 0)--p1--cycle) withcolor angleOptionalColors[0];
+        fill ((0, 0)--p2--cycle) withcolor angleColor;
+        fill ((0, 0)--p3--cycle) withcolor angleOptionalColors[1];
+    )
+enddef;
+pair A, B, C, D, E, F, G, H, K, L, M, N, d;
+numeric r;
+r := 5/4u;
+d := (-4/3r, 11/5r);
+D := (0, 0) shifted d;
+E := (1/3r, -r) shifted d;
+F := (-5/6r, -r) shifted d;
+G := 4/3[F, E];
+H := 4/3[E, F];
+K := (0, 0);
+C := (0, -r) shifted K;
+A := (dir(-90+angleValue(D, F, H))*r) shifted K;
+B := (dir(-90-angleValue(G, E, D))*r) shifted K;
+L = whatever[C, C shifted (dir(angle(C-K) + 90))] = whatever[A, A shifted (dir(angle(A-K) + 90))];
+M = whatever[B, B shifted (dir(angle(B-K) + 90))] = whatever[A, L];
+N = whatever[B, M] = whatever[C, L];
+byAngleDefine(D, F, H, byyellow, SOLID_SECTOR);
+byAngleDefine(C, K, A, byyellow, SOLID_SECTOR);
+byAngleDefine(G, E, D, byblue, SOLID_SECTOR);
+byAngleDefine(B, K, C, byblue, SOLID_SECTOR);
+byAngleDefine(M, L, N, byred, SOLID_SECTOR);
+byAngleDefine(D, F, E, byred, SOLID_SECTOR);
+byAngleDefine(L, N, M, byblack, ARC_SECTOR);
+byAngleDefine(F, E, D, byblack, ARC_SECTOR);
+byAngleDefineExtended(N, M, L, byblack, 3)(byblue, byred);
+byAngleDefineExtended(E, D, F, byblack, 3)(byblue, byred);
+byAngleDefine(K, A, L, byblack, SOLID_SECTOR);
+byAngleDefine(L, C, K, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byArbitraryFigure.FDE(F--D--E, byblack, 0, 1);
+byLineDefine(N, L, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, M, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(M, N, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(K, C, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byArbitraryFigure.AKB(A--K--B, byblack, 0, 1);
+draw byCircleR(K, r, byred, 0, 0, -1);
+draw byNamedLineSeq(0)(NL,LM,MN);
+byArbitraryFigureDefine.LAKC(L--A--K--C--cycle, byblack, 0, 1);
+draw byLabelsOnPolygon(L, A, M, B, N, C)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(G, E, F, H, noPoint)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, D, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, K, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{ torno de um círculo dado \drawCircle[middle][1/3]{K} circunscrever um triângulo equiângulo a um triângulo dado.}
+
+\begin{center}
+Prolongue qualquer lado \drawUnitLine{GH}, do triângulo dado em ambos os sentidos;
+
+a partir do centro do círculo dado trace \drawUnitLine{KC}, qualquer raio.
+
+Faça $\drawAngle{CKA} = \drawAngle{DFH}$ \byref{prop:I.XXIII}\\
+e $\drawAngle{BKC} = \drawAngle{GED}$.
+
+Nas extremidades dos raios, trace \drawUnitLine{NL}, \drawUnitLine{LM} e \drawUnitLine{MN}, tangentes ao círculo dado. \byref{prop:III.XVII}
+
+Os quatro ângulos de
+\drawFromCurrentPicture[bottom]{
+startTempAngleScale(2/3);
+draw byNamedAngleResized(A, C, L, CKA);
+draw byNamedArbitraryFigure(LAKC);
+draw byLabelsOnPolygon(L, A, K, C)(ALL_LABELS, 0);
+stopTempAngleScale;
+},
+tomados juntos são iguais a quatro ângulos retos. \byref{prop:I.XXXII}
+
+mas \drawAngle{C} e \drawAngle{A} são ângulos retos \byref{\constref}
+
+$\therefore \drawAngle{L} + \drawAngle{CKA} = \drawTwoRightAngles$, dois ângulos retos
+
+mas $\drawAngle{EFH} = \drawTwoRightAngles$ \byref{prop:I.XIII}\\
+e $\drawAngle{CKA} = \drawAngle{DFH}$ \byref{\constref} e $\therefore \drawAngle{L} = \drawAngle{DFE}$.
+
+Da mesma maneira pode ser demonstrado que\\
+$\drawAngle{N} = \drawAngle{FED}$;
+
+$\therefore \drawAngle{M} = \drawAngle{D}$ \byref{prop:I.XXXII}\\
+e portanto o triângulo circunscrito em torno do círculo dado é equiângulo ao triângulo dado.
+\end{center}
+
+\qed
+
+\startproblem{Prop. IV. Prob.}\bylabel{prop:IV.IV}
+\defineNewPicture{
+pair A, B, C, D, E, F, G;
+numeric r;
+A := (0, 0);
+B := (-3/2u, -3u);
+C := (3u, -3u);
+D = whatever[A, A shifted (unitvector(B-A) + unitvector(C-A))] = whatever[B, B shifted (unitvector(A-B) + unitvector(C-B))];
+E = whatever[D, D shifted ((A-B) rotated 90)] = whatever[A, B];
+F = whatever[D, D shifted ((B-C) rotated 90)] = whatever[B, C];
+G = whatever[D, D shifted ((C-A) rotated 90)] = whatever[A, C];
+r := abs(E-D);
+byAngleDefine(B, E, D, byred, SOLID_SECTOR);
+byAngleDefine(D, F, B, byred, SOLID_SECTOR);
+byAngleDefine(E, B, D, byblue, SOLID_SECTOR);
+byAngleDefine(D, B, F, byyellow, SOLID_SECTOR);
+byAngleDefine(G, C, D, byblack, SOLID_SECTOR);
+byAngleDefine(D, C, F, byblack, ARC_SECTOR);
+byAngleDefine(E, D, F, byblack, ARC_SECTOR);
+draw byNamedAngleResized();
+draw byLine(E, D, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, D, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CD,BD);
+byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BC,CA);
+draw byCircle.D(D, G, byblack, 0, 0, -1);
+byLineDefine(B, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(B, E, A, G, C, F)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(E, D, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{ um triângulo dado \drawFromCurrentPicture[bottom]{
+startTempScale(1/4);
+startAutoLabeling;
+draw byNamedLineSeq(0)(CA,BC,AB);
+stopAutoLabeling;
+stopTempScale;
+} inscrever um círculo.}
+
+Bissecte \drawAngle{FBE} e \drawAngle{GCF} \byref{prop:I.IX} por \drawUnitLine{BD} e \drawUnitLine{CD}; a partir do ponto onde essas linhas se encontram trace \drawUnitLine{FD}, \drawUnitLine{ED} e \drawUnitLine{GD} respectivamente perpendiculares a \drawUnitLine{BC}, \drawUnitLine{AB} e \drawUnitLine{CA}.
+
+\begin{center}
+Em
+\drawFromCurrentPicture{
+startTempScale(3/4);
+draw byNamedAngle(F, DBF);
+startAutoLabeling;
+draw byNamedLineSeq(0)(BD,FD,BF);
+stopAutoLabeling;
+stopTempScale;
+}
+e
+\drawFromCurrentPicture{
+startTempScale(3/4);
+draw byNamedAngle(E, EBD);
+startAutoLabeling;
+draw byNamedLineSeq(0)(BE,ED,BD);
+stopAutoLabeling;
+stopTempScale;
+}\\
+$\drawAngle{DBF} = \drawAngle{EBD}$, $\drawAngle{F} = \drawAngle{E}$ e \drawUnitLine{BD} comum,\\
+$\therefore \drawUnitLine{ED} = \drawUnitLine{FD}$ \byref{prop:I.IV,prop:I.XXVI}.
+
+Do mesmo modo, pode ser mostrado também que $\drawUnitLine{GD} = \drawUnitLine{FD}$,
+
+$\therefore \drawUnitLine{FD} = \drawUnitLine{ED} = \drawUnitLine{GD}$;
+\end{center}
+
+daí com qualquer uma dessas linhas como raio, descreva \drawCircle[middle][1/2]{D} e ele passará pelas extremidades das outras duas; e os lados do triângulo dado, sendo perpendiculares aos três raios nas suas extremidades, tocam o círculo \byref{prop:III.XVI}, o qual está portanto inscrito no triângulo dado.
+
+\qed
+
+\startproblem{Prop. V. Prob.}\bylabel{prop:IV.V}
+\defineNewPicture[1]{
+def proptmp (expr a, b, c, s) =
+pair A, B, C, D, E, F;
+numeric r;
+r := 7/4u;
+F := s;
+A := (dir(a)*r) shifted F;
+B := (dir(b)*r) shifted F;
+C := (dir(c)*r) shifted F;
+D := 1/2[A, B];
+E := 1/2[A, C];
+byAngleDefine(A, D, F, byred, SOLID_SECTOR);
+byAngleDefine(F, D, B, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(D, F, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, F, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(A, F, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, B, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AD,DB);
+byLineDefine(B, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, F, byblack, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(BF,CF);
+if (sind(b)<>-sind(c)):
+draw byLine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+fi;
+byLineDefine(C, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, A, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CE,EA);
+draw byCircleR(F, r, byblack, 0, 0, 0);
+draw byLabelsOnCircle(A, B, C)(F);
+draw byLabelsOnPolygon(B, D, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, E, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(C, F, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+enddef;
+proptmp(100, 170, 10, (0, -8u));
+proptmp(80, 160, -20, (0, -4u));
+proptmp(100, 200, -30, (0, 0));
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ descrever um círculo em torno de um triângulo dado.}
+
+Faça $\drawUnitLine{AD} = \drawUnitLine{DB}$ e $\drawUnitLine{CE} = \drawUnitLine{EA}$ \byref{prop:I.X}
+
+A partir dos pontos de bisseção trace \drawUnitLine{DF} e \drawUnitLine{EF} $\perp$ \drawUnitLine{AD} e \drawUnitLine{CE} respectivamente \byref{prop:I.XI}, e a partir do seu ponto de concurso trace \drawUnitLine{BF}, \drawUnitLine{AF} e \drawUnitLine{CF} e descreva um círculo com qualquer uma delas, e será o círculo requerido.
+
+\begin{center}
+Em
+\drawFromCurrentPicture{
+draw byNamedAngle(FDB);
+startAutoLabeling;
+draw byNamedLineSeq(0)(DF,BF,DB);
+stopAutoLabeling;
+}
+e
+\drawFromCurrentPicture{
+draw byNamedAngle(ADF);
+startAutoLabeling;
+draw byNamedLineSeq(0)(AF,DF,AD);
+stopAutoLabeling;
+}\\
+$\drawUnitLine{DB} = \drawUnitLine{AD}$ \byref{\constref},\\
+\drawUnitLine{DF} comum,\\
+$\drawAngle{FDB} = \drawAngle{ADF}$ \byref{\constref},
+
+$\therefore \drawUnitLine{AF} = \drawUnitLine{BF}$ \byref{prop:I.IV}.
+
+Do mesmo modo pode ser mostrado que $\drawUnitLine{CF} = \drawUnitLine{AF}$.
+\end{center}
+
+$\therefore \drawUnitLine{AF} = \drawUnitLine{BF} = \drawUnitLine{CF}$; e portanto um círculo descrito a partir do concurso dessas três linhas com qualquer uma delas como um raio circunscreverá o triângulo dado.
+
+\qed
+
+\startproblem{Prop. VI. Prob.}\bylabel{prop:IV.VI}
+\defineNewPicture{
+pair A, B, C, D, E;
+numeric r;
+r := 7/4u;
+E := (0, 0);
+A := (0, r);
+B := (-r, 0);
+C := (0, -r);
+D := (r, 0);
+byAngleDefine(D, A, B, byyellow, SOLID_SECTOR);
+byAngleDefine(C, D, A, byblack, SOLID_SECTOR);
+byAngleDefine(A, E, B, byblue, SOLID_SECTOR);
+byAngleDefine(D, E, A, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(C, E, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(B, E, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(BE, DE);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BC,CD,DA);
+draw byCircleR(E, r, byred, 0, 0, 1);
+draw byLabelsOnCircle(A, B, C, D)(E);
+draw byLabelsOnPolygon(C, E, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{ um círculo dado \drawCircle{E} inscrever um quadrado.}
+
+Trace os dois diâmetros do círculo $\perp$ entre si, e trace \drawUnitLine{BC}, \drawUnitLine{AB}, \drawUnitLine{DA} e \drawUnitLine{CD}.
+
+\begin{center}
+\drawLine[middle][squareABCD]{DA,CD,BC,AB} é um quadrado.
+
+Pois, já que \drawAngle{A} e \drawAngle{D} estão, cada um deles, em um semicírculo, são ângulos retos \byref{prop:III.XXXI},
+
+$\therefore \drawUnitLine{CD} \parallel \drawUnitLine{AB}$ \byref{prop:I.XXVIII}:
+
+e do mesmo modo $\drawUnitLine{DA} \parallel \drawUnitLine{BC}$.
+
+E $\because \drawAngle{AEB} = \drawAngle{DEA}$ \byref{\constref}, %because
+
+e $\drawUnitLine{BE} = \drawUnitLine{AE} = \drawUnitLine{DE}$ \byref{def:I.XV}.
+
+$\therefore \drawUnitLine{AB} = \drawUnitLine{DA}$ \byref{prop:I.IV};
+\end{center}
+
+e já que os lados e ângulos adjacentes do paralelogramo \squareABCD\ são iguais, são todos iguais \byref{prop:I.XXXIV}; e $\therefore$ \squareABCD, inscrito no círculo dado, é um quadrado.
+
+\qed
+
+\startproblem{Prop. VII. Prob.}\bylabel{prop:IV.VII}
+\defineNewPicture[1/4]{
+pair A, B, C, D, E, F, G, H, K;
+numeric r;
+r := 7/4u;
+E := (0, 0);
+A := (0, r);
+B := (-r, 0);
+C := (0, -r);
+D := (r, 0);
+F := (r, r);
+G := (-r, r);
+H := (-r, -r);
+K := (r, -r);
+byAngleDefine(F, G, H, byred, SOLID_SECTOR);
+byAngleDefine(G, H, K, byred, SOLID_SECTOR);
+byAngleDefine(H, K, F, byred, SOLID_SECTOR);
+byAngleDefine(K, F, G, byred, SOLID_SECTOR);
+byAngleDefine(B, E, C, byblack, SOLID_SECTOR);
+byAngleDefine(E, C, H, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, C, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(B, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, H, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, K, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(K, F, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(KF,HK,GH,FG);
+draw byCircleR(E, r, byblue, 0, 0, -1);
+draw byLabelsOnPolygon(H, B, G, A, F, D, K, C)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(A, E, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{ torno de um círculo dado \drawCircle{E} circunscrever um quadrado.}
+
+Trace dois diâmetros do círculo dado perpendiculares entre si, e através das suas extremidades trace \drawUnitLine{HK}, \drawUnitLine{GH}, \drawUnitLine{FG} e \drawUnitLine{KF} tangentes ao círculo;
+
+\begin{center}
+e \drawLine[bottom][squareFGHK]{KF,HK,GH,FG} é um quadrado.
+
+$\drawAngle{C} = \drawRightAngle$ um ângulo reto, \byref{prop:III.XVIII}
+
+também $\drawAngle{E} = \drawRightAngle$ \byref{\constref},
+
+$\therefore \drawUnitLine{HK} \parallel \drawUnitLine{BD}$; da mesma maneira pode ser demonstrado que $\drawUnitLine{FG} \parallel \drawUnitLine{BD}$, e também que $\drawUnitLine{GH} \mbox{ e } \drawUnitLine{KF} \parallel \drawUnitLine{AC}$;
+
+$\therefore$ \squareFGHK\ é um paralelogramo,
+
+e $\because \drawAngle{C} = \drawAngle{G} = \drawAngle{F} = \drawAngle{K} = \drawAngle{H}$ são todos ângulos retos \byref{prop:I.XXXIV}; % because
+
+é também evidente que \drawUnitLine{HK}, \drawUnitLine{GH}, \drawUnitLine{FG} e \drawUnitLine{KF} são iguais.
+
+$\therefore$ \squareFGHK\ é um quadrado.
+\end{center}
+
+\qed
+
+\startproblem{Prop. VIII. Prob.}\bylabel{prop:IV.VIII}
+\defineNewPicture[1/2]{
+pair A, B, C, D, E, F, G, H, K;
+numeric r;
+r := 7/4u;
+G := (0, 0);
+A := (-r, r);
+B := (-r,-r);
+C := (r, -r);
+D := (r, r);
+E := (0, r);
+F := (-r, 0);
+H := (0, -r);
+K := (r, 0);
+draw byPolygon(E,D,K,G)(byblack);
+draw byPolygon(F,G,H,B)(byred);
+draw byPolygon(G,K,C,H)(byblue);
+draw byLine(F, G, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, K, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, K, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(K, C, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,AE,ED,DK,KC);
+draw byCircleR(G, r, byyellow, 0, 0, -1);
+draw byLabelsOnPolygon(B, F, A, E, D, K, C, H)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, G, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ inscrever um círculo em um quadrado dado.}
+
+\begin{center}
+Faça $\drawUnitLine{ED} = \drawUnitLine{AE}$,\\
+e $\drawUnitLine{KC} = \drawUnitLine{DK}$,\\
+trace $\drawUnitLine{FK} \parallel \drawUnitLine{AD}$,\\
+e $\drawUnitLine{EH} \parallel \drawUnitLine{DC}$\\
+\byref{prop:I.XXXI}
+
+$\therefore$ \drawPolygon[bottom]{EDKG} é um paralelogramo;
+
+e já que $\drawUnitLine{AD} = \drawUnitLine{DC}$ \byref{\hypref}\\
+$\drawUnitLine{ED} = \drawUnitLine{DK}$
+
+$\therefore$ \polygonEDKG\ é equilátero \byref{prop:I.XXXIV}
+
+Do mesmo modo pode ser mostrado que $ \drawPolygon[bottom]{GKCH} = \drawPolygon[bottom]{FGHB}$ são paralelogramos equiláteros;
+
+$\therefore \drawUnitLine{AE} = \drawUnitLine{GK} = \drawUnitLine{GH} = \drawUnitLine{FG}$.
+\end{center}
+
+\noindent e portanto se um círculo for descrito a partir do concurso dessas linhas com qualquer uma delas como raio, ele estará inscrito no quadrado dado \byref{prop:III.XVI}.
+
+\qed
+
+\startproblem{Prop. IX. Prob.}\bylabel{prop:IV.IX}
+\defineNewPicture{
+pair A, B, C, D, E;
+numeric r;
+r := 7/4u;
+E := (0, 0);
+A := (dir(45+90)*r) shifted E;
+B := (dir(45+180)*r) shifted E;
+C := (dir(45+270)*r) shifted E;
+D := (dir(45+360)*r) shifted E;
+draw byPolygon(A,C,D)(byred);
+draw byPolygon(A,B,C)(byyellow);
+byAngleDefine(D, A, E, byyellow, SOLID_SECTOR);
+byAngleDefine(E, A, B, byblack, SOLID_SECTOR);
+byAngleDefine(A, B, E, byred, SOLID_SECTOR);
+byAngleDefine(E, B, C, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, C, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(BE, ED);
+draw byCircleR(E, r, byblack, 0, 0, 0);
+draw byLabelsOnCircle(A, B, C, D)(E);
+draw byLabelsOnPolygon(B, E, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ descrever um círculo em torno de um quadrado dado \drawPolygon{ACD,ABC}.}
+
+Trace as diagonais \drawUnitLine{AC} e \drawUnitLine{BD} intersectando-se uma à outra;
+
+então, porque \drawPolygon{ACD} e \drawPolygon{ABC} têm os seus lados iguais, e uma base \drawUnitLine{AC} comum a ambos,
+
+\begin{center}
+$\drawAngle{DAE} = \drawAngle{EAB}$ \byref{prop:I.VIII},\\
+ou \drawAngle{BAD} é bissectado: \\
+do mesmo modo pode ser mostrado que \drawAngle{CBA} é bissectado;
+
+mas $\drawAngle{BAD} = \drawAngle{CBA}$,
+
+daí $\drawAngle{EAB} = \drawAngle{ABE}$ as suas metades,
+
+$\therefore \drawUnitLine{BE} = \drawUnitLine{AE}$ \byref{prop:I.VI};
+
+e do mesmo modo pode ser provado que \\
+$\drawUnitLine{AE} = \drawUnitLine{BE} = \drawUnitLine{EC} = \drawUnitLine{ED}$.
+\end{center}
+
+Se a partir da confluência dessas linhas com qualquer uma delas como raio, um círculo for descrito, ele circunscreverá o quadrado dado.
+
+\qed
+
+\startproblem{Prop. X. Prob.}\bylabel{prop:IV.X}
+\defineNewPicture[70/100]{
+pair A, B, C, D, E, F;
+numeric r[];
+path cr[];
+r1 := 11/4u;
+A := (0, 0);
+cr1 := (fullcircle scaled 2r1) shifted A;
+B := (r1, 0);
+r2 := r1*sqrt(5)/2 - 1/2r1;
+cr2 := (fullcircle scaled 2r2) shifted B;
+C := (r2, 0);
+D := cr1 intersectionpoint (subpath (0, 4) of cr2);
+F = whatever[1/2[A, C], 1/2[A, C] shifted ((A-C) rotated 90)]
+ = whatever[1/2[A, D], 1/2[A, D] shifted ((A-D) rotated 90)];
+r3 := abs(F-A);
+byAngleDefine(D, A, B, byblack, ARC_SECTOR);
+byAngleDefine(C, D, A, byblack, SOLID_SECTOR);
+byAngleDefine(B, D, C, byyellow, SOLID_SECTOR);
+byAngleDefine(D, C, B, byblue, SOLID_SECTOR);
+byAngleDefine(C, B, D, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(A, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, B, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byCircleABC.F(A, C, D, byblue, 0, 0, 0);
+draw byCircle.A(A, B, byred, 0, 0, 0);
+draw byLabelsOnCircle(B)(A);
+draw byLabelsOnCircle(A)(F);
+draw byLabelPoint(D, angle(D-A)-15, 2);
+draw byLabelsOnPolygon(A, C, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ construir um triângulo isósceles, no qual cada um dos ângulos na base seja o dobro do ângulo oposto pelo vértice.}
+
+\begin{center}
+Tome qualquer linha reta \drawProportionalLine{AB} \\
+e divida-a de modo que $\drawProportionalLine{AB} \times \drawProportionalLine{CB} = \drawProportionalLine{AC}^2$ \byref{prop:II.XI}
+
+Com \drawProportionalLine{AB} como raio, descreva \drawCircle[middle][1/5]{A} e coloque nele a partir da extremidade do raio, $\drawProportionalLine{BD} = \drawProportionalLine{AC}$ \byref{prop:IV.I};\\
+trace \drawProportionalLine{AD}.
+
+Então \drawLine{AD,BD,CB,AC} é o triângulo requerido.
+
+Pois, trace \drawProportionalLine{CD} e descreva \drawCircle[middle][1/3]{F} em torno de \drawLine{AD,CD,AC} \byref{prop:IV.V}
+
+Já que $\drawProportionalLine{AB} \times \drawProportionalLine{CB} = \drawProportionalLine{AC}^2 = \drawProportionalLine{BD}^2$,\\
+$\therefore$ \drawProportionalLine{BD} é tangente a \circleF\ \byref{prop:III.XXXVII}\\
+$\therefore \drawAngle{BDC} = \drawAngle{A}$ \byref{prop:III.XXXII},\\
+adicione \drawAngle{CDA} a cada um, $\therefore \drawAngle{BDC} + \drawAngle{CDA} = \drawAngle{A} + \drawAngle{CDA}$;
+
+mas $\drawAngle{BDC} + \drawAngle{CDA} \mbox{ ou } \drawAngle{ADB} = \drawAngle{B}$ \byref{prop:I.V}:\\
+já que $\drawProportionalLine{AD} = \drawProportionalLine{AB}$ \byref{prop:I.V}\\
+consequentemente $\drawAngle{B} = \drawAngle{A} + \drawAngle{CDA} = \drawAngle{C}$ \byref{prop:I.XXXII}\\
+$\therefore \drawProportionalLine{CD} = \drawProportionalLine{BD}$ \byref{prop:I.VI}\\
+$\therefore \drawProportionalLine{BD} = \drawProportionalLine{AC} = \drawProportionalLine{CD}$ \byref{\constref}\\
+$\therefore \drawAngle{A} = \drawAngle{CDA}$ \byref{prop:I.V}
+
+$\therefore \drawAngle{B} = \drawAngle{ADB} = \drawAngle{C} = \drawAngle{A} + \drawAngle{CDA} = \mbox{ duas vezes } \drawAngle{A}$;
+
+e consequentemente cada ângulo na base é o dobro do ângulo oposto pelo vértice.
+\end{center}
+
+\qed
+
+\startproblem{Prop. XI. Prob.}\bylabel{prop:IV.XI}
+\defineNewPicture[1/4]{
+pair A, B, C, D, E, O, F, G, H, I;
+numeric r;
+r := 9/4u;
+O := (0, 0);
+A := (dir(90+0/5(360))*r) shifted O;
+B := (dir(90+1/5(360))*r) shifted O;
+C := (dir(90+2/5(360))*r) shifted O;
+D := (dir(90+3/5(360))*r) shifted O;
+E := (dir(90+4/5(360))*r) shifted O;
+F = whatever[A,C] = whatever[B,E];
+G = whatever[A,D] = whatever[B,E];
+H = whatever[A,C] = whatever[B,D];
+I = whatever[A,D] = whatever[E,C];
+draw byArbitraryFigure.pg(C--E--B--D, byblack, 0, 1);
+draw byPolygon(A,C,D)(byyellow);
+draw byLine(F, G, white, SOLID_LINE, THIN_WIDTH);
+draw byLine(H, D, white, SOLID_LINE, THIN_WIDTH);
+draw byLine(I, C, white, SOLID_LINE, THIN_WIDTH);
+byAngleDefineExtended(A, B, C, byblack, -1)(bytransparent);
+byAngleDefineExtended(D, E, A, byblack, -1)(bytransparent);
+byAngleDefine.Cl(B, C, A, byblack, -ARC_SECTOR);
+byAngleDefine.Dr(A, D, E, byblack, -ARC_SECTOR);
+byAngleDefine.Al(B, A, C, byblack, -ARC_SECTOR);
+byAngleDefine.Ar(D, A, E, byblack, -ARC_SECTOR);
+byAngleDefine(C, A, D, byblack, SOLID_SECTOR);
+byAngleDefineExtended(E, C, A, byblack, 1)(byyellow);
+byAngleDefine(D, C, E, byblue, SOLID_SECTOR);
+byAngleDefine(A, D, B, byblack, ARC_SECTOR);
+byAngleDefine(B, D, C, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byNamedAngleDummySides(ADB,BDC);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BC,CD,DE,EA);
+draw byCircleR(O, r, byblue, 0, 0, 1);
+draw byLabelsOnCircle(A, B, C, D, E)(O);
+}
+\drawCurrentPictureInMargin
+\problem[2]{E}{m}{ um círculo dado \drawCircle[middle][1/4]{O} inscrever um pentágono equilátero e equiângulo.}
+
+Construa um triângulo isósceles, no qual cada um dos ângulos na base seja o dobro do ângulo no vértice, e inscreva no círculo dado um triângulo \drawPolygon[bottom]{ACD} equiângulo a ele \byref{prop:IV.II};
+
+\begin{center}
+Bissecte \drawAngle{DCA} e \drawAngle{ADC} \byref{prop:I.IX},\\
+trace \drawUnitLine{BC}, \drawUnitLine{AB}, \drawUnitLine{EA} e \drawUnitLine{DE}.
+\end{center}
+
+Porque cada um dos ângulos \drawAngle{ECA}, \drawAngle{DCE}, \drawAngle{CAD}, \drawAngle{BDC} e \drawAngle{ADB} são iguais, os arcos sobre os quais assentam são iguais \byref{prop:III.XXVI}; e $\therefore$ \drawUnitLine{CD}, \drawUnitLine{BC}, \drawUnitLine{AB}, \drawUnitLine{EA} e \drawUnitLine{DE} que subentendem esses arcos são iguais \byref{prop:III.XXIX} e $\therefore$ o pentágono é equilátero, ele é também equiângulo, pois cada um dos seus ângulos assenta sobre arcos iguais \byref{prop:III.XXVII}.
+
+\qed
+
+\startproblem{Prop. XII. Prob.}\bylabel{prop:IV.XII}
+\defineNewPicture[75/100]{
+pair B, C, D, G, H, K, L, M, F;
+numeric r[];
+r1 := 5/2u;
+F := (0, 0);
+G := (dir(90+0/5(360))*r1) shifted F;
+H := (dir(90+1/5(360))*r1) shifted F;
+K := (dir(90+2/5(360))*r1) shifted F;
+L := (dir(90+3/5(360))*r1) shifted F;
+M := (dir(90+4/5(360))*r1) shifted F;
+B := 1/2[H, K];
+C := 1/2[K, L];
+D := 1/2[L, M];
+r2 := abs(F-B);
+byAngleDefine(B, F, K, byred, SOLID_SECTOR);
+byAngleDefine(K, F, C, byyellow, SOLID_SECTOR);
+byAngleDefine(C, F, L, byblue, SOLID_SECTOR);
+byAngleDefine(L, F, D, byred, SOLID_SECTOR);
+byAngleDefine(F, K, B, byyellow, ARC_SECTOR);
+byAngleDefine(C, K, F, byblack, SOLID_SECTOR);
+byAngleDefine(F, C, K, byblue, ARC_SECTOR);
+byAngleDefine(L, C, F, byblue, ARC_SECTOR);
+byAngleDefine(F, L, C, byblack, SOLID_SECTOR);
+byAngleDefine(D, L, F, byblack, ARC_SECTOR);
+draw byNamedAngleResized();
+draw byLine(F, K, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(F, C, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, L, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, B, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, D, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(FB,FD);
+byLineDefine(G, H, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, B, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, K, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(K, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, L, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, M, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(M, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(GH,HB,BK,KC,CL,LM,MG);
+draw byCircleR(F, r2, byred, 0, 0, -1);
+draw byLabelsOnPolygon(M, D, L, C, K, B, H, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(B, F, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ descrever um pentágono equilátero e equiângulo em torno de um círculo dado \drawCircle[middle][1/4]{F}.}
+
+Trace cinco tangentes através dos vértices dos ângulos de qualquer pentágono regular inscrito no círculo dado \circleF\ \byref{prop:III.XVII}.
+
+Essas cinco tangentes formarão o pentágono requerido.
+
+\begin{center}
+Trace
+$\left\{\vcenter{
+\nointerlineskip\hbox{\drawProportionalLine{FB}}
+\nointerlineskip\hbox{\drawProportionalLine{FK}}
+\nointerlineskip\hbox{\drawProportionalLine{FC}}
+\nointerlineskip\hbox{\drawProportionalLine{FL}}
+\nointerlineskip\hbox{\drawProportionalLine{FD}}
+}\right.$.
+
+Em \drawLine{FB,FK,BK} e \drawLine{FK,FC,KC}\\
+$\drawProportionalLine{BK} = \drawProportionalLine{KC}$ \byref{prop:I.XLVII} \\
+$\drawProportionalLine{FC} = \drawProportionalLine{FB}$, e \drawProportionalLine{FK} comum;
+
+$\therefore \drawAngle{FKB} = \drawAngle{CKF}$ e $\therefore \drawAngle{BFK} = \drawAngle{KFC}$ \byref{prop:I.VIII}
+
+$\therefore \drawAngle{CKB} = \mbox{ duas vezes } \drawAngle{CKF}$, e $\drawAngle{BFC} = \mbox{ duas vezes } \drawAngle{KFC}$.
+
+Da mesma maneira pode ser demonstrado que\\
+$\drawAngle{DLC} = \mbox{ duas vezes } \drawAngle{FLC}$, e $\drawAngle{CFD} = \mbox{ duas vezes } \drawAngle{CFL}$;
+
+mas $\drawAngle{BFC} = \drawAngle{CFD}$ \byref{prop:III.XXVII},
+
+$\therefore$ as suas metades $\drawAngle{KFC} = \drawAngle{CFL}$, também $\drawAngle{FCK} = \drawAngle{LCF}$,\\
+e \drawProportionalLine{FC} comum;
+
+$\therefore \drawAngle{CKF} = \drawAngle{FLC}$ e $\drawProportionalLine{KC} = \drawProportionalLine{CL}$,
+
+$\therefore \drawProportionalLine{KL} = \mbox{ duas vezes } \drawProportionalLine{KC}$.
+
+Da mesma maneira pode ser demonstrado que $\drawProportionalLine{KH} = \mbox{ duas vezes } \drawProportionalLine{BK}$,\\
+mas $\drawProportionalLine{BK} = \drawProportionalLine{KC}$
+
+$\therefore \drawProportionalLine{KH} = \drawProportionalLine{KL}$;
+\end{center}
+
+Da mesma maneira pode ser demonstrado que os outros lados são iguais, e portanto o pentágono é equilátero, ele é também equiângulo, pois
+
+\begin{center}
+$\drawAngle{DLC} = \mbox{ duas vezes } \drawAngle{FLC}$ e $\drawAngle{CKB} = \mbox{ duas vezes } \drawAngle{CKF}$,
+
+e portanto $ \drawAngle{CKF} = \drawAngle{FLC}$,
+
+$\therefore \drawAngle{DLC} = \drawAngle{CKB}$;
+
+da mesma maneira pode ser demonstrado que os outros ângulos do pentágono descrito são iguais.
+\end{center}
+
+\qed
+
+\startproblem{Prop. XIII. Prob.}\bylabel{prop:IV.XIII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, K, L, M;
+numeric r[];
+r1 := 5/2u;
+F := (0, 0);
+A := (dir(90+0/5(360))*r1) shifted F;
+B := (dir(90+1/5(360))*r1) shifted F;
+C := (dir(90+2/5(360))*r1) shifted F;
+D := (dir(90+3/5(360))*r1) shifted F;
+E := (dir(90+4/5(360))*r1) shifted F;
+G := 1/2[A, B];
+H := 1/2[B, C];
+K := 1/2[C, D];
+L := 1/2[D, E];
+M := 1/2[E, A];
+r2 := abs(F-G);
+byAngleDefine(G, B, F, byyellow, SOLID_SECTOR);
+byAngleDefine(F, B, H, byyellow, SOLID_SECTOR);
+byAngleDefine(F, H, C, byblack, SOLID_SECTOR);
+byAngleDefine(H, C, F, byblue, SOLID_SECTOR);
+byAngleDefine(F, C, K, byblue, SOLID_SECTOR);
+byAngleDefine(C, K, F, byblack, SOLID_SECTOR);
+byAngleDefine(K, D, F, byred, SOLID_SECTOR);
+byAngleDefine(F, D, E, byred, SOLID_SECTOR);
+byAngleDefine(D, E, F, byblack, ARC_SECTOR);
+byAngleDefine(F, E, M, byblack, ARC_SECTOR);
+draw byNamedAngleResized();
+draw byLine(F, G, byblack, SOLID_LINE, THIN_WIDTH);
+draw byLine(F, M, byblack, SOLID_LINE, THIN_WIDTH);
+draw byLine(F, A, byblack, SOLID_LINE, THIN_WIDTH);
+draw byLine(F, H, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, K, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(F, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(F, D, byyellow, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, E, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(FB,FE);
+byLineDefine(A, B, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(B, H, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(H, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, K, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(K, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(E, A, byblack, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(AB,BH,HC,CK,KD,DE,EA);
+draw byCircle.F(F, H, byyellow, 0, 0, -1);
+draw byLabelsOnPolygon(C, H, B, A, E, D, K)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(E, F, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 2);
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ inscrever um círculo em um pentágono equilátero e equiângulo dado.}
+
+Seja
+\drawLine[bottom]{EA,DE,KD,CK,HC,BH,AB}
+um pentágono equi\-an\-gu\-lar e equilátero dado; é requerido inscrever um círculo nele.
+
+\begin{center}
+Faça $\drawAngle{HCF} = \drawAngle{FCK}$, e $\drawAngle{FDE} = \drawAngle{KDF}$ \byref{prop:I.IX}
+
+Trace \drawUnitLine{FD}, \drawUnitLine{FC}, \drawUnitLine{FB}, \drawUnitLine{FE}, etc.
+
+$\because \drawUnitLine{DC} = \drawUnitLine{CB}$, $\drawAngle{HCF} = \drawAngle{FCK}$, e \drawUnitLine{FC} comum aos dois triângulos %Because
+
+\drawFromCurrentPicture{
+startTempScale(1/2);
+draw byNamedAngle(FBH,HCF);
+startAutoLabeling;
+draw byNamedLineSeq(0)(FB,FC,HC,BH);
+stopAutoLabeling;
+stopTempScale;
+}
+e
+\drawFromCurrentPicture{
+startTempScale(1/2);
+draw byNamedAngle(FCK,KDF);
+startAutoLabeling;
+draw byNamedLineSeq(0)(FC,FD,KD,CK);
+stopAutoLabeling;
+stopTempScale;
+};
+
+$\therefore \drawUnitLine{FB} = \drawUnitLine{FD}$ e $\drawAngle{FBH} = \drawAngle{KDF}$ \byref{prop:I.IV}
+
+E $\because \drawAngle{B} = \drawAngle{D} = \mbox{ duas vezes } \drawAngle{KDF}$ %because
+
+$\therefore = \mbox{ duas vezes } \drawAngle{FBH}$, daí \drawAngle{B} é bissectado por \drawUnitLine{FB}.
+
+Do mesmo modo pode ser demonstrado que \drawAngle{MED} é bissectado por \drawUnitLine{FE}, e que o ângulo restante do polígono é bissectado de uma maneira semelhante.
+
+Trace \drawUnitLine{FK}, \drawUnitLine{FH}, etc.\ perpendiculares aos lados do pentágono.
+
+Então nos dois triângulos
+\drawFromCurrentPicture{
+startTempScale(2/3);
+draw byNamedAngle(H,HCF);
+startAutoLabeling;
+draw byNamedLineSeq(0)(FH,FC,HC);
+stopAutoLabeling;
+stopTempScale;
+}
+e
+\drawFromCurrentPicture{
+startTempScale(2/3);
+draw byNamedAngle(FCK,K);
+startAutoLabeling;
+draw byNamedLineSeq(0)(CK,FC,FK);
+stopAutoLabeling;
+stopTempScale;
+}\\
+temos $\drawAngle{HCF} = \drawAngle{FCK}$ \byref{\constref}, \drawUnitLine{FC} comum,\\
+e $\drawAngle{H} = \drawAngle{K} = \mbox{ um ângulo reto }$;
+
+$\therefore \drawUnitLine{FK} = \drawUnitLine{FH}$ \byref{prop:I.XXVI}
+\end{center}
+
+Da mesma maneira pode ser mostrado que as cinco perpendiculares sobre os lados do pentágono são iguais umas às outras.
+
+Descreva \drawCircle[middle][1/5]{F} com qualquer uma das perpendiculares como raio, e será o círculo inscrito requerido. Pois se não tocar os lados do pentágono, mas os cortar, então uma linha traçada a partir da extremidade em ângulos retos ao diâmetro de um círculo cairá dentro do círculo, o que foi mostrado ser absurdo \byref{prop:III.XVI}.
+
+\qed
+
+\startproblem{Prop. XIV. Prob.}\bylabel{prop:IV.XIV}
+\defineNewPicture[1/2]{
+pair A, B, C, D, E, F;
+numeric r;
+r := 9/4u;
+F := (0, 0);
+A := (dir(90+0/5(360))*r) shifted F;
+B := (dir(90+1/5(360))*r) shifted F;
+C := (dir(90+2/5(360))*r) shifted F;
+D := (dir(90+3/5(360))*r) shifted F;
+E := (dir(90+4/5(360))*r) shifted F;
+byAngleDefine(C, F, B, byblue, SOLID_SECTOR);
+byAngleDefine(D, F, C, byblack, ARC_SECTOR);
+byAngleDefine(B, C, F, byblack, SOLID_SECTOR);
+byAngleDefine(F, C, D, byyellow, SOLID_SECTOR);
+byAngleDefine(C, D, F, byyellow, SOLID_SECTOR);
+byAngleDefine(F, D, E, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(F, A, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, C, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(FB,FE);
+byLineDefine(A, B, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, A, byblack, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(AB,BC,CD,DE,EA);
+draw byCircleR(F, r, byred, 0, 0, 1);
+draw byLabelsOnCircle(A, B, C, D, E)(F);
+draw byLabelsOnPolygon(A, F, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+}
+\drawCurrentPictureInMargin
+\problem{P}{ara}{ descrever um círculo em torno de um pentágono equilátero e equiângulo dado.}
+
+\begin{center}
+Bissecte \drawAngle{DCB} e \drawAngle{EDC} por \drawUnitLine{FC} e \drawUnitLine{FD}, e a partir do ponto de seção, trace \drawUnitLine{FE}, \drawUnitLine{FA} e \drawUnitLine{FB}.
+
+$\drawAngle{DCB} = \drawAngle{EDC}$,\\
+$\drawAngle{FCD} = \drawAngle{CDF}$,
+
+$\therefore \drawUnitLine{FD} = \drawUnitLine{FC}$ \byref{prop:I.VI};
+
+e já que em
+\drawFromCurrentPicture{
+draw byNamedAngle(BCF);
+startAutoLabeling;
+draw byNamedLineSeq(0)(FB,FC,BC);
+stopAutoLabeling;
+}
+e
+\drawFromCurrentPicture{
+draw byNamedAngle(FCD);
+startAutoLabeling;
+draw byNamedLineSeq(0)(FC,FD,CD);
+stopAutoLabeling;
+},\\
+$\drawUnitLine{BC} = \drawUnitLine{CD}$, e \drawUnitLine{FC} comum,\\
+também $\drawAngle{BCF} = \drawAngle{FCD}$;
+
+$\therefore \drawUnitLine{FB} = \drawUnitLine{FD}$ \byref{prop:I.IV}.
+
+Do mesmo modo pode ser provado que\\
+$\drawUnitLine{FA} = \drawUnitLine{FE} = \drawUnitLine{FB}$.
+
+e portanto $\drawUnitLine{FA} = \drawUnitLine{FB} = \drawUnitLine{FC} = \drawUnitLine{FD} = \drawUnitLine{FE}$.
+\end{center}
+
+Portanto se um círculo for descrito a partir do ponto onde essas cinco linhas se encontram, com qualquer uma delas como um raio, ele circunscreverá o pentágono dado.
+
+\qed
+
+\startproblem{Prop. XV. Prob.}\bylabel{prop:IV.XV}
+\defineNewPicture[1/2]{
+pair A, B, C, D, E, F, G, H;
+numeric r;
+r := 9/4u;
+G := (0, 0);
+A := (dir(90)*r) shifted G;
+B := (dir(150)*r) shifted G;
+C := (dir(210)*r) shifted G;
+D := (dir(270)*r) shifted G;
+E := (dir(330)*r) shifted G;
+F := (dir(30)*r) shifted G;
+H := (dir(270)*r) shifted D;
+byAngleDefine(A, G, F, byblack, -ARC_SECTOR);
+byAngleDefine(B, G, A, byblack, -ARC_SECTOR);
+byAngleDefine(C, G, B, byblack, -ARC_SECTOR);
+byAngleDefine(D, G, C, byred, SOLID_SECTOR);
+byAngleDefine(E, G, D, byblue, SOLID_SECTOR);
+byAngleDefine(F, G, E, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(D, H, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(D, E, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(E, F, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byCircle.D(D, G, byred, 0, 0, 0);
+draw byCircleR(G, r, byyellow, 0, 0, 0);
+byLineDefine(G, C, lineColor.CF, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, D, lineColor.AD, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, E, lineColor.BE, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnCircle(A, B, F)(G);
+draw byLabelPoint(G, angle(A + F - 2G), 3);
+draw byLabelPoint(D, angle(D-G) + 45, 2);
+draw byLabelsOnPolygon(D, C, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(G, E, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem[2]{P}{ara}{ inscrever um hexágono equilátero e equiângulo em um círculo dado \drawCircle[middle][1/4]{G}.}
+
+A partir de qualquer ponto em uma circunferência do círculo dado descreva \drawCircle[middle][1/4]{D} passando pelo seu centro, e trace os diâmetros \drawUnitLine{AD}, \drawUnitLine{CF} e \drawUnitLine{BE}; trace \drawUnitLine{CD}, \drawUnitLine{DE}, \drawUnitLine{EF}, etc.\ e o hexágono requerido está inscrito no círculo dado.
+
+Já que \drawUnitLine{GD} passa pelos centros dos círculos,
+\drawFromCurrentPicture{
+draw byNamedAngle(DGC);
+startAutoLabeling;
+draw byNamedLineSeq(0)(GC,GD,CD);
+stopAutoLabeling;
+}
+e
+\drawFromCurrentPicture{
+draw byNamedAngle(EGD);
+startAutoLabeling;
+draw byNamedLineSeq(0)(GD,GE,DE);
+stopAutoLabeling;
+}
+são triângulos equiláteros, daí $\drawAngle{DGC} = \drawAngle{EGD} = \mbox{ um terço de } \drawTwoRightAngles$ \byref{prop:I.XXXII} mas $\drawAngle{CGF} = \drawTwoRightAngles$ \byref{prop:I.XIII};
+
+$\therefore \drawAngle{DGC} = \drawAngle{EGD} = \drawAngle{FGE} = \mbox{ um terço de } \drawTwoRightAngles$ \byref{prop:I.XXXII}, e os ângulos verticalmente opostos a estes são todos iguais entre si \byref{prop:I.XV}, e assentam sobre arcos iguais \byref{prop:III.XXVI}, os quais são subentendidos por cordas iguais \byref{prop:III.XXIX}; e já que cada um dos ângulos do hexágono é o dobro do ângulo de um triângulo equilátero, ele é também equiângulo.
+
+\qed
+
+\startproblem{Prop. XVI. Prob.}\bylabel{prop:IV.XVI}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, O;
+numeric r;
+r := 9/4u;
+O := (0, 0);
+A := (dir(90 + 0*120)*r) shifted O;
+C := (dir(90 + 1*120)*r) shifted O;
+D := (dir(90 + 2*120)*r) shifted O;
+B := (dir(90 + 1*72)*r) shifted O;
+F := (dir(90 + 2*72)*r) shifted O;
+G := (dir(90 + 3*72)*r) shifted O;
+H := (dir(90 + 4*72)*r) shifted O;
+draw byLine(C, F, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, G, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(G, H, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(H, A, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(A, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(D, A, byblack, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(AB,BF,FG,GH,HA);
+draw byNamedLineSeq(0)(AC,CD,DA);
+draw byCircleR(O, r, byblue, 0, 0, 1);
+draw byLabelsOnCircle(A, B, C, F)(O);
+}
+\drawCurrentPictureInMargin
+\problem{T}{o}{ inscrever um quindecágono equilátero e equiângulo em um círculo dado.}
+
+Sejam \drawUnitLine{AB} e \drawUnitLine{BF} os lados de um pentágono equilátero inscrito no círculo dado, e \drawUnitLine{AC} o lado de um triângulo equilátero inscrito.
+
+\begin{center}
+$$
+\left.\vcenter{\hbox{O arco subentendido} \hbox{por \drawUnitLine{AB} e \drawUnitLine{BF}}}\right\} = \dfrac{2}{5} = \dfrac{6}{15} \left\{\vcenter{\hbox{da circunferência} \hbox{inteira}}\right.
+$$
+
+$$
+\left.\vcenter{\hbox{O arco subentendido} \hbox{por \drawUnitLine{AC}}}\right\} = \dfrac{1}{3} = \dfrac{5}{15} \left\{\vcenter{\hbox{da circunferência} \hbox{inteira}}\right.
+$$
+
+A sua diferença $ = \dfrac{1}{15}$
+\end{center}
+
+$\therefore$ o arco subentendido por $\drawUnitLine{CF} = \dfrac{1}{15}$ diferença da circunferência inteira.
+
+Daí se linhas retas iguais a \drawUnitLine{CF} forem colocadas no círculo \byref{prop:IV.I}, um quindecágono equilátero e equiângulo será assim inscrito no círculo.
+
+\qed
+\newpage
+\thispagestyle{empty}

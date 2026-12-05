@@ -1,0 +1,474 @@
+% !TeX root = byrne-pt-latex.tex
+
+\part*{\Large{INTRODUÇÃO}}
+\markboth{Introdução}{Introdução}
+\vspace{-0.75cm}
+
+\charspacing{-2}{\regularLettrine{A}{s} artes e as ciências tornaram-se tão extensas que facilitar a sua aquisição é de tanta importância quanto estender os seus limites. A ilustração, se não abrevia o tempo de estudo, tornará ao menos este mais agradável. Esta Obra tem um objetivo maior do que a mera ilustração; não introduzimos cores com o propósito de entretenimento, ou para divertir \emph{por certas combinações de matiz e forma}, % don't know where this is from
+mas para auxiliar o espírito nas suas pesquisas em busca da verdade, aumentar as facilidades de instrução e difundir conhecimento permanente. Se quiséssemos autoridades para provar a importância e a utilidade da geometria, poderíamos citar todo filósofo desde o tempo de Platão. Entre os gregos, na Antiguidade, como na escola de Pestalozzi e de outros nos tempos recentes, a geometria foi adotada como a melhor ginástica do espírito. Com efeito, os Elementos de Euclides tornaram-se, por consenso comum, a base da ciência matemática em todo o globo civilizado. Mas isto não parecerá extraordinário, se considerarmos que esta sublime ciência não só é mais bem calculada do que qualquer outra para despertar o espírito de investigação, elevar o espírito e fortalecer as faculdades de raciocínio, mas também constitui a melhor introdução à maior parte das vocações úteis e importantes da vida humana. A aritmética, a agrimensura, a hidrostática, a pneumática, a óptica, a astronomia física, etc.\ dependem todas das proposições da geometria.}
+
+\charspacing{-1}{Muito, porém, depende do primeiro contato de qualquer ciência ao aprendiz, embora os melhores e mais fáceis métodos raramente sejam adotados. Põem-se proposições diante de um estudante que, tendo embora entendimento suficiente, é informado, logo à entrada, no próprio limiar da ciência, de tanto a seu respeito que lhe dá uma prevenção das mais desfavoráveis ao seu futuro estudo deste deleitável assunto; ou \enquote{as formalidades e a parafernália do rigor são postas tão ostentosamente em evidência que quase ocultam a realidade. Repetições infindas e desconcertantes, que não conferem maior exatidão ao raciocínio, tornam as demonstrações complicadas e obscuras, e ocultam à vista do estudante a consecução da evidência.} % quotation seems to be from The First Six Books of the Elements of Euclid by Dionysius Lardner https://books.google.ru/books?id=YnkAAAAAMAAJ
+Assim se cria no espírito do aluno uma aversão, e um assunto tão apto a aperfeiçoar os poderes de raciocínio e a dar o hábito do pensamento rigoroso, é degradado por um curso seco e rígido de instrução, num exercício desinteressante da memória. Despertar a curiosidade e acordar os poderes apáticos e adormecidos dos espíritos mais jovens deveria ser o objetivo de todo professor; mas onde faltam exemplos de excelência, as tentativas de alcançá-la são poucas, ao passo que a eminência excita a atenção e produz imitação. O objetivo desta Obra é introduzir um método de ensinar geometria, que tem sido muito aprovado por muitos homens de ciência neste país, bem como na França e na América. O plano aqui adotado apela fortemente à vista, o mais sensível e o mais abrangente dos nossos órgãos externos, e a sua preeminência em imprimir o assunto no espírito é sustentada pela máxima incontestável expressa nas conhecidas palavras de Horácio:—}
+
+\begin{center}
+\emph{Segnius irritant animos demissa per aurem\\
+Quam quae sunt oculis subjecta fidelibus}\\
+\vskip 0.5\baselineskip
+Uma impressão mais fraca se faz pelo ouvido\\
+Do que a que é transmitida pelo olho fiel.
+\end{center}
+
+\charspacing{-1}{Toda linguagem consiste em sinais representativos, e os melhores sinais são os que cumprem os seus propósitos com a maior precisão e presteza. Tais são, para todos os fins comuns, os sinais audíveis chamados palavras, que continuam a ser considerados audíveis, quer sejam dirigidos imediatamente ao ouvido, quer, por meio das letras, à vista. Os diagramas geométricos não são sinais, mas os materiais da ciência geométrica, cujo objetivo é mostrar as quantidades relativas das suas partes por um processo de raciocínio chamado Demonstração. Este raciocínio tem sido geralmente conduzido por palavras, letras e diagramas pretos ou sem cor; mas, como o uso de símbolos, sinais e diagramas coloridos nas artes e ciências tornam o processo de raciocínio mais preciso e a aquisição mais expedita, foram nesta obra, por conseguinte, adotados.}
+
+Tal é a rapidez deste modo cativante de comunicar o conhecimento que os Elementos de Euclides podem ser adquiridos em menos de um terço do tempo habitualmente empregado, e a retenção pela memória é muito mais permanente; estes fatos foram verificados por numerosas experiências feitas pelo inventor e por vários outros que adotaram os seus planos. Os pormenores do sistema são poucos e óbvios; as letras anexadas aos pontos, linhas ou outras partes de um diagrama são de fato apenas nomes arbitrários, e os representam na demonstração; em vez destas, estando as partes diversamente coloridas, faz-se que se nomeiem a si mesmas, pois as suas formas, nas cores correspondentes, as representam na demonstração.
+
+Para dar uma ideia melhor deste sistema, e das vantagens obtidas com a sua adoção, tomemos um triângulo retângulo e exprimamos algumas das suas propriedades tanto por cores como pelo método geralmente empregado.
+
+\defineNewPicture{
+	pair A, B, C;
+	B := (0, 0);
+	A := B shifted (dir(-145)*3u);
+	C = whatever[A, A shifted (1,0)] = whatever[B, B shifted dir(-145+90)];
+		byAngleDefine(A, B, C, byyellow, SOLID_SECTOR);
+		byAngleDefine(B, C, A, byblue, SOLID_SECTOR);
+		byAngleDefine(C, A, B, byred, SOLID_SECTOR);
+		draw byNamedAngleResized();
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,BC,CA);
+		label.top(btex B etex, B);
+		label.rt(btex C etex, C);
+		label.lft(btex A etex, A);
+	angleScale := 4/5;
+}
+
+\begin{center}
+\drawCurrentPictureInMargin 
+\emph{Algumas das propriedades do triângulo retângulo ABC, expressas pelo método geralmente empregado:}
+\end{center}
+
+\vskip 0.5\baselineskip
+
+\begin{enumerate}
+\item O ângulo BAC, juntamente com os ângulos BCA e ABC, são iguais a dois ângulos retos, ou ao dobro do ângulo ABC.
+\item O ângulo CAB somado ao ângulo ACB será igual ao ângulo ABC.
+\item O ângulo ABC é maior que qualquer dos ângulos BAC ou BCA.
+\item O ângulo BCA ou o ângulo CAB é menor que o ângulo ABC.
+\item Se do ângulo ABC se tirar o ângulo BAC, o resto será igual ao ângulo ACB.
+\item O quadrado de AC é igual à soma dos quadrados de AB e BC.
+\end{enumerate}
+
+\vskip 0.5\baselineskip
+
+\begin{center}
+\emph{As mesmas propriedades expressas colorindo as diferentes partes:}
+\end{center}
+
+\vskip 0.5\baselineskip
+
+\begin{enumerate}
+\item $\drawAngle{A} + \drawAngle{B} + \drawAngle{C} = 2 \drawAngle{B} = \drawTwoRightAngles$. \\ Isto é, o ângulo vermelho somado ao ângulo amarelo somado ao ângulo azul, igual ao dobro do ângulo amarelo, igual a dois ângulos retos.
+\item $\drawAngle{A} + \drawAngle{C} = \drawAngle{B}$. \\ Ou, em palavras, o ângulo vermelho somado ao ângulo azul, igual ao ângulo amarelo.
+\item $\drawAngle{B} > \drawAngle{A} \mbox{ ou } > \drawAngle{C}$. \\ O ângulo amarelo é maior que o ângulo vermelho ou o azul.
+\item $\drawAngle{A} \mbox{ ou } \drawAngle{C} < \drawAngle{B}$. \\ O ângulo vermelho ou o azul é menor que o ângulo amarelo.
+\item $\drawAngle{B} - \drawAngle{C} = \drawAngle{A}$. \\ Em outros termos, o ângulo amarelo diminuído do ângulo azul, igual ao ângulo vermelho. %\mbox{ minus }
+\item $\drawUnitLine{CA}^2 = \drawUnitLine{AB}^2 + \drawUnitLine{BC}^2$. \\ Isto é, o quadrado da linha amarela é igual à soma dos quadrados das linhas azul e vermelha.
+\end{enumerate}
+
+Nas demonstrações orais ganhamos com as cores esta importante vantagem: o olho e o ouvido podem ser dirigidos no mesmo instante, de modo que, para ensinar geometria e outras artes e ciências, em classes, o sistema é o melhor jamais proposto; isto é evidente pelos exemplos dados.
+
+\charspacing{-2}{Donde é evidente que uma referência do texto ao diagrama é mais rápida e segura, dando as formas e as cores das partes, ou nomeando as partes e as suas cores, do que nomeando as partes e as letras no diagrama. Além da superior simplicidade, este sistema é igualmente notável pela concentração, e exclui totalmente a prática nociva, embora predominante, de permitir que o estudante confie a demonstração à memória, até que somente a razão, o fato e a prova façam impressões no entendimento.}
+
+Novamente, ao expor os princípios ou propriedades das figuras, se mencionarmos a cor da parte ou partes a que nos referimos, como ao dizer o ângulo vermelho, a linha azul, ou linhas, etc., a parte ou partes assim nomeadas serão imediatamente vistas por toda a classe no mesmo instante; não assim se dissermos o ângulo ABC, o triângulo PFQ, a figura EGKt, e assim por diante; pois as letras devem ser seguidas uma a uma antes que os estudantes organizem no espírito a grandeza particular a que se alude, o que frequentemente ocasiona confusão e erro, bem como perda de tempo. Além disso, se as partes que se dão como iguais têm as mesmas cores em qualquer diagrama, o espírito não se desviará do objeto que tem diante de si; isto é, tal disposição apresenta uma demonstração ocular das partes que se hão de provar iguais, e o aprendiz retém os dados ao longo de todo o raciocínio. Mas quaisquer que sejam as vantagens do presente plano, mesmo que não seja adotado em lugar dos outros métodos, pode sempre ser feito um poderoso auxiliar destes, para fins de introdução, ou de reminiscência mais rápida, ou de retenção mais permanente pela memória.
+
+\charspacing{-2.5}{A experiência de todos os que formaram sistemas para imprimir fatos no entendimento concorda em provar que as representações coloridas, como pinturas, gravuras, diagramas, etc., fixam-se mais facilmente no espírito do que meras frases não marcadas por nenhuma particularidade. Por curioso que pareça, os poetas parecem ter mais consciência deste fato do que os matemáticos; muitos poetas modernos aludem a este sistema visível de comunicar conhecimento; um deles exprimiu-se assim:}
+
+\vskip 0.5\baselineskip
+
+\begin{center} % Once again, the same verse by Horace, this time translated by Isaac Watts https://archive.org/stream/improvementofmin00wattuoft#page/198/mode/2up
+Os sons que se dirigem ao ouvido perdem-se e morrem\\
+Numa curta hora, mas os que ferem a vista\\
+Vivem longamente no espírito; a vista fiel\\
+Grava o conhecimento com um raio de luz.
+% I'd put something like this instead:
+% For man loves knowledge, and the beams of Truth
+% More welcome touch his understanding's eye,
+% Than all the blandishments of sound his ear,
+% Than all of taste his tongue...
+% from The Pleasures Of Imagination by Mark Akenside (1721–1770) https://archive.org/stream/pleasuresofimagi00aken#page/50/mode/2up
+\end{center}
+
+\vskip 0.5\baselineskip
+
+Isto talvez possa ser considerado o único aperfeiçoamento que a geometria plana recebeu desde os dias de Euclides, e se houve algum geômetra de nota antes dessa época, o êxito de Euclides eclipsou por completo a sua memória, e ocasionou mesmo que todas as boas coisas desse gênero lhe fossem atribuídas; como Esopo entre os escritores de Fábulas. Pode também ser digno de nota que, como os diagramas tangíveis proporcionam o único meio pelo qual a geometria e outras artes lineares podem ser ensinadas aos cegos, o sistema visível não é menos adaptado às exigências dos surdos.
+
+\charspacing{-1}{Deve-se ter o cuidado de mostrar que a cor nada tem que ver com as linhas, ângulos ou grandezas, a não ser meramente nomeá-los. Uma linha matemática, que é comprimento sem largura, não pode possuir cor, e contudo a junção de duas cores no mesmo plano dá boa ideia do que se entende por linha matemática; lembremo-nos de que falamos familiarmente: é essa junção que se deve entender, e não a cor, quando dizemos a linha preta, a linha vermelha ou linhas, etc.}
+
+As cores e os diagramas coloridos podem à primeira vista parecer um método desajeitado para transmitir noções próprias das propriedades e partes das figuras e grandezas matemáticas; contudo verificar-se-á que proporcionam um meio mais refinado e extenso do que qualquer outro até agora proposto.
+
+Definiremos aqui um ponto, uma linha e uma superfície, e demonstraremos uma proposição, a fim de mostrar a verdade desta afirmação.
+
+Um ponto é aquilo que tem posição, mas não grandeza; ou um ponto é posição somente, abstraída da consideração de comprimento, largura e espessura. Talvez a seguinte descrição seja mais apropriada do que a definição acima, especiosa, para explicar a natureza do ponto matemático aos que não adquiriram a ideia.
+
+\defineNewPicture{
+	angleScale := 2;
+	pair O, A, B, C;
+	O := (0, 0);
+	A := dir(0) scaled 3u;
+	B := dir(120) scaled 3u;
+	C := dir(240) scaled 3u;
+		draw byAngle(A, O, B, byred, SOLID_SECTOR);
+		draw byAngle(B, O, C, byblue, SOLID_SECTOR);
+		draw byAngle(C, O, A, byyellow, SOLID_SECTOR);
+}
+Que três cores \drawCurrentPictureInMargin se encontrem e cubram uma porção do papel; onde se encontram não é azul, nem amarelo, nem vermelho, pois não ocupa nenhuma porção do plano, porque, se ocupasse, pertenceria à parte azul, à vermelha ou à amarela; contudo existe, e tem posição sem grandeza, de modo que, com um pouco de reflexão, esta junção de três cores num plano dá boa ideia de um ponto matemático.
+
+Uma linha é comprimento sem largura. Com o auxílio das cores, quase do mesmo modo que antes, pode dar-se assim uma ideia de uma linha:—
+
+\defineNewPicture{
+	pair A, B, C, D, E, F;
+	A := (0, 0);
+	B := (5/2u, ypart(A));
+	C := (xpart(A), -2u);
+	D := (xpart(B), ypart(C));
+	E := 1/2[A, C];
+	F := 1/2[B, D];
+		draw byPolygon(A,B,F,E)(byred);
+		draw byPolygon(C,D,F,E)(byblue);
+}
+\drawCurrentPictureInMargin
+Que duas cores se encontrem e cubram uma porção de papel; onde se encontram não é vermelho, nem é azul; portanto a junção não ocupa nenhuma porção do plano, e portanto não pode ter largura, mas apenas comprimento: donde facilmente podemos formar uma ideia do que se entende por linha matemática. Para fins de ilustração, uma só cor diferente da cor do papel, ou do plano sobre o qual é desenhada, teria sido suficiente; por isso, de agora em diante, se dissermos a linha vermelha, a linha azul ou linhas, etc., entende-se que são as junções com o plano sobre o qual estão desenhadas.
+
+% Garante pelo menos ~6 linhas livres antes de iniciar a figura e a definição
+\needspace{6\baselineskip}
+
+\defineNewPicture{
+	pair A', A'', A''', B', B'', B''', C', C'', C''', D', D'', D''', d[];
+	d1 := (3/2u, 0);
+	d2 := (-3/4u, -2/3u);
+	d3 := (0, -3/2u);
+	A' := (0, 0);
+	B' := A' shifted d1;
+	C' := A' shifted d2;
+	D' := C' shifted d1;
+	A'' := A' shifted d3;
+	B'' := B' shifted d3;
+	C'' := C' shifted d3;
+	D'' := D' shifted d3;
+	A''' := A'' shifted d3;
+	B''' := B'' shifted d3;
+	C''' := C'' shifted d3;
+	D''' := D'' shifted d3;
+		draw byPolygon(A',B',B'',A'',C'',C')(byred);
+		draw byPolygon(A'',B'',D'',C'')(byblue);
+		draw byPolygon(C'',D'',B'',B''',D''',C''')(byyellow);
+		draw byLine(A''', B''', white, SOLID_LINE, 2);
+		draw byLine(A''', C''', white, SOLID_LINE, 2);
+		draw byLine(A''', A', white, SOLID_LINE, 2);
+		draw byLine(D', C', white, SOLID_LINE, THIN_WIDTH);
+		draw byLine(D', B', white, SOLID_LINE, THIN_WIDTH);
+		draw byLine(D', D''', white, SOLID_LINE, THIN_WIDTH);
+		label.lft(btex P etex, C');
+		label.lft(btex R etex, C'');
+		label.rt(btex S etex, B'');
+		label.rt(btex Q etex, B''');
+}
+\drawCurrentPictureInMargin
+
+Superfície é aquilo que tem comprimento e largura sem espessura.
+
+
+Quando consideramos um corpo sólido (PQ), percebemos de imediato que tem três dimensões, a saber:— comprimento, largura e espessura; suponha-se que uma parte deste sólido (PS) seja vermelha e a outra (QR) amarela, e que as cores sejam distintas, sem se misturarem; a superfície azul (RS) que separa essas partes, ou, o que é o mesmo, aquilo que divide o sólido sem perda de material, deve ser sem espessura, e possui apenas comprimento e largura; isto se mostra claramente pelo raciocínio, semelhante ao que acabamos de empregar ao definir, ou antes descrever, um ponto e uma linha.
+
+A proposição que escolhemos para elucidar a maneira como se aplicam os princípios é a quinta do primeiro Livro.
+
+\defineNewPicture[1/4]{
+angleScale := 5/6;
+pair A, B, C, D, E;
+A := (0, 0);
+B := A shifted (u, -2u);
+C := B xscaled -1;
+D := 9/5[A,B];
+E := 9/5[A,C];
+byAngleDefine(B, A, C, byblack, SOLID_SECTOR);
+byAngleDefine(A, B, C, byblue, SOLID_SECTOR);
+byAngleDefine(B, C, A, byblue, SOLID_SECTOR);
+byAngleDefine(C, B, E, byyellow, SOLID_SECTOR);
+byAngleDefine(D, C, B, byyellow, SOLID_SECTOR);
+byAngleDefine(B, D, C, byred, SOLID_SECTOR);
+byAngleDefine(C, E, B, byred, SOLID_SECTOR);
+byAngleDefine(E, B, D, byblack, ARC_SECTOR);
+byAngleDefine(D, C, E, byblack, ARC_SECTOR);
+draw byNamedAngleResized(BAC,ABC,BCA,CBE,DCB,BDC,CEB);
+byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CD,noLine,BC,noLine,BE,CE,AC,AB,BD);
+label.top(btex A etex, A);
+label.lft(btex C etex, C);
+label.rt(btex B etex, B);
+label.lft(btex E etex, E);
+label.rt(btex D etex, D);
+}
+Num triângulo isósceles ABC, os ângulos internos na base, ABC e ACB, são iguais, e, quando os lados AB, AC são prolongados, os ângulos externos BCE e CBD são também iguais.
+
+\begin{center}
+\drawCurrentPictureInMargin Prolonguem-se \drawUnitLine{AB} e \drawUnitLine{AC},\\
+faça-se $\drawUnitLine{BD} = \drawUnitLine{CE}$, tracem-se \drawUnitLine{BE} e \drawUnitLine{CD}.\\
+Em
+\drawFromCurrentPicture{
+draw byNamedAngle(BAC);
+startAutoLabeling;
+draw byNamedLineSeq(0)(BE,CE,AC,AB);
+stopAutoLabeling;
+}
+e
+\drawFromCurrentPicture{
+draw byNamedAngle(BAC);
+startAutoLabeling;
+draw byNamedLineSeq(0)(BD,CD,AC,AB);
+stopAutoLabeling;
+}\\
+temos $\drawUnitLine{AD} = \drawUnitLine{AE}$,\\
+\drawAngle{BAC} comum e $\drawUnitLine{AB} = \drawUnitLine{AC}$:\\
+$\therefore \drawAngle{DCA} = \drawAngle{ABE}$, $\drawUnitLine{BE} = \drawUnitLine{CD}$\\
+e $\drawAngle{CEB} = \drawAngle{BDC}$ \byref{prop:I.IV}.\\
+Novamente em \drawLine{BC,BE,CE} e \drawLine{BC,BD,CD},\\
+$\drawUnitLine{BD} = \drawUnitLine{CE}$, $\drawAngle{CEB} = \drawAngle{BDC}$\\
+e $\drawUnitLine{BE} = \drawUnitLine{CD}$;\\
+$\therefore \drawAngle{ECB} = \drawAngle{CBD}$
+e $\drawAngle{DCB} = \drawAngle{CBE}$ \byref{prop:I.IV}\\
+Mas $\drawAngle{DCA} = \drawAngle{ABE}$, $\therefore \drawAngle{BCA} = \drawAngle{ABC}$.
+\end{center}
+
+\qedNB
+
+\begin{center}
+\emph{Anexando Letras ao Diagrama.}
+\end{center}
+
+Prolonguem-se os lados iguais AB e AC pelos extremos B, C do terceiro lado, e na parte prolongada BD de qualquer deles tome-se um ponto qualquer D, e do outro corte-se AE igual a AD \byref{prop:I.III}. Unam-se os pontos E e D, assim tomados nos lados prolongados, pelas linhas retas DC e BE aos extremos alternados do terceiro lado do triângulo.
+
+Nos triângulos DAC e EAB os lados DA e AC são respectivamente iguais a EA e AB, e o ângulo incluído A é comum a ambos os triângulos. Logo \byref{prop:I.IV} a linha DC é igual a BE, o ângulo ADC ao ângulo AEB, e o ângulo ACD ao ângulo ABE; se das linhas iguais AD e AE se tirarem os lados iguais AB e AC, os restos BD e CE serão iguais. Logo, nos triângulos BDC e CEB, os lados BD e DC são respectivamente iguais a CE e EB, e os ângulos D e E compreendidos por esses lados são também iguais. Logo \byref{prop:I.IV} os ângulos DBC e ECB, que são os compreendidos pelo terceiro lado BC e pelos prolongamentos dos lados iguais AB e AC, são iguais. Também os ângulos DCB e EBC são iguais, se estes iguais se tirarem dos ângulos DCA e EBA antes provados iguais; os restos, que são os ângulos ABC e ACB opostos aos lados iguais, serão iguais.
+
+\emph{Portanto num triângulo isósceles,} etc.
+
+\qedNB
+
+\charspacing{-2}{Sendo o nosso objetivo, neste lugar, introduzir o sistema antes que ensinar algum conjunto particular de proposições, selecionamos portanto a precedente fora do curso regular. Para escolas e outros lugares públicos de instrução, giz colorido servirá para descrever os diagramas, etc.; para uso particular, achar-se-ão muito convenientes lápis coloridos.}
+
+Ficamos felizes em verificar que os Elementos de Matemática formam agora parte considerável de toda sólida educação feminina; portanto chamamos a atenção dos interessados ou empenhados na educação das senhoras para este modo muito atraente de comunicar conhecimento, e para a obra seguinte, em vista do seu desenvolvimento futuro.
+
+\charspacing{-2.5}{Concluiremos por ora observando que, como os sentidos da vista e da audição podem ser tão fortemente e instantaneamente dirigidos a mil como a um, \emph{o milhão} poderia ser ensinado em geometria e outros ramos da matemática com grande facilidade; isto adiantaria o propósito da educação mais do que qualquer coisa que \emph{se pudesse} nomear, pois ensinaria o povo como pensar, e não o que pensar; é nisto que se origina o grande erro da educação.}
+
+\newpage
+
+\chapter*{\Large{ELUCIDAÇÕES}}
+
+A geometria tem por principais objetos a exposição e a explicação das propriedades da \emph{figura}, e figura define-se como a relação que subsiste entre os limites do espaço. O espaço ou grandeza é de três espécies, \emph{linear}, \emph{superficial} e \emph{sólido}.
+
+\defineNewPicture{
+	pair A, B, C;
+	numeric s;
+	s := 3/2u;
+	A := (0, s);
+	B := (1/2s, 0);
+	C := B xscaled -1;
+		draw byAngle.A(B, A, C, byyellow, SOLID_SECTOR);
+		byLineDefine(B, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(CA,BA);
+		label.urt(btex A etex, A);
+}\drawCurrentPictureInMargin
+Os ângulos poderiam com propriedade ser considerados uma quarta espécie de grandeza. A grandeza angular consiste evidentemente de partes, e deve portanto ser admitida como uma espécie de quantidade. O estudante não deve supor que a grandeza de um ângulo seja afetada pelo comprimento das linhas retas que o compreendem e de cuja divergência mútua é a medida. O \emph{vértice} de um ângulo é o ponto em que se encontram os \emph{lados} ou \emph{pernas} do ângulo, como A.
+
+\defineNewPicture{
+	pair B, C, D, E, F, G, H;
+	numeric s;
+	s := 5/4u;
+	C := (0, 0);
+	B := dir(0)*s;
+	D := dir(50)*s;
+	E := dir(-30)*s;
+	F := E scaled -1;
+	G := D scaled -1;
+	H := B scaled -1;
+	angleScale := 4/3;
+		draw byAngle(E, C, B, byyellow, SOLID_SECTOR);
+		draw byAngle(B, C, D, byblack, SOLID_SECTOR);
+		draw byAngle(D, C, F, byblue, SOLID_SECTOR);
+		draw byAngle(F, C, H, byred, SOLID_SECTOR);
+		draw byAngle(H, C, G, byyellow, ARC_SECTOR);
+		draw byAngle(G, C, E, byblue, ARC_SECTOR);
+		draw byLine(B, H, byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(D, G, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(E, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+		label.bot(btex C etex, C shifted (0, -3pt));
+		label.bot(btex B etex, B);
+		label.lrt(btex D etex, D);
+		label.llft(btex F etex, F);
+		label.bot(btex H etex, H);
+		label.lrt(btex G etex, G);
+		label.llft(btex E etex, E);
+}
+\drawCurrentPictureInMargin
+\charspacing{-2}{Um ângulo é frequentemente designado por uma só letra quando as suas pernas são as únicas linhas que se encontram no seu vértice. Assim, as linhas vermelha e azul formam o ângulo amarelo, que em outros sistemas se chamaria ângulo A. Mas, quando mais de duas linhas se encontram no mesmo ponto, era necessário, pelos métodos anteriores, para evitar confusão, empregar três letras para designar um ângulo em torno desse ponto, ficando sempre a letra que marca o vértice do ângulo posta no meio. Assim, as linhas preta e vermelha que se encontram em C formam o ângulo azul, que se tem denominado habitualmente ângulo FCD ou DCF. As linhas FC e CD são as pernas do ângulo; o ponto C é o seu vértice. Do mesmo modo, o ângulo preto seria designado ângulo DCB ou BCD. Os ângulos vermelho e azul somados, ou o ângulo HCF somado a FCD, formam o ângulo HCD; e assim por diante com outros ângulos.}
+
+Quando as pernas de um ângulo são prolongadas além do seu vértice, os ângulos por elas formados de ambos os lados do vértice dizem-se \emph{opostos pelo vértice}: assim, os ângulos vermelho e amarelo dizem-se ângulos opostos pelo vértice.
+
+\charspacing{-2}{A \emph{Sobreposição} é o processo pelo qual se pode conceber uma grandeza posta sobre outra, de modo a cobri-la exatamente, ou de modo que cada parte de uma coincida exatamente com a da outra.}
+
+Diz-se que uma linha é \emph{prolongada} quando se estende, se alonga, ou lhe é aumentado o comprimento, e o aumento de comprimento que recebe chama-se \emph{parte prolongada}, ou a sua \emph{extensão}.
+
+\charspacing{-2.5}{O comprimento total de uma linha ou linhas que encerram uma figura chama-se o seu \emph{perímetro}. Os seis primeiros livros de Euclides tratam apenas de figuras planas. Uma linha traçada do centro de um círculo à sua circunferência chama-se \emph{raio}. O lado de um triângulo retângulo que é oposto ao ângulo reto chama-se \emph{hipotenusa}. Um oblongo é definido no segundo livro, e chamado \emph{retângulo}. Supõe-se que todas as linhas consideradas nos seis primeiros livros dos Elementos estão no mesmo plano.}
+
+\charspacing{-3}{A \emph{régua} e o \emph{compasso} são os únicos instrumentos cujo uso é permitido em Euclides, ou na Geometria plana. Declarar esta restrição é objetivo dos \emph{postulados.}}
+
+Os \emph{Axiomas} da geometria são certas proposições gerais cuja verdade se toma por evidente por si mesma e incapaz de ser estabelecida por demonstração.
+
+\emph{Proposições} são aqueles resultados que se obtêm na geometria por um processo de raciocínio. Há duas espécies de proposições na geometria, \emph{problemas} e \emph{teoremas}.
+
+Um \emph{Problema} é uma proposição em que se propõe fazer algo; como traçar uma linha sob algumas condições dadas, descrever um círculo, construir alguma figura, etc.
+
+A \emph{solução} do problema consiste em mostrar como se pode fazer o que se requer com o auxílio da régua e do compasso.
+
+A \emph{demonstração} consiste em provar que o processo indicado na solução alcança o fim requerido.
+
+Um \emph{Teorema} é uma proposição em que se afirma a verdade de algum princípio. Este princípio deve ser deduzido dos axiomas e definições, ou de outras verdades previamente e independentemente estabelecidas. Mostrá-lo é o objeto da demonstração.
+
+Um \emph{Problema} é análogo a um postulado.
+
+Um \emph{Teorema} assemelha-se a um axioma.
+
+Um \emph{Postulado} é um problema cuja solução se supõe.
+
+Um \emph{Axioma} é um teorema cuja verdade é concedida sem demonstração.
+
+Um \emph{Corolário} é uma inferência deduzida imediatamente de uma proposição.
+
+Um \emph{Escólio} é uma nota ou observação sobre uma proposição, que não contém inferência de importância suficiente para merecer o nome de \emph{corolário}.
+
+\charspacing{-2}{Um \emph{Lema} é uma proposição introduzida meramente com o propósito de estabelecer alguma proposição mais importante.}
+
+\chapter*{Símbolos e abreviaturas}
+
+\symb{$\therefore$}
+exprime a palavra \emph{portanto}.
+
+\symb{$\because$}
+ exprime a palavra \emph{porque}.
+
+\symb{$=$}
+ exprime a palavra \emph{igual}. Este sinal de igualdade pode ler-se \emph{igual a}, ou \emph{é igual a}, ou \emph{são iguais a}; mas a discrepância quanto à introdução dos verbos auxiliares \emph{é}, \emph{são}, etc., não pode afetar o rigor geométrico.
+
+\symb{$\neq$}
+ significa o mesmo que se estivessem escritas as palavras \emph{‘não igual’}.
+
+\symb{$>$}
+ significa \emph{maior que}.
+
+\symb{$<$}
+ significa \emph{menor que}.
+
+\symb{$\ngtr$}
+ significa \emph{não maior que}.
+
+\symb{$\nless$}
+ significa \emph{não menor que}.
+
+\symb{$+$}
+ lê-se \emph{mais}, o sinal de adição; quando interposto entre duas ou mais grandezas, significa a sua soma.
+
+\symb{$-$}
+ lê-se \emph{menos}, significa subtração; e, quando posto entre duas quantidades, denota que a segunda se tira da primeira.
+
+\symb{$\times$}
+ este sinal exprime o produto de dois ou mais números, quando posto entre eles em aritmética e álgebra; mas em geometria usa-se geralmente para exprimir um \emph{retângulo}, quando posto entre \enquote{duas linhas retas que contêm um dos seus ângulos retos.} Um \emph{retângulo} pode também ser representado pondo um ponto entre dois dos seus lados adjacentes.
+
+\symb{$:\ ::\ :$}
+ exprime uma \emph{analogia} ou \emph{proporção}; assim, se A, B, C e D representam quatro grandezas, e A tem para B a mesma razão que C tem para D, a proporção escreve-se brevemente assim
+
+$A : B :: C : D$, $A : B = C : D$, ou $\dfrac{A}{B} = \dfrac{C}{D}$.
+
+Esta igualdade ou identidade de razão lê-se:
+
+como A está para B, assim C está para D;
+
+ou A está para B, como C está para D.
+
+\symb{$\parallel$}
+ significa \emph{paralelo a}.
+
+\symb{$\perp$}
+ significa \emph{perpendicular a}.
+
+\defineNewPicture{
+	pair A, B, C, D;
+	numeric s;
+	s := 3/2u;
+	A := (0, 0);
+	B := dir(0)*s;
+	C := dir(50)*s;
+	D := dir(90)*s;
+	byAngleDefine(B, A, C, byblack, ARC_SECTOR);
+	byAngleDefine(B, A, D, byblack, ARC_SECTOR);
+	byPointLabelRemove(A,B,C,D);
+}
+
+\symb{\drawAngle{BAC}}
+ significa \emph{ângulo}.
+
+\symb{\drawAngle{BAD}}
+ significa \emph{ângulo reto}.
+
+\symb{\drawTwoRightAngles}
+ significa \emph{dois ângulos retos}.
+
+\defineNewPicture{
+	pair A, B, C, D;
+	A := (0, -1/4u);
+	B := (u, 0);
+	C := (-u, 0);
+	D := (0, u);
+		byLineDefine (A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine (B, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine (C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+	byPointLabelRemove(A,D);
+}
+
+\symb{\drawFromCurrentPicture{
+draw byNamedLine(AD);
+draw byNamedLineSeq(0)(BD,CD);
+}
+ou
+\drawFromCurrentPicture{
+draw byNamedLineSeq(0)(AD,BD);
+}}
+designa brevemente um \emph{ponto}.
+
+O quadrado descrito sobre uma linha escreve-se concisamente assim: $\drawUnitLine{AD}^2$.
+
+Do mesmo modo, o dobro do quadrado de uma linha exprime-se por $2 \cdot \drawUnitLine{AD}^2$.
+
+\symb{\indefstr}
+ significa \emph{definição}.
+
+\symb{\inpoststr}
+ significa \emph{postulado}.
+
+\symb{\inaxstr}
+ significa \emph{axioma}.
+
+\symb{hip.}
+ significa \emph{hipótese}. Pode ser necessário observar aqui que \emph{hipótese} é a condição assumida ou admitida. Assim, a hipótese da proposição dada na Introdução é que o triângulo é isósceles, ou que as suas pernas são iguais.
+
+\symb{\conststr}
+ significa \emph{construção}. A \emph{construção} é a modificação feita na figura original, traçando linhas, fazendo ângulos, descrevendo círculos, etc., a fim de adaptá-la ao argumento da demonstração ou à solução do problema. As condições sob as quais se fazem estas modificações são tão indiscutíveis quanto as contidas na hipótese. Por exemplo, se fazemos um ângulo igual a um ângulo dado, esses dois ângulos são iguais por construção.
+
+\symb{\qedstr}
+    significa \emph{Quod erat demonstrandum}. Como queríamos demonstrar.

@@ -1,0 +1,984 @@
+\part{Livro II}
+
+\startdefinition{Definição I}\bylabel{def:II.I}
+
+\defineNewPicture{
+pair A, B, C, D;
+numeric w, h;
+w := 7/2u;
+h := 3u;
+A := (0, 0);
+B := (w, 0);
+C := (0, h);
+D := (w, h);
+draw byPolygon(A,B,D,C)(byblue);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,AC);
+draw byLabelsOnPolygon(A, C, D, B)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{U}{m retângulo}{ou paralelogramo retângulo diz-se ser contido por quaisquer dois dos seus lados adjacentes ou conterminosos.}
+
+Assim: o paralelogramo retângulo \drawPolygon{ABDC} diz-se ser contido pelos lados \drawUnitLine{AB} e \drawUnitLine{AC}; ou pode ser designado brevemente por $\drawUnitLine{AB} \cdot \drawUnitLine{AC}$.
+
+Se os lados adjacentes são iguais, isto é, $\drawUnitLine{AB} = \drawUnitLine{AC}$, então $\drawUnitLine{AB} \cdot \drawUnitLine{AC}$, que é a expressão do retângulo sob \drawUnitLine{AB} e \drawUnitLine{AC}, é um quadrado, e
+
+é igual a $\left\{
+	\begin{aligned}
+		\drawUnitLine{AB} \cdot \drawUnitLine{AC}&\mbox{ ou } \drawUnitLine{AC}^2\\
+		\drawUnitLine{AB} \cdot \drawUnitLine{AC}&\mbox{ ou } \drawUnitLine{AB}^2
+	\end{aligned}\right.$
+
+\vfill\pagebreak
+
+\startdefinition{Definição II}\bylabel{def:II.II}
+
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, d[];
+d1 := (3u, 0);
+d2 := (1/2u, 5/2u);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := A shifted d1 shifted d2;
+E := 2/3[A, B];
+F := 2/3[C, D];
+G := 2/3[A, C];
+H := 2/3[B, D];
+I = whatever[E, F] = whatever[G, H];
+draw byPolygon(A,E,I,G)(byblue);
+draw byPolygon(E,B,H,I)(byyellow);
+draw byPolygon(G,I,F,C)(byyellow);
+draw byPolygon(I,H,D,F)(byred);
+draw byLabelsOnPolygon(C, F, D, H, B, E, A, G)(ALL_LABELS,0);
+draw byLabelsOnPolygon(G, I, F)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL,0);
+}
+\drawCurrentPictureInMargin
+\problem[4]{E}{m}{um paralelogramo, a figura composta de um dos paralelogramos em torno da diagonal, juntamente com os dois complementos, chama-se um Gnômon.}
+
+Assim, \drawPolygon{AEIG,EBHI,GIFC} e \drawPolygon{EBHI,GIFC,IHDF} chamam-se Gnômons.
+
+\vfill\pagebreak
+
+\starttheorem{Prop. I. Teor.}\bylabel{prop:II.I}
+\defineNewPicture[1/4]{
+pair B, C, D, E, G, H, K, L, M, N;
+numeric w, h;
+w := 7/2u;
+h := 3u;
+G := (0, 0);
+H := (w, 0);
+B := (0, h);
+C := (w, h);
+K := 2/5[G, H];
+D := 2/5[B, C];
+L := 3/4[G, H];
+E := 3/4[B, C];
+M := G shifted (0, -2/3u);
+N := M shifted (h, 0);
+draw byPolygon(G,K,D,B)(byyellow);
+draw byPolygon(K,L,E,D)(byblue);
+draw byPolygon(L,H,C,E)(byred);
+draw byLine(K, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(L, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(G, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine.A(M, N, byblack, SOLID_LINE, REGULAR_WIDTH); % improvement: the line wasn't there, but it should've been
+byLineDefine(H, C, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(G, K, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(K, L, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, H, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, C, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(GK,KL,LH,HC,EC,DE,BD,GB);
+draw byLabelsOnPolygon(B, D, E, C, H, L, K, G)(ALL_LABELS, 0);
+draw byLabelLine(0)(A);
+}
+\drawCurrentPictureInMargin
+\problem[3]{O}{ retângulo}{contido por duas linhas retas, uma das quais é dividida num número qualquer de partes,
+$\drawProportionalLine{GH} \cdot \drawProportionalLine{A} = \left\{
+	\begin{aligned}
+		&\drawProportionalLine{A} \cdot \drawProportionalLine{GK}\\
+		+&\drawProportionalLine{A} \cdot \drawProportionalLine{KL}\\
+		+&\drawProportionalLine{A} \cdot \drawProportionalLine{LH}
+	\end{aligned}
+\right.$\\ 
+é igual à soma dos retângulos contidos pela linha indivisa e pelas diversas partes da linha dividida.}
+
+\begin{center}
+Trace-se $\drawProportionalLine{GB} \perp \drawProportionalLine{GH} \mbox{ e} = \drawProportionalLine{GB}$ \byref{prop:I.XI,prop:I.III}; completem-se os paralelogramos, isto é, % improvement: in the original \byref{prop:I.II} was referenced instead of \byref{prop:I.XI}
+
+tracem-se $\left\{
+	\begin{aligned}
+		\drawProportionalLine{BC} &\parallel \drawProportionalLine{GH} \\
+		\vcenter{
+		\nointerlineskip\hbox{\drawProportionalLine{KD}}
+		\nointerlineskip\hbox{\drawProportionalLine{LE}}
+		\nointerlineskip\hbox{\drawProportionalLine{HC}}} &\parallel \drawProportionalLine{GB}
+	\end{aligned}
+\right\}$ \byref{prop:I.XXXI}
+
+$\drawPolygon[bottom]{GKDB,KLED,LHCE} =
+\drawPolygon[bottom]{GKDB} +
+\drawPolygon[bottom]{KLED} +
+\drawPolygon[bottom]{LHCE}$
+
+$\drawPolygon[bottom]{GKDB,KLED,LHCE} = \drawProportionalLine{GH} \cdot \drawProportionalLine{GB}$
+
+$\polygonGKDB = \drawProportionalLine{GK} \cdot \drawProportionalLine{GB}$,
+$\polygonKLED = \drawProportionalLine{KL} \cdot \drawProportionalLine{GB}$,
+
+$\polygonLHCE = \drawProportionalLine{LH} \cdot \drawProportionalLine{GB}$
+
+$\therefore \drawProportionalLine{GH} \cdot \drawProportionalLine{A} = \drawProportionalLine{GK} \cdot \drawProportionalLine{A} + \drawProportionalLine{KL} \cdot \drawProportionalLine{A} + \drawProportionalLine{LH} \cdot \drawProportionalLine{A}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. II. Teor.}\bylabel{prop:II.II}
+\defineNewPicture{
+pair A, B, C, D, E, F;
+numeric w;
+w := 7/2u;
+A := (0, w);
+B := (w, w);
+C := 2/3[A, B];
+D := (0, 0);
+E := (w, 0);
+F := 2/3[D, E];
+draw byPolygon(A,C,F,D)(byred);
+draw byPolygon(C,B,E,F)(byyellow);
+draw byLine(C, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, B, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AD,AC,CB,BE);
+draw byLabelsOnPolygon(A, C, B, E, F, D)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida em duas partes quaisquer \drawProportionalLine{AB}, o quadrado da linha inteira é igual à soma dos retângulos contidos pela linha inteira e cada uma das suas partes.\\
+$\drawProportionalLine{AB}^2 = \left\{
+	\begin{aligned}
+		& \drawProportionalLine{AB} \cdot \drawProportionalLine{AC}\\
+		+ & \drawProportionalLine{AB} \cdot \drawProportionalLine{CB}
+	\end{aligned}
+\right.$
+}
+
+\begin{center}
+Descreva-se \drawPolygon[bottom][polygonABED]{ACFD,CBEF} \byref{prop:I.XLVI}
+
+Trace-se \drawProportionalLine{CF} paralela a \drawProportionalLine{AD} \byref{prop:I.XXXI}
+
+$\polygonABED = \drawProportionalLine{AB}^2$
+
+$\drawPolygon[bottom]{ACFD} = \drawProportionalLine{CF} \cdot \drawProportionalLine{AC} = \drawProportionalLine{AB} \cdot \drawProportionalLine{AC}$
+
+$\drawPolygon[bottom]{CBEF} = \drawProportionalLine{CF} \cdot \drawProportionalLine{CB} = \drawProportionalLine{AB} \cdot \drawProportionalLine{CB}$
+
+$\polygonABED = \drawPolygon[bottom]{ACFD} + \drawPolygon[bottom]{CBEF}$
+
+$\therefore \drawProportionalLine{AB}^2 = \drawProportionalLine{AB} \cdot \drawProportionalLine{AC} + \drawProportionalLine{AB} \cdot \drawProportionalLine{CB}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. III. Teor.}\bylabel{prop:II.III}
+\defineNewPicture{
+pair A, B, C, D, E, F;
+numeric w, h;
+w := -4u;
+h := 11/4u;
+A := (0, h);
+B := (w, h);
+C := (w+h, h);
+D := (w+h, 0);
+E := (w, 0);
+F := (0, 0);
+draw byPolygon(A,C,D,F)(byyellow);
+draw byPolygon(C,B,E,D)(byred);
+byLineDefine(D, F, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CD,noLine,DF,DE,EB,BC);
+draw byLabelsOnPolygon(B, C, A, F, D, E)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida em duas partes quaisquer \drawProportionalLine{EF}, o retângulo contido pela linha inteira e por qualquer das suas partes é igual ao quadrado dessa parte, juntamente com o retângulo sob as partes.\\
+$\drawProportionalLine{EF} \cdot \drawProportionalLine{DE} = \drawProportionalLine{DE}^2 + \drawProportionalLine{DE} \cdot \drawProportionalLine{DF}$, ou \\
+$\drawProportionalLine{EF} \cdot \drawProportionalLine{DF} = \drawProportionalLine{DF}^2 + \drawProportionalLine{DE} \cdot \drawProportionalLine{DF}$.}
+
+\begin{center}
+Descreva-se \drawPolygon[bottom]{CBED} \byref{prop:I.XLVI}
+
+Descreva-se \drawPolygon[bottom]{ACDF} \byref{prop:I.XXXI}
+
+Então $\drawPolygon[bottom][polygonABEF]{ACDF,CBED} = \polygonCBED + \polygonACDF$, mas\\
+$\polygonABEF = \drawProportionalLine{EF} \cdot \drawProportionalLine{DE}$ e\\
+$\polygonCBED = \drawProportionalLine{DE}^2$, $\polygonACDF = \drawProportionalLine{DE} \cdot \drawProportionalLine{DF}$,
+
+$\therefore \drawProportionalLine{EF} \cdot \drawProportionalLine{DE} = \drawProportionalLine{DE}^2 + \drawProportionalLine{DE} \cdot \drawProportionalLine{DF}$.
+
+De modo semelhante pode-se mostrar facilmente que $\drawProportionalLine{EF} \cdot \drawProportionalLine{DF} = \drawProportionalLine{DF}^2 + \drawProportionalLine{DE} \cdot \drawProportionalLine{DF}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. IV. Teor.}\bylabel{prop:II.IV}
+\defineNewPicture[1/4]{
+pair A, B, C, D, E, F, G, H, K;
+numeric w;
+w := 9/2u;
+A := (0, w);
+B := (w, w);
+C :=2/3[A, B];
+D := (0, 0);
+E := (w, 0);
+F := 2/3[D, E];
+H := 2/3[D, A];
+K := 2/3[E, B];
+G = whatever[H, K] = whatever[F, C];
+draw byPolygon(A,C,G,H)(byyellow);
+draw byPolygon(G,K,E,F)(byyellow);
+draw byPolygon(D,H,G)(byblue);
+draw byPolygon(G,B,C)(byred);
+byAngleDefine(F, D, G, byyellow, SOLID_SECTOR);
+byAngleDefine(F, G, D, byred, SOLID_SECTOR);
+byAngleDefine(K, G, B, byblack, SOLID_SECTOR);
+byAngleDefine(G, B, K, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(H, G, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, K, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, G, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(F, G, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, K, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(K, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(BG,GD,DF,FE,EK,KB);
+byLineDefine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize(B, E, 0, 0, -1)(AD);
+byLineDefine(B, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize(E, D, 0, 0, -1)(BA);
+draw byLabelsOnPolygon(A, C, B, K, E, F, D, H)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(H, G, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida em duas partes quaisquer \drawProportionalLine{DE}, o quadrado da linha inteira é igual aos quadrados das partes, juntamente com duas vezes o retângulo contido pelas partes.\\
+$\drawProportionalLine{DE}^2 = \drawProportionalLine{DF}^2 + \drawProportionalLine{FE}^2 + \mbox{ duas vezes } \drawProportionalLine{DF} \cdot \drawProportionalLine{FE}$
+}
+
+\begin{center}
+Descreva-se \drawLine[bottom][squareABED]{AD,BA,KB,EK,FE,DF} \byref{prop:I.XLVI}
+
+trace-se \drawProportionalLine{BD} \byref{post:I.I}\\
+e $\left\{
+	\begin{aligned}
+		\drawProportionalLine{FC} &\parallel \drawProportionalLine{EB}\\
+		\drawProportionalLine{HK} &\parallel \drawProportionalLine{DE}
+	\end{aligned}
+\right\}$ \byref{prop:I.XXXI}\\
+$\drawAngle{GBK} = \drawAngle{FDG}$ \byref{prop:I.V},\\
+$\drawAngle{GBK} = \drawAngle{FGD}$ \byref{prop:I.XXIX},
+
+$\therefore \drawAngle{FDG} = \drawAngle{FGD}$
+
+$\therefore$ por \byref{prop:I.VI,prop:I.XXIX,prop:I.XXXIV}\\ $\drawFromCurrentPicture[bottom][squareFGHD]{
+draw byNamedPolygon(DHG);
+draw byNamedLineFull(G, G, 1, 0,  0, -1)(DF);
+draw byNamedLineFull(D, D, 0, 1,  0, -1)(FG);
+draw byLabelsOnPolygon(D, H, G, F)(ALL_LABELS, 0);
+} \mbox{ é um quadrado } = \drawProportionalLine{DF}^2$.
+
+Pelas mesmas razões \drawFromCurrentPicture[bottom][squareKBCG]{
+draw byNamedPolygon(GBC);
+draw byNamedLineFull(B, B, 1, 0,  0, -1)(GK);
+draw byNamedLineFull(G, G, 0, 1,  0, -1)(KB);
+draw byLabelsOnPolygon(G, C, B, K)(ALL_LABELS, 0);
+} é um quadrado $= \drawProportionalLine{GK}^2$,
+
+$\drawPolygon[bottom]{ACGH} = \drawPolygon[middle]{GKEF} = \drawProportionalLine{DF} \cdot \drawProportionalLine{GK}$ \byref{prop:I.XLIII}
+
+Mas $\drawFromCurrentPicture[bottom][squareABEDf]{
+draw byNamedPolygon(GBC,DHG,ACGH,GKEF);
+draw byNamedLineFull(G, G, 1, 0,  0, -1)(DF);
+draw byNamedLineFull(D, D, 0, 1,  0, -1)(FG);
+draw byNamedLineFull(B, B, 1, 0,  0, -1)(GK);
+draw byNamedLineFull(G, G, 0, 1,  0, -1)(KB);
+draw byLabelsOnPolygon(A, B, E, D)(ALL_LABELS, 0);
+} = \squareFGHD + \drawPolygon{ACGH} + \drawPolygon{GKEF} + \squareKBCG$,
+
+$\therefore \drawProportionalLine{DE}^2 = \drawProportionalLine{DF}^2 + \drawProportionalLine{FE}^2 + \mbox{ duas vezes } \drawProportionalLine{DF} \cdot \drawProportionalLine{FE}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. V. Teor.}\bylabel{prop:II.V}
+\defineNewPicture[1/4]{
+pair A, B, C, D, E, F, G, H, K, L, M;
+numeric h;
+h := 6u;
+A := (0, -h);
+B := (0, 0);
+C := 1/2[A, B];
+D := 2/5[B, C];
+E := (1/2h, -1/2h);
+F := (1/2h, 0);
+G := (xpart(F), ypart(D));
+H = whatever[D, G] = whatever[B, E];
+K := (xpart(H), ypart(A));
+L := (xpart(H), ypart(C));
+M := (xpart(H), ypart(B));
+draw byPolygon(B,D,H,M)(byblue);
+draw byPolygon(D,C,L,H)(byyellow);
+draw byPolygon(C,L,K,A)(byblack);
+draw byPolygon(M,H,G,F)(byyellow);
+draw byPolygon(H,L,E,G)(byred);
+draw byLine(H, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(D, H, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, M, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, L, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, K, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(K, L, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(BD,DC,CA,AK,KL,LM,CL,LE,EB);
+draw byLabelsOnPolygon(A, C, D, B, M, F, G, E, L, K)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(M, H, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida \drawProportionalLine{BC} \drawProportionalLine{CA} em duas partes iguais e também \drawProportionalLine{BD} \drawProportionalLine{DA} em duas partes desiguais, o retângulo contido pelas partes desiguais, juntamente com o quadrado da linha entre os pontos de secção, é igual ao quadrado da metade dessa linha \\
+$\drawProportionalLine{BD} \cdot \drawProportionalLine{DA} + \drawProportionalLine{DC}^2 = \drawProportionalLine{CA}^2 = \drawProportionalLine{BC}^2$.
+}
+
+\begin{center}
+Descreva-se \drawPolygon[middle][squareCBFE]{BDHM,DCLH,MHGF,HLEG} \byref{prop:I.XLVI},\\
+trace-se \drawProportionalLine{EB}\\
+e $\left\{
+	\begin{aligned}
+		\drawProportionalLine{DG} & \parallel \drawProportionalLine{CE} \\
+		\drawProportionalLine{MK} & \parallel \drawProportionalLine{BA} \\
+		\drawProportionalLine{AK} & \parallel \drawProportionalLine{CE}
+	\end{aligned}
+\right\}$ \byref{prop:I.XXXI}
+
+$\drawPolygon{CLKA} = \drawPolygon{DCLH,BDHM}$ \byref{prop:I.XXXVI}\\
+$\drawPolygon{MHGF} = \drawPolygon{DCLH}$ \byref{prop:I.XLIII}
+
+$\therefore \mbox{\byref{ax:I.II} } \drawPolygon{DCLH,BDHM,MHGF} = \drawPolygon{DCLH,CLKA} = \drawProportionalLine{BD} \cdot \drawProportionalLine{DA}$
+mas $\drawPolygon{HLEG} = \drawProportionalLine{DC}^2$ \byref{prop:II.IV}
+
+e $\squareCBFE = \drawProportionalLine{BC}^2$ \byref{\constref}
+
+$\therefore \mbox{\byref{ax:I.II} } \squareCBFE = \drawPolygon{DCLH,CLKA,HLEG}$
+
+$\therefore \drawProportionalLine{BD} \cdot \drawProportionalLine{DA} + \drawProportionalLine{DC}^2 = \drawProportionalLine{CA}^2 = \drawProportionalLine{BC}^2$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. VI. Teor.}\bylabel{prop:II.VI}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, K, L, M;
+numeric h, s;
+h := 5u;
+s := 2/5h;
+A := (0, h);
+B := (0, 0);
+C := A shifted (0, -s);
+D := A shifted (0, -2s);
+E := (-h+s, h-s);
+F := (-h+s, 0);
+G := (xpart(F), ypart(D));
+H = whatever[D, G] = whatever[B, E];
+K := (xpart(H), ypart(A));
+L := (xpart(H), ypart(C));
+M := (xpart(H), ypart(B));
+draw byPolygon(B,D,H,M)(byblue);
+draw byPolygon(D,C,L,H)(byyellow);
+draw byPolygon(C,L,K,A)(byblack);
+draw byPolygon(M,H,G,F)(byyellow);
+draw byPolygon(H,L,E,G)(byred);
+draw byLine(H, G, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(D, H, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, M, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, L, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, K, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(K, L, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(BD,DC,CA,AK,KL,LM,CL,LE,EB);
+draw byLabelsOnPolygon(F, G, E, L, K, A, C, D, B, M)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(L, H, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for bissectada \drawProportionalLine{DA} e prolongada até um ponto qualquer \drawProportionalLine{BA}, o retângulo contido pela linha inteira assim aumentada e pela parte prolongada, juntamente com o quadrado da metade da linha, é igual ao quadrado da linha composta da metade e da parte prolongada.\\
+$\drawProportionalLine{BA} \cdot \drawProportionalLine{BD} + \drawProportionalLine{DC}^2 = \drawProportionalLine{BC}^2$
+}
+
+\begin{center}
+Descreva-se \drawPolygon[bottom][squareCBFE]{BDHM,DCLH,MHGF,HLEG} \byref{prop:I.XLVI}, trace-se \drawProportionalLine{EB}\\
+e $\left\{
+	\begin{aligned}
+		\drawProportionalLine{GD} & \parallel \drawProportionalLine{CE} \\
+		\drawProportionalLine{MK} & \parallel \drawProportionalLine{BA} \\
+		\drawProportionalLine{AK} & \parallel \drawProportionalLine{CE}
+	\end{aligned}
+\right\}$ \byref{prop:I.XXXI}
+
+$\drawPolygon[bottom]{MHGF} = \drawPolygon[bottom]{DCLH} = \drawPolygon[bottom]{CLKA}$ \byref{prop:I.XXXVI,prop:I.XLIII}
+
+$\therefore \drawPolygon[bottom]{BDHM,DCLH,MHGF} = \drawPolygon[bottom]{BDHM,DCLH,CLKA} = \drawProportionalLine{BD} \cdot \drawProportionalLine{BA}$;\\
+mas $\drawPolygon[bottom]{HLEG} = \drawProportionalLine{DC}^2$ \byref{prop:II.IV}
+
+$\therefore \squareCBFE = \drawProportionalLine{CB}^2 = \drawPolygon[bottom]{BDHM,DCLH,CLKA,HLEG}$ \byref{\constref,ax:I.II}
+
+$\therefore \drawProportionalLine{BA} \cdot \drawProportionalLine{BD} + \drawProportionalLine{DC}^2 = \drawProportionalLine{BC}^2$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. VII. Teor.}\bylabel{prop:II.VII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, N;
+numeric w;
+w := 7/2u;
+A := (0, w);
+B := (w, w);
+C := 3/5[A, B];
+D := (0, 0);
+E := (w, 0);
+N := 3/5[D, E];
+F := 3/5[E, B];
+G = whatever[D, B] = whatever[N, C];
+H := whatever[A, D] = whatever[F, G];
+draw byPolygon(D,N,G,H)(byred);
+draw byPolygon(N,E,F,G)(byblack);
+draw byPolygon(H,G,C,A)(byyellow);
+draw byPolygon(G,F,B,C)(byblue);
+draw byLine(G, N, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, F, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, C, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, N, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(N, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(BD,DN,NE,EB);
+draw byLabelsOnPolygon(D, H, A, C, B, F, E, N)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(H, G, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida em duas partes quaisquer \drawProportionalLine{DE}, os quadrados da linha inteira e de uma das partes são iguais a duas vezes o retângulo contido pela linha inteira e essa parte, juntamente com o quadrado da outra parte.\\
+$\drawProportionalLine{DE}^2 + \drawProportionalLine{NE}^2 = 2\drawProportionalLine{DE} \cdot \drawProportionalLine{NE} + \drawProportionalLine{DN}^2$
+}
+
+\begin{center}
+Descreva-se \drawPolygon[bottom][squareABED]{DNGH,NEFG,HGCA,GFBC} \byref{prop:I.XLVI}, trace-se \drawProportionalLine{BD} \byref{post:I.I},\\
+e $\left\{
+	\begin{aligned}
+		\drawProportionalLine{NC} &\parallel \drawProportionalLine{EB} \\
+		\drawProportionalLine{HF} &\parallel \drawProportionalLine{DE}
+	\end{aligned}
+\right\}$\\
+$\drawPolygon[bottom]{HGCA} = \drawPolygon[bottom]{NEFG}$ \byref{prop:I.XLIII},\\
+some-se $\drawPolygon[bottom]{GFBC} = \drawProportionalLine{NE}^2$ a ambos \byref{prop:II.IV}
+
+$\drawPolygon[bottom]{HGCA,GFBC} = \drawPolygon[bottom]{NEFG,GFBC} = \drawProportionalLine{DE} \cdot \drawProportionalLine{NE}$\\
+$\drawPolygon[bottom]{DNGH} = \drawProportionalLine{DN}^2$ \byref{prop:II.IV}\\
+$\drawPolygon[bottom]{HGCA,GFBC} + \drawPolygon[bottom]{NEFG,GFBC} + \drawPolygon[bottom]{DNGH} = 2\drawProportionalLine{DE} \cdot \drawProportionalLine{NE} + \drawProportionalLine{DN}^2 = \squareABED + \drawPolygon[bottom]{GFBC}$;
+
+$\drawProportionalLine{DE}^2 + \drawProportionalLine{NE}^2 = 2\drawProportionalLine{DE} \cdot \drawProportionalLine{NE} + \drawProportionalLine{DN}^2$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. VIII. Teor.}\bylabel{prop:II.VIII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, K, L, M, N, O, P, Q, R;
+numeric w, d;
+w := 7/2u;
+d := u;
+A := (0, w + d);
+B := (w, w + d);
+C := (w - d, w + d);
+D := (w + d, w + d);
+E := (0, 0);
+F := (w + d, 0);
+G := (w - d, w);
+H := (w - d, 0);
+K := (w, w);
+L := (w, 0);
+M := (0, w);
+N := (w + d, w);
+O := (0, w - d);
+P := (w + d, w - d);
+Q := (w - d, w - d);
+R := (w, w - d);
+draw byLine(C, Q, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(B, R, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(Q, H, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(R, L, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(M, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(O, Q, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, N, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(Q, P, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(D, E, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, H, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, L, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(L, F, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, P, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(P, N, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(N, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(EH,HL,LF,FP,PN,ND,AD,EA);
+byLineDefine(D, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, L, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(C, H, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(M, N, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(O, P, byblack, SOLID_LINE, THIN_WIDTH);
+draw byLabelsOnPolygon(A, C, B, D, N, P, F, L, H, E, O, M)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida em duas partes quaisquer \drawProportionalLine{EL}, o quadrado da soma da linha inteira e de uma qualquer das suas partes é igual a quatro vezes o retângulo contido pela linha inteira e essa parte, juntamente com o quadrado da outra parte. \\
+$\drawProportionalLine{EF}^2 = 4 \cdot \drawProportionalLine{EL} \cdot \drawProportionalLine{HL} + \drawProportionalLine{EH}^2$
+}
+
+\begin{center}
+Prolongue-se \drawProportionalLine{EL} e faça-se $\drawProportionalLine{LF} = \drawProportionalLine{HL}$
+
+Construa-se \drawFromCurrentPicture[bottom]{
+draw byNamedLine(BL,CH,MN,OP);
+draw byNamedLineSeq(0)(LF,HL,EH,EA,AD,DF);
+} \byref{prop:I.XLVI};\\
+trace-se \drawProportionalLine{DE},\\
+\vspace{0.25cm}
+
+$\left.
+\begin{aligned}
+\left.
+	\begin{aligned}
+		\vcenter{
+		\nointerlineskip\hbox{\drawProportionalLine{CQ,QH}}
+		\nointerlineskip\hbox{\drawProportionalLine{BR,RL}}
+		}
+	\end{aligned}\right\} & \parallel \drawProportionalLine{FP,PN,ND}\\
+\left.
+	\begin{aligned}
+		\vcenter{
+		\nointerlineskip\hbox{\drawProportionalLine{OQ,QP}}
+		\nointerlineskip\hbox{\drawProportionalLine{MG,GN}}
+		}
+	\end{aligned}
+\right\} & \parallel \drawProportionalLine{EF}
+\end{aligned}
+\right\}$ \byref{prop:I.XXXI}
+\vspace{0.25cm}
+
+$\drawProportionalLine{EF}^2 = \drawProportionalLine{LF}^2 + \drawProportionalLine{EL}^2 + 2 \cdot \drawProportionalLine{EL} \cdot \drawProportionalLine{LF}$ \byref{prop:II.IV}\\
+mas $\drawProportionalLine{HL}^2 + \drawProportionalLine{EL}^2 = 2 \cdot \drawProportionalLine{EL} \cdot \drawProportionalLine{HL} + \drawProportionalLine{EH}^2$ \byref{prop:II.VII}
+
+$\therefore \drawProportionalLine{EF}^2 = 4 \cdot \drawProportionalLine{EL} \cdot \drawProportionalLine{HL} + \drawProportionalLine{EH}^2$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. IX. Teor.}\bylabel{prop:II.IX}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H;
+numeric w;
+w := 5u;
+A := (-1/2w, 0);
+B := (1/2w, 0);
+C := (0, 0);
+D := (1/5w, 0);
+E := (0, 1/2w);
+F = whatever[E, B] = (xpart(D), whatever);
+G = whatever[E, C] = (whatever, ypart(F));
+H := 1/2[E, F];
+byAngleDefine(E, A, B, byyellow, SOLID_SECTOR);
+byAngleDefine(A, B, E, byblue, SOLID_SECTOR);
+byAngleDefine(A, E, C, byyellow, SOLID_SECTOR);
+byAngleDefine(C, E, B, byred, SOLID_SECTOR);
+byAngleDefine(E, F, G, byred, SOLID_SECTOR);
+byAngleDefine(D, F, B, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(F, D, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(G, F, byyellow, 0, -1);
+byLineDefine(C, G, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CG, GE);
+byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, B, byyellow, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(H, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, H, byblack, 2, REGULAR_WIDTH);
+byLineDefine(A, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AC,CD,DB,FB,HF,EH,AE);
+draw byLabelsOnPolygon(E, F, B, D, C, A)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(C, G, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta for dividida em duas partes iguais \drawProportionalLine{AC} \drawProportionalLine{CB} e também em duas partes desiguais \drawProportionalLine{AD} \drawProportionalLine{DB}, os quadrados das partes desiguais são, juntos, o dobro dos quadrados da metade da linha e da parte entre os pontos de secção.\\
+$\drawProportionalLine{AD}^2 + \drawProportionalLine{DB}^2 = 2 \cdot \drawProportionalLine{AC}^2 + 2 \cdot \drawProportionalLine{CD}^2$
+}
+
+\begin{center}
+Faça-se $\drawProportionalLine{CE} \perp \mbox{ e } = \drawProportionalLine{AC} \mbox{ ou } \drawProportionalLine{CB}$,\\
+Trace-se \drawProportionalLine{AE} e \drawProportionalLine{EB},\\
+$\drawProportionalLine{FD} \parallel \drawProportionalLine{CE}$, $ \drawProportionalLine{GF} \parallel \drawProportionalLine{CB}$ e trace-se \drawProportionalLine{AF}.
+
+$\drawAngle{A} = \drawAngle{AEC}$ \byref{prop:I.V} $=$ metade de um ângulo reto \byref{prop:I.XXXII}\\
+$\drawAngle{B} = \drawAngle{DFB}$ \byref{prop:I.V} $=$ metade de um ângulo reto \byref{prop:I.XXXII}\\
+$\therefore \drawAngle{AEB} =$ um ângulo reto.
+
+$\drawAngle{B} = \drawAngle{CEB} = \drawAngle{EFG} = \drawAngle{DFB}$ \byref{prop:I.V, prop:I.XXIX}.\\
+Logo $\drawProportionalLine{FD} = \drawProportionalLine{DB}$, $\drawProportionalLine{GE} = \drawProportionalLine{GF} = \drawProportionalLine{CD}$ \byref{prop:I.VI,prop:I.XXXIV}
+\vspace{0.25cm}
+
+$\drawProportionalLine{AF}^2 = \left\{
+\begin{aligned}
+&\drawProportionalLine{AD}^2 + \drawProportionalLine{FD}^2 \mbox{, ou } + \drawProportionalLine{DB}^2 \\
+&= \left\{
+	\begin{aligned}
+		&= \drawProportionalLine{AE}^2 + \drawProportionalLine{EF}^2 \\
+		&= 2 \cdot \drawProportionalLine{AC}^2 + 2 \cdot \drawProportionalLine{CD}^2
+	\end{aligned}
+	\right. \mbox{ \byref{prop:I.XLVII}}
+\end{aligned}\right.$
+\vspace{0.25cm}
+
+$\therefore \drawProportionalLine{AD}^2 + \drawProportionalLine{DB}^2 = 2 \cdot \drawProportionalLine{AC}^2 + 2 \cdot \drawProportionalLine{CD}^2$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. X. Teor.}\bylabel{prop:II.X}
+\defineNewPicture{
+pair A, B, C, D, E, F, G;
+numeric w;
+w := 7/2u;
+A := (0, 0);
+B := (w, 0);
+C := 1/2[A, B];
+D := 4/3[A, B];
+E := (w/2, w/2);
+F := (xpart(D), ypart(E));
+G = whatever[E, B] = whatever[F, D];
+byAngleDefine(E, A, C, byblack, SOLID_SECTOR);
+byAngleDefine(C, E, A, byyellow, SOLID_SECTOR);
+byAngleDefine(B, E, C, byyellow, SOLID_SECTOR);
+byAngleDefine(F, E, B, byblue, SOLID_SECTOR);
+byAngleDefine(C, B, E, byred, SOLID_SECTOR);
+byAngleDefine(D, B, G, byred, SOLID_SECTOR);
+byAngleDefine(B, G, D, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(C, E, byred, 0, -1);
+draw byLine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(EB,BG);
+byLineDefine(E, F, byyellow, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, G, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(EF,FD,DG,AG,AE);
+draw byLabelsOnPolygon(A, E, F, D, G)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(G, B, C, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta \drawProportionalLine{AB} for bissectada e prolongada até um ponto qualquer \drawProportionalLine{AD}, os quadrados da linha inteira prolongada e da parte prolongada são, juntos, o dobro dos quadrados da metade da linha e da linha composta da metade e da parte prolongada.\\
+$\drawProportionalLine{AD}^2 + \drawProportionalLine{BD}^2 = 2 \cdot \drawProportionalLine{CB}^2 + 2 \cdot \drawProportionalLine{CD}^2$
+}
+
+\begin{center}
+Faça-se $\drawProportionalLine{CE} \perp \mbox{ e } = \mbox{ a } \drawProportionalLine{AC} \mbox{ ou } \drawProportionalLine{CB}$,\\
+trace-se \drawProportionalLine{AE} e \drawProportionalLine{EG},\\
+e $\left\{
+\begin{aligned}
+\drawProportionalLine{FG} & \parallel \drawProportionalLine{CE} \\
+\drawProportionalLine{EF} & \parallel \drawProportionalLine{CD}
+\end{aligned}
+\right\}$ \byref{prop:I.XXXI}\\
+trace-se também \drawProportionalLine{AG}.
+
+$\drawAngle{A} = \drawAngle{CEA}$ \byref{prop:I.V} $=$ metade de um ângulo reto \byref{prop:I.XXXII}\\
+$\drawAngle{CBE} = \drawAngle{BEC}$ \byref{prop:I.V} $=$ metade de um ângulo reto \byref{prop:I.XXXII}\\
+$\therefore \drawAngle{AEB} = $ um ângulo reto.
+
+$\drawAngle{DBG} = \drawAngle{CBE} = \drawAngle{BEC} = \drawAngle{FEB} = \drawAngle{G} =$\\
+metade de um ângulo reto \byref{prop:I.V,prop:I.XXXII,prop:I.XXIX,prop:I.XXXIV},\\ % improvement: in the original DBG is rotated similarly to A; most likely we only need prop:I.XXIX and prop:I.XV here
+e $\drawProportionalLine{BD} = \drawProportionalLine{DG}$, $\drawProportionalLine{CD} = \drawProportionalLine{EF} = \drawProportionalLine{FG}$, \byref{prop:I.VI,prop:I.XXXIV}.
+
+Logo, por \byref{prop:I.XLVII}
+
+$\drawProportionalLine{AG}^2 = \left\{
+\begin{aligned}
+& \drawProportionalLine{AD}^2 + \drawProportionalLine{DG}^2 \mbox{ ou } \drawProportionalLine{BD}^2 \\
+& \left\{
+	\begin{aligned}
+		& + \drawProportionalLine{AE}^2 = 2 \cdot \drawProportionalLine{AC}^2 \\
+		& + \drawProportionalLine{EG}^2 = 2\cdot \drawProportionalLine{EF}^2 
+	\end{aligned}
+	\right. \\
+\end{aligned}
+\right.$\\
+$\therefore \drawProportionalLine{AD}^2 + \drawProportionalLine{BD}^2 = 2 \cdot \drawProportionalLine{CB}^2 + 2 \cdot \drawProportionalLine{CD}^2$.
+\end{center}
+
+\qed
+
+\startproblem{Prop. XI. Prob.}\bylabel{prop:II.XI}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, K;
+numeric w;
+w := 7/2u;
+A := (0, 0);
+B := (w, 0);
+C := (0, w);
+D := (w, w);
+E := 1/2[A, C];
+F := E shifted (0, -abs(E-B));
+G := F shifted (abs(F-A), 0);
+H = whatever[A, B] = (xpart(G), whatever);
+K = whatever[G, H] = whatever[C, D];
+draw byPolygon(A,H,K,C)(byyellow);
+draw byPolygon(H,B,D,K)(byblue);
+draw byPolygon(A,H,G,F)(byblue);
+draw byLine(K, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, H, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, B, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, F, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(-1)(BE,HB,AH);
+draw byNamedLineSeq(0)(CE,EA,AF);
+draw byLabelsOnPolygon(F, A, E, C, K, D, B, H, G)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{D}{ividir}{uma linha reta dada \drawProportionalLine{AB} de tal maneira que o retângulo contido pela linha inteira e por uma das suas partes seja igual ao quadrado da outra.\\
+$\drawProportionalLine{AB} \cdot \drawProportionalLine{HB} = \drawProportionalLine{AH}^2$
+}
+
+\begin{center}
+Descreva-se \drawPolygon[bottom]{AHKC,HBDK} \byref{prop:I.XLVI},\\
+faça-se $\drawProportionalLine{EA} = \drawProportionalLine{CE}$ \byref{prop:I.X},\\
+trace-se \drawProportionalLine{BE},\\
+tome-se $\drawProportionalLine{EF} = \drawProportionalLine{BE}$ \byref{prop:I.III},\\
+sobre \drawProportionalLine{AF} descreva-se \drawPolygon[bottom]{AHGF} \byref{prop:I.XLVI}.
+
+Prolongue-se \drawProportionalLine{KG} \byref{post:I.II}.
+
+Então, \byref{prop:II.VI} $\drawProportionalLine{CF} \cdot \drawProportionalLine{AF} + \drawProportionalLine{EA}^2 = \drawProportionalLine{EF}^2 = \drawProportionalLine{BE}^2 = \drawProportionalLine{AB}^2 + \drawProportionalLine{EA}^2 \therefore \drawProportionalLine{CF} \cdot \drawProportionalLine{AF} = \drawProportionalLine{AB}^2$, ou,\\
+$\drawPolygon[bottom]{AHKC,AHGF} = \drawPolygon[bottom]{AHKC,HBDK} \therefore \drawPolygon[bottom]{AHGF} = \drawPolygon[bottom]{HBDK}$
+
+$\therefore \drawProportionalLine{AB} \cdot \drawProportionalLine{HB} = \drawProportionalLine{AH}^2$.
+
+\end{center}
+
+\qed
+
+\starttheorem{Prop. XII. Teor.}\bylabel{prop:II.XII}
+\defineNewPicture{
+pair A, B, C, D;
+numeric w, h;
+w := 7/2u;
+h := 3u;
+A := (3/5w, 0);
+B := (w, h);
+C := (0, 0);
+D := (w, 0);
+draw byLine(B, A, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(D, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(DB,AD,CA,BC);
+draw byLabelsOnPolygon(C, B, D, A)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{qualquer triângulo obtusângulo, o quadrado do lado que subtende o ângulo obtuso excede a soma dos quadrados dos lados que contêm o ângulo obtuso, em duas vezes o retângulo contido por qualquer destes lados e a parte prolongada do mesmo, desde o ângulo obtuso até a perpendicular baixada sobre ele do ângulo agudo oposto.\\
+$\drawProportionalLine{BC}^2 > \drawProportionalLine{CA}^2 + \drawProportionalLine{BA}^2$ em $2 \cdot \drawProportionalLine{CA} \cdot \drawProportionalLine{AD}$
+}
+
+\begin{center}
+Por \byref{prop:II.IV}\\
+$\drawProportionalLine{CD}^2 = \drawProportionalLine{CA}^2 + \drawProportionalLine{AD}^2 + 2 \cdot \drawProportionalLine{CA} \cdot \drawProportionalLine{AD}$:
+
+some-se $\drawProportionalLine{DB}^2$ a ambos\\
+$\drawProportionalLine{CD}^2 + \drawProportionalLine{DB}^2 = \drawProportionalLine{BC}^2$ \byref{prop:I.XLVII}\\
+$= 2 \cdot \drawProportionalLine{CA} \cdot \drawProportionalLine{AD} + \drawProportionalLine{CA}^2 + \left\{
+	\begin{aligned}
+		&\drawProportionalLine{AD}^2 \\
+		&\drawProportionalLine{DB}^2
+	\end{aligned}
+\right\}$ ou\\
+$+ \drawProportionalLine{BA}^2$ \byref{prop:I.XLVII}. % original presentation is not very clear. this is meant to be AD^2 + DB^2 which is, by I.XLVII = BA^2
+
+$\therefore \drawProportionalLine{BC}^2 = 2 \cdot \drawProportionalLine{CA} \cdot \drawProportionalLine{AD} + \drawProportionalLine{CA}^2 + \drawProportionalLine{BA}^2$: logo $ \drawProportionalLine{BC}^2 > \drawProportionalLine{CA}^2 + \drawProportionalLine{BA}^2$ em $2 \cdot \drawProportionalLine{CA} \cdot \drawProportionalLine{AD}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. XIII. Teor.}\bylabel{prop:II.XIII}
+\defineNewPicture[1/4]{
+pair A,B,C,D,E,F,G,H, d;
+numeric w, h;
+w := 3u;
+h := 3u;
+A := (2/5w, h);
+B:= (0, 0);
+C := (w, 0);
+D = whatever[B, C] = (xpart(A), whatever);
+d := (0, -h -4/3u);
+E := (w, h) shifted d;
+F := (0, 0) shifted d;
+G := (2/5w, 0) shifted d;
+H = whatever[F, G] = (xpart(E), whatever);
+draw byLine(A, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, C, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BD,DC,CA);
+draw byLine(E, G, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, F, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, H, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(H, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(EF,FG,GH,HE);
+label.top(btex Primeiro etex, (xpart(1/2[B, C]), ypart(A) + 1/4u));
+label.top(btex Segundo etex, (xpart(1/2[F, H]), ypart(E)));
+draw byLabelsOnPolygon(B, A, C, D)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, E, H, G)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{qualquer triângulo, o quadrado do lado que subtende um ângulo agudo é menor que a soma dos quadrados dos lados que contêm esse ângulo, em duas vezes o retângulo contido por qualquer destes lados e a parte dele interceptada entre o pé da perpendicular baixada sobre ele do ângulo oposto e o ponto angular do ângulo agudo.\\
+Primeiro.\\
+$\drawProportionalLine{CA}^2 < \drawProportionalLine{BC}^2 + \drawProportionalLine{AB}^2$ em $2 \cdot \drawProportionalLine{BC} \cdot \drawProportionalLine{BD}$.\\
+Segundo.\\
+$\drawProportionalLine{EG}^2 < \drawProportionalLine{EF}^2 + \drawProportionalLine{FG}^2$ em $2 \cdot \drawProportionalLine{FG} \cdot \drawProportionalLine{FH}$.
+}
+
+\begin{center}
+Primeiro, suponha-se que a perpendicular cai dentro do triângulo, então \byref{prop:II.VII}\\
+$\drawProportionalLine{BC}^2 + \drawProportionalLine{BD}^2 = 2 \cdot \drawProportionalLine{BC} \cdot \drawProportionalLine{BD} + \drawProportionalLine{DC}^2$,\\
+some-se a cada um $\drawProportionalLine{AD}^2$ então,\\
+$\drawProportionalLine{BC}^2 + \drawProportionalLine{BD}^2 + \drawProportionalLine{AD}^2 = 2 \cdot \drawProportionalLine{BC} \cdot \drawProportionalLine{BD} + \drawProportionalLine{DC}^2 + \drawProportionalLine{AD}^2$\\
+$\therefore$ \byref{prop:I.XLVII}\\
+$\drawProportionalLine{BC}^2 + \drawProportionalLine{AB}^2 = 2 \cdot \drawProportionalLine{BC} \cdot \drawProportionalLine{BD} + \drawProportionalLine{CA}^2$,\\
+e $\therefore \drawProportionalLine{CA}^2 < \drawProportionalLine{BC}^2 + \drawProportionalLine{AB}^2$ em $2 \cdot \drawProportionalLine{BC} \cdot \drawProportionalLine{BD}$
+
+Em seguida, suponha-se que a perpendicular cai fora do triângulo, então \byref{prop:II.VII}\\
+$\drawProportionalLine{FH}^2 + \drawProportionalLine{FG}^2 = 2 \cdot \drawProportionalLine{FH} \cdot \drawProportionalLine{FG} + \drawProportionalLine{GH}^2$,\\
+some-se a cada um $\drawProportionalLine{HE}^2$ então\\
+$\drawProportionalLine{FH}^2 + \drawProportionalLine{FG}^2 + \drawProportionalLine{HE}^2= 2 \cdot \drawProportionalLine{FH} \cdot \drawProportionalLine{FG} + \drawProportionalLine{GH}^2 + \drawProportionalLine{HE}^2$\\
+$\therefore$ \byref{prop:I.XLVII}\\
+$\drawProportionalLine{EF}^2 + \drawProportionalLine{FG}^2 = 2 \cdot \drawProportionalLine{FH} \cdot \drawProportionalLine{FG} + \drawProportionalLine{EG}^2$,\\
+$\therefore \drawProportionalLine{EG}^2 < \drawProportionalLine{EF}^2 + \drawProportionalLine{FG}^2$ em $2 \cdot \drawProportionalLine{FH} \cdot \drawProportionalLine{FG}$.
+\end{center}
+
+\qed
+
+\startproblem{Prop. XIV. Prob.}\bylabel{prop:II.XIV}
+\defineNewPicture[1/3]{
+path A;
+pair a, b, c, d, e, f;
+pair B, C, D, E, F, G, H;
+numeric w, h, s, r;
+a := (0, 0);
+b := (u, 1/4u);
+c := (2u, 1/5u);
+d := (11/5u, -u);
+e := (7/8u, -2u);
+f := (1/8u, -3/4u);
+A := a--b--c--d--e--f--cycle;
+s := 0;
+for i := 1 step 1 until length(A) - 1:
+	s := s + 1/2(
+		abs((point 0 of A) - (point i of A))
+		*distanceToLine((point i + 1 of A), (point 0 of A)--(point i of A))
+		);
+endfor;
+w := 5/2u;
+h := s/w;
+B := (w, 0);
+C := (w, -h);
+D := (0, -h);
+E := (0, 0);
+F := (-h, 0);
+G := 1/2[B, F];
+r := abs(B - G);
+H := (D--(E shifted ((E-D)*10))) intersectionpoint ((fullcircle scaled 2r) shifted G);
+byPointLabelRemove(a,b,c,d,e,f);
+forsuffixes i=a,b,c,d,e,f:
+	i := i shifted (xpart(G)-xpart(1/2[urcorner(A),ulcorner(A)]), r - ypart(lrcorner(A)) + 1/2u);
+endfor;
+draw byPolygon(a,b,c,d,e,f)(byyellow);
+draw byPolygon(B,C,D,E)(byred);
+draw byLine(H, G, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(H, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, F, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(H, B, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, G, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(G, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(FE,EG,GB,HB,HF);
+draw byArc.G(G, B, F, r, byred, 0, 0, 0, 0);
+byLineDefine(B, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(B, C, D, E, F, H)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(H, G, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem[4]{T}{raçar}{uma linha reta cujo quadrado seja igual a uma figura retilínea dada.\\
+Traçar \drawSizedLine{HE} tal que $\drawSizedLine{HE}^2 = \drawPolygon{abcdef}$
+}
+
+\begin{center}
+Faça-se $\drawPolygon{BCDE} = \drawPolygon{abcdef}$ \byref{prop:I.XLV},
+prolongue-se \drawSizedLine{EB} até que $\drawSizedLine{FE} = \drawSizedLine{ED}$;\\
+tome-se $\drawSizedLine{FG} = \drawSizedLine{GB}$ \byref{prop:I.X}.
+
+Descreva-se
+\drawFromCurrentPicture[bottom]{
+startTempScale(1/3);
+draw byNamedLineFull(B, F, 0, 0,  0, 1)(BF);
+startAutoLabeling;
+draw byNamedArc(G);
+stopAutoLabeling;
+stopTempScale;
+}
+\byref{post:I.III},\\
+e prolongue-se \drawSizedLine{ED} para encontrá-lo: trace-se \drawSizedLine{HG}.
+
+$\drawSizedLine{BG}^2 \mbox{ ou } \drawSizedLine{HG}^2 = \drawSizedLine{FE} \cdot \drawSizedLine{EB} + \drawSizedLine{EG}^2$ \byref{prop:II.V},\\
+mas $\drawSizedLine{HG}^2 = \drawSizedLine{HE} ^2 + \drawSizedLine{EG}^2$ \byref{prop:I.XLVII};
+
+$\therefore \drawSizedLine{HE}^2 + \drawSizedLine{EG}^2 = \drawSizedLine{FE} \cdot \drawSizedLine{EB} + \drawSizedLine{EG}^2$
+
+$\therefore \drawSizedLine{HE}^2 = \drawSizedLine{FE} \cdot \drawSizedLine{EB}$, e
+
+$\therefore \drawSizedLine{HE}^2 = \drawPolygon{BCDE} = \drawPolygon{abcdef}$.
+\end{center}
+
+\qed

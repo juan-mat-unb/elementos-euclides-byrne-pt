@@ -1,0 +1,3035 @@
+
+
+\part{Livro I}
+
+\chapter*{Definições}
+
+\startdefinition{}\bylabel{def:I.I}
+\begin{center}
+Um \emph{ponto} é aquilo que não tem parte.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.II}
+\begin{center}
+Uma \emph{linha} é aquilo que tem comprimento mas não largura.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.III}
+\begin{center}
+As extremidades de uma linha são pontos.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.IV}
+\begin{center}
+A linha reta é a que está posta por igual entre suas extremidades.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.V}
+\begin{center}
+Uma superfície é aquilo que tem somente comprimento e largura.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.VI}
+\begin{center}
+As extremidades de uma superfície são linhas.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.VII}
+\begin{center}
+Uma superfície plana é a que está posta por igual entre suas extremidades.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.VIII}
+\begin{center}
+Um ângulo plano é a inclinação de linhas entre si, num plano, que se encontram, mas não estão na mesma direção.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := (0, 0);
+	B := (2/3u, 2/3u);
+	C := (u, ypart(A));
+		byAngleDefine(B, A, C, byyellow, SOLID_SECTOR);
+		draw byNamedAngleResized();
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AC,AB);
+}
+\startdefinition{}\bylabel{def:I.IX}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um ângulo plano retilíneo é a inclinação de duas linhas retas entre si, que se encontram, mas não estão na mesma direção.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C, D;
+	A := (0, 0);
+	B := (u, 0);
+	C := (0, 2/3u);
+	D := (-u, 0);
+		byAngleDefine(B, A, C, byblack, ARC_SECTOR);
+		byAngleDefine(D, A, C, byblack, ARC_SECTOR);
+		draw byNamedAngleResized();
+		draw byLine(D, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(A, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+}
+\startdefinition{}\bylabel{def:I.X}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Quando uma linha reta posta sobre outra linha reta faz os ângulos adjacentes iguais, cada um destes ângulos é chamado um \emph{ângulo reto}, e cada uma destas linhas é dita ser \emph{perpendicular} entre si.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := (0, 0);
+	B := (-2/3u, 2/3u);
+	C := (u, ypart(A));
+		byAngleDefine(B, A, C, byred, SOLID_SECTOR);
+		draw byNamedAngleResized();
+		byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AC,AB);
+}
+\startdefinition{}\bylabel{def:I.XI}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um ângulo obtuso é um ângulo maior que um ângulo reto.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := (0, 0);
+	B := (2/3u, 2/3u);
+	C := (u, ypart(A));
+		byAngleDefine(B, A, C, byblue, SOLID_SECTOR);
+		draw byNamedAngleResized();
+		byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AC,AB);
+}
+\startdefinition{}\bylabel{def:I.XII}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um ângulo agudo é um ângulo menor que um ângulo reto.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XIII}
+\begin{center}
+Um termo ou limite é a extremidade de qualquer coisa.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XIV}
+\begin{center}
+Uma figura é uma superfície fechada por todos os lados por uma linha ou linhas.
+\end{center}
+
+\defineNewPicture{
+	pair O, A, B, C, D, E;
+	numeric r;
+	r := 1/2u;
+	O := (0, 0);
+	A := dir(0) scaled r;
+	B := dir(60) scaled r;
+	C := dir(130) scaled r;
+	D := dir(180) scaled r;
+	E := dir(-60) scaled r;
+		draw byLine(O, B)(byblack, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(O, C)(byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(O, E)(byyellow, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(D, A)(byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byCircleR(O, r, byred, 0, 0, 0);
+}
+\startdefinition{}\bylabel{def:I.XV}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um círculo é uma figura plana, limitada por uma linha contínua, chamada sua circunferência ou periferia; e tendo um certo ponto dentro dele, a partir do qual todas as linhas retas traçadas até a sua circunferência são iguais.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XVI}
+\begin{center}
+Este ponto (a partir do qual as linhas iguais são traçadas) é chamado o centro do círculo.
+\end{center}
+
+\defineNewPicture{
+	pair O, A, B;
+	numeric r;
+	r := 1/2u;
+	O := (0, 0);
+	A := dir(0) scaled r;
+	B := dir(180) scaled r;
+		draw byLine(A, B)(byyellow, SOLID_LINE, REGULAR_WIDTH);
+		draw byCircleR(O, r, byred, 0, 0, 0);
+}
+\startdefinition{}\bylabel{def:I.XVII}
+\begin{center}
+Um diâmetro de um círculo é uma linha reta traçada através do centro, terminada em ambos os lados na circunferência.
+\end{center}
+
+\defineNewPicture{
+	pair O, A, B;
+	numeric r;
+	r := 1/2u;
+	O := (0, 0);
+	A := dir(0) scaled r;
+	B := dir(180) scaled r;
+		draw byLine(A, B)(byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byArc(O, A, B)(r, byyellow, 0, 0, 0, 0);
+		draw byArc(O, B, A)(r, byyellow, 1, 0, 0, 0);
+}
+\startdefinition{}\bylabel{def:I.XVIII}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um semicírculo é uma figura contida pelo diâmetro, e pela parte do círculo cortada pelo diâmetro.
+\end{center}
+
+\defineNewPicture{
+	pair O, A, B;
+	path P;
+	numeric r;
+	r := 1/2u;
+	P := fullcircle scaled 2r;
+	O := (0, 0);
+	A := point 1 of P;
+	B := point 3 of P;
+		draw byLine(A, B)(byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byArc(O, A, B)(r, byblue, 0, 0, 0, 0);
+		draw byArc(O, B, A)(r, byblue, 1, 0, 0, 0);
+}
+\startdefinition{}\bylabel{def:I.XIX}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um segmento de um círculo é uma figura contida por uma linha reta e pela parte de uma circunferência que ela corta.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XX}
+\begin{center}
+Uma figura contida somente por linhas retas, é chamada uma figura retilínea.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XXI}
+\begin{center}
+Um triângulo é uma figura retilínea incluída por três lados.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C, D;
+	A := (0, 0);
+	B := (u, 1/2u);
+	C := (-1/2u, -4/3u);
+	D := (4/3u, -u);
+		draw byLine(C, B)(byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(A, D)(byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(BD,CD,AC,AB);
+		draw byLabelsOnPolygon(A, B, D, C)(ALL_LABELS, 0);
+}
+\startdefinition{}\bylabel{def:I.XXII}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Uma figura quadrilátera é aquela que é limitada por quatro lados. As linhas retas \drawUnitLine{AD} e \drawUnitLine{CB} ligando os vértices dos ângulos opostos de uma figura quadrilátera, são chamadas suas diagonais. 
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XXIII}
+\begin{center}
+Um polígono é uma figura retilínea limitada por mais de quatro lados.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := dir(-30) scaled 1/2u;
+	B := dir(-150) scaled 1/2u;
+	C := dir(90) scaled 1/2u;
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,BC,CA);
+}
+\startdefinition{}\bylabel{def:I.XXIV}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um triângulo cujos lados são iguais, é dito ser equilátero.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := dir(-60) scaled 1/2u;
+	B := dir(-120) scaled 1/2u;
+	C := dir(90) scaled 1/2u;
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,BC,CA);
+}
+\startdefinition{}\bylabel{def:I.XXV}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um triângulo que tem somente dois lados iguais é chamado um triângulo isósceles.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XXVI}
+\begin{center}
+Um triângulo escaleno é aquele que não tem dois lados iguais.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := (0, 0);
+	B := (-u, 0);
+	C := (0, 3/4u);
+		byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,BC,CA);
+}
+\startdefinition{}\bylabel{def:I.XXVII}
+\begin{center}
+\drawCurrentPictureInMargin[inside]Um triângulo retângulo é aquele que tem um ângulo reto.
+\end{center}
+
+\vskip \baselineskip
+
+\defineNewPicture{
+	pair A, B, C;
+	A := (-1/4u, 0);
+	B := (-u, 0);
+	C := (0, 3/4u);
+		byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,BC,CA);
+}
+\startdefinition{}\bylabel{def:I.XXVIII}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um triângulo obtusângulo é aquele que tem um ângulo obtuso.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C;
+	A := (0, 0);
+	B := (-u, 0);
+	C := (-1/4u, 3/4u);
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,BC,CA);
+}
+\startdefinition{}\bylabel{def:I.XXIX}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um triângulo acutângulo é aquele que tem três ângulos agudos.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C, D;
+	numeric s;
+	s := u;
+	A := (0, 0);
+	B := (s, 0);
+	C := (0, s);
+	D := (s, s);
+		byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,AC,CD,BD);
+}
+\startdefinition{}\bylabel{def:I.XXX}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Das figuras de quatro lados, um quadrado é aquela que tem todos os seus lados iguais, e todos os seus ângulos ângulos retos.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C, D;
+	numeric s;
+	s := u;
+	A := (0, 0);
+	B := (s, 0);
+	C := A shifted (dir(80) scaled s);
+	D := B shifted (dir(80) scaled s);
+		byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,AC,CD,BD);
+}
+\startdefinition{}\bylabel{def:I.XXXI}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um rombo é aquela que tem todos os seus lados iguais, mas os seus ângulos não são ângulos retos.
+\end{center}
+
+\defineNewPicture{
+	pair A,B,C,D;
+	numeric s;
+	s := u;
+	A := (0, 0);
+	B := (4/3s, 0);
+	C := (0, 3/4s);
+	D := (4/3s, 3/4s);
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,AC,CD,BD);
+}
+\startdefinition{}\bylabel{def:I.XXXII}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um oblongo é aquela que tem todos os seus ângulos ângulos retos, mas não tem todos os seus lados iguais.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C, D;
+	numeric s;
+	s := u;
+	A := (0, 0);
+	B := (s, 0);
+	C := (1/4s, 3/4s);
+	D := (s + 1/4s, 3/4s);
+		byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(0)(AB,AC,CD,BD);
+}
+\startdefinition{}\bylabel{def:I.XXXIII}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Um romboide é aquela que tem os seus lados opostos iguais entre si, mas todos os seus lados não são iguais nem os seus ângulos ângulos retos.
+\end{center}
+
+\startdefinition{}\bylabel{def:I.XXXIV}
+\begin{center}
+Todas as outras figuras quadriláteras são chamadas trapézios.
+\end{center}
+
+\defineNewPicture{
+	pair A, B, C, D;
+	numeric s;
+	s := u;
+	A := (0, 0);
+	B := (4/3s, 0);
+	C := (0, 1/2s);
+	D := (4/3s, 1/2s);
+		draw byLine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(C, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+}
+\startdefinition{}\bylabel{def:I.XXXV}
+\begin{center}
+\drawCurrentPictureInMargin[inside] Linhas retas paralelas são tais que estão no mesmo plano, e que sendo prolongadas continuamente em ambas as direções nunca se encontrariam.
+\end{center}
+
+\chapter*{Postulados}
+
+\startpostulate{}\bylabel{post:I.I}
+Seja concedido que uma linha reta possa ser traçada de um ponto qualquer até outro ponto qualquer.
+
+\startpostulate{}\bylabel{post:I.II}
+Seja concedido que uma linha reta finita possa ser prolongada a qualquer comprimento em uma linha reta.
+
+\startpostulate{}\bylabel{post:I.III}
+Seja concedido que um círculo possa ser descrito com qualquer centro a qualquer distância daquele centro.
+
+\chapter*{Axiomas}
+
+\startaxiom{}\bylabel{ax:I.I}
+Grandezas que são iguais a uma mesma são iguais entre si.
+
+\startaxiom{}\bylabel{ax:I.II}
+Se iguais forem adicionadas a iguais as somas serão iguais.
+
+\startaxiom{}\bylabel{ax:I.III}
+Se iguais forem tiradas de iguais os restos serão iguais.
+
+\startaxiom{}\bylabel{ax:I.IV}
+Se iguais forem adicionadas a desiguais as somas serão desiguais.
+
+\startaxiom{}\bylabel{ax:I.V}
+Se iguais forem tiradas de desiguais os restos serão desiguais.
+
+\startaxiom{}\bylabel{ax:I.VI}
+Os dobros de uma mesma ou de grandezas iguais são iguais.
+
+\startaxiom{}\bylabel{ax:I.VII}
+As metades de uma mesma ou de grandezas iguais são iguais.
+
+\startaxiom{}\bylabel{ax:I.VIII}
+As grandezas que coincidem umas com as outras, ou preenchem exatamente o mesmo espaço, são iguais.
+
+\startaxiom{}\bylabel{ax:I.IX}
+O todo é maior que a sua parte.
+
+\startaxiom{}\bylabel{ax:I.X}
+Duas linhas retas não podem incluir um espaço.
+
+\startaxiom{}\bylabel{ax:I.XI}
+Todos os ângulos retos são iguais.
+
+\startaxiom{}\bylabel{ax:I.XII}
+\defineNewPicture{
+	pair A, B, C, D, E, F, G, H;
+	numeric s;
+	s := 3/2u;
+	A := (0, 0);
+	B := (4/3s, 0);
+	C := (0, s);
+	D := (4/3s, s);
+	E := (1/3s, 8/6s);
+	F := (xpart(E), -2/6s);
+	G = whatever[A, B] = whatever[E, F];
+	H = whatever[C, D] = whatever[E, F];
+		byAngleDefine(B, G, E, byred, SOLID_SECTOR);
+		byAngleDefine(D, H, F, byyellow, SOLID_SECTOR);
+		draw byNamedAngleResized();
+		draw byLine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+		draw byLine(E, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+		draw byLabelLine(0)(AB, CD, EF);
+		draw byLabelsOnPolygon(E, H, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+		draw byLabelsOnPolygon(B, G, F)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin[inside]
+Se duas linhas retas $\left(\vcenter{\nointerlineskip\hbox{\drawUnitLine{AB}}\nointerlineskip\hbox{\drawUnitLine{CD}}}\right)$ encontrarem uma terceira linha reta (\drawUnitLine{EF}) de modo a fazer os dois ângulos internos (\drawAngle{H} e \drawAngle{G}) do mesmo lado menores que dois ângulos retos, essas duas linhas retas encontrar-se-ão se forem prolongadas daquele lado em que os ângulos são menores que dois ângulos retos.
+
+O duodécimo axioma pode ser expresso de qualquer uma das seguintes maneiras:
+\begin{enumerate}
+\item Duas linhas retas divergentes não podem ser ambas paralelas a uma mesma linha reta.
+\item Se uma linha reta interceptar uma de duas linhas retas paralelas deve também interceptar a outra.
+\item Somente uma linha reta pode ser traçada por um ponto dado, paralela a uma linha reta dada.
+\end{enumerate}
+
+\chapter*{Proposições}
+
+\startproblem{Prop. I. Prob.}\bylabel{prop:I.I}
+
+\defineNewPicture[1/2]{
+	pair A, B, C;
+	path P[];
+	numeric r;
+	r := 3/2u;
+	A := (0, 0);
+	B := (r, 0);
+	P1 := fullcircle scaled 2r;
+	P2 := fullcircle scaled 2r shifted B;
+	C := P1 intersectionpoint P2;
+		byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+		byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+		draw byNamedLineSeq(-1)(AB,CA,BC);
+		draw byCircle.A(A, B, byblue, 0, 0, 1/2);
+		draw byCircle.B(B, A, byred, 0, 0, 1/2);
+		draw byLabelsOnPolygon(A, C, B)(ALL_LABELS, 1);
+}
+\drawCurrentPictureInMargin
+\problem{S}{obre}{uma linha reta finita dada (\drawUnitLine{AB}) descrever um triângulo equilátero.}
+
+\begin{center}
+Descreva \offsetPicture{15pt}{0pt}{\drawFromCurrentPicture{
+draw byNamedLine(AB);
+draw byNamedCircle(A);
+draw byLabelLineEnd(A, B, 0);
+draw byLabelLineEnd(B, A, 1);
+}} e \offsetPicture{15pt}{0pt}{\drawFromCurrentPicture{
+draw byNamedLine(AB);
+draw byNamedCircle(B);
+draw byLabelLineEnd(A, B, 1);
+draw byLabelLineEnd(B, A, 0);
+}}
+\byref{post:I.III};\\
+trace \drawUnitLine{CA} e \drawUnitLine{BC} \byref{post:I.I}.\\
+Então será \drawLine[bottom][triangleABC]{AB,CA,BC} equilátero.
+
+Pois $\drawUnitLine{AB} = \drawUnitLine{CA}$ \byref{def:I.XV};\\
+e $\drawUnitLine{AB} = \drawUnitLine{BC}$ \byref{def:I.XV};\\
+$\therefore \drawUnitLine{CA} = \drawUnitLine{BC}$ \byref{ax:I.I};\\
+e portanto \triangleABC\ é o triângulo equilátero requerido.
+\end{center}
+
+\qed
+
+\startproblem{Prop. II. Prob.}\bylabel{prop:I.II}
+
+\defineNewPicture{
+pair A, B, C, D, E, F;
+path P[];
+numeric r[];
+A := (0, 0);
+B := (-3/5u, -3/5u);
+C := (-2u, -1/3u);
+r1 := abs(A-B);
+D := (fullcircle scaled 2r1 shifted A) intersectionpoint (fullcircle scaled 2r1 shifted B);
+r2 := abs(B-C);
+r3 := r1 + r2;
+P1 := fullcircle scaled 2r2 shifted B;
+P2 := fullcircle scaled 2r3 shifted D;
+E := (D -- 10[D, B]) intersectionpoint P1;
+F := (D -- 10[D, A]) intersectionpoint P2;
+byLineDefine(A, B, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, A, byred, SOLID_LINE, REGULAR_WIDTH); % improvement: change style of either BD or DA
+byLineDefine(B, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BC);
+draw byNamedLineSeq(0)(BE,BD,DA,AF);
+draw byCircle.A(D, E, byred, 0, 0, 1/2);
+draw byCircle.B(B, C, byblue, 0, 0, -1/2);
+draw byLabelsOnPolygon(E, D, A, F)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+draw byLabelsOnPolygon(E, B, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+draw byLabelsOnCircle(C)(B);
+draw byLabelsOnCircle(E, F)(A);
+}
+\drawCurrentPictureInMargin
+\problem{D}{e}{um ponto dado (\drawFromCurrentPicture[middle][pointA]{
+startGlobalRotation(-lineAngle.DA);
+draw byNamedPointLines(A,"AB");
+stopGlobalRotation;
+}), traçar uma linha reta igual a uma linha reta dada (\drawUnitLine{BC}).}
+
+\begin{center}
+Trace \drawUnitLine{AB} \byref{post:I.I}, descreva \drawFromCurrentPicture[bottom]{
+startAutoLabeling;
+startTempScale(scaleFactor*3);
+startGlobalRotation(180-lineAngle.AB);
+draw byNamedLineSeq(0)(AB,BD,DA);
+stopGlobalRotation;
+stopTempScale;
+stopAutoLabeling;
+} \byref{prop:I.I},\\
+prolongue \drawUnitLine{BD} \byref{post:I.II},\\
+descreva
+\drawFromCurrentPicture{
+draw byNamedLine (BC);
+draw byNamedCircle(B);
+draw byLabelLineEnd(B, C, 0);
+draw byLabelLineEnd(C, B, 0);
+}
+\byref{post:I.III}, e
+\drawFromCurrentPicture{
+draw byNamedLineSeq(0)(BD, BE);
+draw byNamedCircle(A);
+draw byLabelLineEnd(D, E, 0);
+draw byLabelLineEnd(E, D, 1);
+}
+\byref{post:I.III};\\
+prolongue \drawUnitLine{DA} \byref{post:I.II},\\
+então \drawUnitLine{AF} é a linha requerida.
+
+Pois $\drawUnitLine{ED} = \drawUnitLine{DF}$ \byref{def:I.XV},\\
+e $\drawUnitLine{BD} = \drawUnitLine{DA}$ \byref{\constref},\\
+$\therefore \drawUnitLine{BE} = \drawUnitLine{AF}$ \byref{post:I.III},\\
+mas \byref{def:I.XV} $\drawUnitLine{BC} = \drawUnitLine{BE} = \drawUnitLine{AF}$;
+
+$\therefore \drawUnitLine{AF}$ traçada a partir do ponto dado (\pointA), é igual à linha dada \drawUnitLine{BC}.
+\end{center}
+
+\qed
+
+\startproblem{Prop. III. Prob.}\bylabel{prop:I.III}
+\defineNewPicture{
+pair A, B, C, D, E, F;
+path P;
+numeric r;
+A := (0, 0);
+r := 7/4u;
+B := A shifted (r, 0);
+C := A shifted (4/3r, 0);
+D := A shifted dir(30)*r;
+E := A shifted (7/6r, -1/6r);
+F := A shifted (7/6r, -7/6r);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(BC,AB,AD);
+draw byLine(E, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byCircle.A(A, D, byblue, 0, 0, 0);
+draw byLabelsOnPolygon(B, A, D)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+draw byLabelLineEnd(D, A, 0);
+draw byLabelLineEnd(C, A, 0);
+draw byLabelPoint(B, angle(B-A) + 45, 2);
+draw byLabelsOnPolygon(E, F)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{D}{a}{maior (\drawUnitLine{AC}) de duas linhas retas dadas, cortar fora uma parte igual à menor (\drawUnitLine{EF}).}
+
+\begin{center}
+Trace $\drawUnitLine{AD} = \drawUnitLine{EF}$ \byref{prop:I.II};\\
+descreva
+\drawFromCurrentPicture{
+draw byNamedLine (AD);
+draw byNamedCircle(A);
+draw byLabelLineEnd(D, A, 0);
+draw byLabelLineEnd(A, D, 0);
+} \byref{post:I.III},\\
+então $\drawUnitLine{EF} = \drawUnitLine{AB}$
+
+Pois $\drawUnitLine{AD} = \drawUnitLine{AB}$ \byref{def:I.XV},\\
+e $\drawUnitLine{EF} = \drawUnitLine{AD}$ \byref{\constref};
+
+$\therefore \drawUnitLine{EF} = \drawUnitLine{AB}$ \byref{ax:I.I}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop. IV. Teor.}\bylabel{prop:I.IV}
+\defineNewPicture[1/5]{
+pair A, B, C, D, E, F, d;
+A := (0, 0);
+B := A shifted (-5/2u, -7/2u);
+C := A shifted (1/2u, -3u);
+d := (0, -4u);
+D := A shifted d;
+E := B shifted d;
+F := C shifted d;
+byAngleDefine(B, A, C, byyellow, SOLID_SECTOR);
+byAngleDefine(A, B, C, byblue, SOLID_SECTOR);
+byAngleDefine(B, C, A, byred, SOLID_SECTOR);
+draw byNamedAngleResized(BAC, ABC, BCA);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CA,BC,AB);
+byAngleDefine(E, D, F, byyellow, SOLID_SECTOR);
+byAngleDefine(D, E, F, byblue, SOLID_SECTOR);
+byAngleDefine(E, F, D, byred, SOLID_SECTOR);
+draw byNamedAngleResized(EDF, DEF, EFD);
+byLineDefine(D, E, byred, SOLID_LINE, THIN_WIDTH);
+byLineDefine(E, F, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, D, byblue, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(FD,EF,DE);
+draw byLabelsOnPolygon(F, E, D)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(B, A, C)(ALL_LABELS, 1);
+}
+\drawCurrentPictureInMargin
+\problem[4]{S}{e}{dois triângulos tiverem dois lados de um respectivamente iguais a dois lados do outro, (\drawUnitLine{AB} a \drawUnitLine{DE} e \drawUnitLine{CA} a \drawUnitLine{FD}) e os ângulos (\drawAngle{A} e \drawAngle{D}) contidos por aqueles lados iguais também iguais; então as suas bases ou os seus lados (\drawUnitLine{BC} e \drawUnitLine{EF}) são também iguais: e os ângulos restantes opostos a lados iguais são respectivamente iguais ($\drawAngle{B} = \drawAngle{E}$ e $\drawAngle{C} = \drawAngle{F}$): e os triângulos são iguais em todos os sentidos.}
+
+Sejam concebidos dois triângulos, postos de tal modo que o vértice de um dos ângulos iguais, \drawAngle{A} ou \drawAngle{D}; caia sobre o do outro, e \drawUnitLine{AB} coincida com \drawUnitLine{DE}, então \drawUnitLine{CA} coincidirá com \drawUnitLine{FD} se aplicados: consequentemente \drawUnitLine{BC} coincidirá com \drawUnitLine{EF}, ou duas linhas retas incluirão um espaço, o que é impossível \byref{ax:I.X}, portanto $\drawUnitLine{BC} = \drawUnitLine{EF}$, $\drawAngle{B} = \drawAngle{E}$ e $\drawAngle{C} = \drawAngle{F}$, e como os triângulos \drawLine{CA,BC,AB} e \drawLine{FD,EF,DE} coincidem, quando aplicados, eles são iguais em todos os sentidos.
+
+\qed
+
+\starttheorem{Prop. V. Teor.}\bylabel{prop:I.V}
+\defineNewPicture{
+pair A, B, C, D, E;
+A := (0, 0);
+B := A shifted (u, -2u);
+C := B xscaled -1;
+D := 9/5[A,B];
+E := 9/5[A,C];
+byAngleDefine(B, A, C, byblack, SOLID_SECTOR);
+byAngleDefine(A, B, C, byblue, SOLID_SECTOR);
+byAngleDefine(B, C, A, byblue, SOLID_SECTOR);
+byAngleDefine(C, B, E, byyellow, SOLID_SECTOR);
+byAngleDefine(D, C, B, byyellow, SOLID_SECTOR);
+byAngleDefine(B, D, C, byred, SOLID_SECTOR);
+byAngleDefine(C, E, B, byred, SOLID_SECTOR);
+byAngleDefine(E, B, D, byblack, ARC_SECTOR);
+byAngleDefine(D, C, E, byblack, ARC_SECTOR);
+draw byNamedAngleResized(BAC,ABC,BCA,CBE,DCB,BDC,CEB);
+byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CD,noLine,BC,noLine,BE,CE,AC,AB,BD);
+draw byLabelsOnPolygon(E, C, A, B, D, C, B)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem[4]{E}{m}{qualquer triângulo isósceles \drawLine[bottom]{BC,AC,AB} se os lados iguais forem prolongados, os ângulos externos na base são iguais, e os ângulos internos na base são também iguais.}
+
+\begin{center}
+Prolongue \drawUnitLine{AB} e \drawUnitLine{AC} \byref{post:I.II},\\
+tome $\drawUnitLine{BD} = \drawUnitLine{CE}$ \byref{prop:I.III};\\
+trace \drawUnitLine{BE} e \drawUnitLine{CD}.
+
+Então em
+\drawFromCurrentPicture{
+startAutoLabeling;
+draw byNamedAngle(BAC);
+draw byNamedLineSeq(0)(BE,CE,AC,AB);
+stopAutoLabeling;
+}
+e
+\drawFromCurrentPicture{
+startAutoLabeling;
+draw byNamedAngle(BAC);
+draw byNamedLineSeq(0)(BD,CD,AC,AB);
+stopAutoLabeling;
+}\\
+temos $\drawUnitLine{AD} = \drawUnitLine{AE}$ \byref{\constref},\\
+\drawAngle{BAC} comum a ambos,\\
+e $\drawUnitLine{AB} = \drawUnitLine{AC}$ \byref{\hypref}\\
+$\therefore \drawAngle{DCA} = \drawAngle{ABE}$, $\drawUnitLine{BE} = \drawUnitLine{CD}$ e $\drawAngle{CEB} = \drawAngle{BDC}$ \byref{prop:I.IV}.
+
+Novamente em \drawLine{BE,CE,BC} e \drawLine{BD,CD,BC}\\
+temos $\drawUnitLine{BD} = \drawUnitLine{CE}$, $\drawAngle{CEB} = \drawAngle{BDC}$ e $\drawUnitLine{BE} = \drawUnitLine{CD}$,\\
+$\therefore \drawAngle{ECB} = \drawAngle{CBD}$ e $\drawAngle{DCB} = \drawAngle{CBE}$ \byref{prop:I.IV}\\
+mas $\drawAngle{DCA} = \drawAngle{ABE}$, $\therefore \drawAngle{BCA} = \drawAngle{ABC}$ \byref{ax:I.III}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop VI. Teor.}\bylabel{prop:I.VI}
+\defineNewPicture[1/4]{
+pair A, B, C, D;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+D := 1/2[A,B] shifted (0, 3u);
+C := 2/3[A, D];
+byAngleDefine(B, A, D, byyellow, SOLID_SECTOR);
+byAngleDefine(A, B, D, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLine(BC);
+draw byNamedLineSeq(0)(CA,CD,BD,AB);
+draw byLabelsOnPolygon(A, C, D, B)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{qualquer triângulo (\drawLine[bottom][triangleABD]{CA,CD,BD,AB}) se dois ângulos (\drawAngle{A} e \drawAngle{B}) são iguais, os lados (\drawUnitLine{AD} e \drawUnitLine{BD}) opostos a eles são também iguais.}
+
+Pois se os lados não forem iguais, seja um deles \drawUnitLine{AD} maior que o outro \drawUnitLine{BD}, e dele corte fora $\drawUnitLine{CA} = \drawUnitLine{BD}$ \byref{prop:I.III}, trace \drawUnitLine{BC}.
+
+\begin{center}
+Então em \drawLine[bottom]{BC,AB,CA} e \triangleABD,\\
+$\drawUnitLine{CA} = \drawUnitLine{BD}$ \byref{\constref},\\
+$\drawAngle{A} = \drawAngle{B}$ \byref{\hypref}\\
+e \drawUnitLine{AB} comum,\\
+$\therefore$ os triângulos são iguais \byref{prop:I.IV}\\
+uma parte igual ao todo, o que é absurdo;\\
+$\therefore$ nenhum dos lados \drawUnitLine{AD} ou \drawUnitLine{BD} é maior que o outro,\\
+donde eles são iguais.
+\end{center}
+
+\qed
+
+\starttheorem{Prop VII. Teor.}\bylabel{prop:I.VII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H;
+A := (0, 0);
+B := A shifted (4u, 0);
+C := A shifted (u, 3u);
+D := C shifted (7/4u, 0);
+E := 1/2[C, D] yscaled -0.7;
+F := E shifted (0, -2u);
+G := 5/4[A, E];
+H := 5/4[A, F];
+byAngleDefine.C(B, C, A, byblack, SOLID_SECTOR);
+byAngleDefine(D, C, B, byred, SOLID_SECTOR);
+byAngleDefine.D(A, D, B, byyellow, SOLID_SECTOR);
+byAngleDefine(C, D, A, byblue, SOLID_SECTOR);
+byAngleDefine(B, F, H, byblack, SOLID_SECTOR);
+byAngleDefine(B, F, E, byred, SOLID_SECTOR);
+byAngleDefine(B, E, G, byyellow, SOLID_SECTOR);
+byAngleDefine(G, E, F, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(C, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(E, F, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, A, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, A, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, A, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, G, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, H, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLine(EG,FH);
+draw byNamedLineSeq(0)(BC,CA,EA,BE);
+draw byNamedLineSeq(0)(BD,DA,FA,BF);
+byPointLabelDefine(F, "C");
+byPointLabelDefine(E, "D");
+draw byLabelsOnPolygon(F, A, C, D, B, F, noPoint)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, E, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(H, F, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{obre}{a mesma base (\drawUnitLine{AB}), e do mesmo lado dela não pode haver dois triângulos tendo os seus lados conterminais (\drawUnitLine{CA} e \drawUnitLine{DA}, \drawUnitLine{BC} e \drawUnitLine{BD}) em ambas as extremidades de uma base, iguais entre si.}
+
+Quando dois triângulos estão sobre a mesma base, e do mesmo lado dela, o vértice de um cairá ou fora do outro triângulo, ou dentro dele; ou, por último, sobre um dos seus lados.
+
+Se for possível sejam os dois triângulos construídos de modo que 
+$\left\{
+	\begin{aligned}
+		\drawUnitLine{CA}&=\drawUnitLine{DA}\\
+		\drawUnitLine{BC}&=\drawUnitLine{BD}
+	\end{aligned}
+	\right\}$
+, então trace \drawUnitLine{CD} e,
+
+\begin{center}
+$\drawAngle{ACD} = \drawAngle{CDA}$ \byref{prop:I.V}
+
+$\therefore \drawAngle{DCB} < \drawAngle{CDA}$ e
+
+$\left.
+	\begin{aligned}
+		\therefore\drawAngle{DCB} &< \drawAngle{CDB}\\
+		\mbox{mas \byref{prop:I.V}} \drawAngle{DCB} &= \drawAngle{CDB}
+	\end{aligned}
+	\right\}\mbox{o que é absurdo,}$
+\end{center}
+
+\noindent portanto os dois triângulos não podem ter os seus lados adjacentes iguais em ambas as extremidades de uma base.
+
+\qed
+
+\starttheorem{Prop VIII. Teor.}\bylabel{prop:I.VIII}
+\defineNewPicture{
+pair A, B, C, D, E, F, d;
+A := (0, 0);
+B := A shifted (-u, -4u);
+C := A shifted (3/2u, -3u);
+d := (0, -9/2u);
+D := A shifted d;
+E := B shifted d;
+F := C shifted d;
+byAngleDefine(F, D, E, byblack, SOLID_SECTOR);
+byAngleDefine(C, A, B, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byred, SOLID_LINE, THIN_WIDTH);
+byLineDefine(E, F, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, D, byblue, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(CA,BC,AB);
+draw byNamedLineSeq(0)(FD,EF,DE);
+draw byLabelsOnPolygon(C, B, A)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, E, D)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{dois triângulos tiverem dois lados de um respectivamente iguais a dois lados do outro ($\drawUnitLine{CA} = \drawUnitLine{FD}$ e $\drawUnitLine{AB} = \drawUnitLine{DE}$) e também as suas bases ($\drawUnitLine{BC} = \drawUnitLine{EF}$), iguais; então os ângulos
+(\drawFromCurrentPicture{
+startAutoLabeling;
+startGlobalRotation(-getAttribute("angle","Direction","A"));
+draw byNamedAngleWithDummySides(A);
+stopGlobalRotation;
+stopAutoLabeling;
+} e
+\drawFromCurrentPicture{
+startAutoLabeling;
+startGlobalRotation(-getAttribute("angle","Direction","D"));
+draw byNamedAngleWithDummySides(D);
+stopGlobalRotation;
+stopAutoLabeling;
+}) contidos pelos seus lados iguais são também iguais.}
+
+Se as bases iguais \drawUnitLine{BC} e \drawUnitLine{EF} forem concebidas como postas uma sobre a outra, de modo que os triângulos fiquem do mesmo lado delas, e que os lados iguais \drawUnitLine{AB} e \drawUnitLine{DE}, \drawUnitLine{CA} e \drawUnitLine{FD} sejam conterminais, o vértice de um deve cair sobre o vértice do outro; pois supô-los não coincidentes contradiria a última proposição.
+
+Portanto os lados \drawUnitLine{AB} e \drawUnitLine{CA}, sendo coincidentes com \drawUnitLine{DE} e \drawUnitLine{FD}, $\therefore \drawAngle{A} = \drawAngle{D}$.
+
+\qed
+
+\startproblem{Prop IX. Prob.}\bylabel{prop:I.IX}
+\defineNewPicture{
+pair A, B, C, D, E, F;
+A := (0, 5/3u);
+B := (-4/3u, 0);
+C := B xscaled -1;
+D = whatever[B, B shifted ((C-B) rotated -60)] = whatever[C, C shifted ((B-C) rotated 60)];
+E := 5/4[A, B];
+F := 5/4[A, C];
+byAngleDefine(B, A, D, byblue, SOLID_SECTOR);
+byAngleDefine(C, A, D, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, F, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLine(BC,AD);
+draw byNamedLineSeq(0)(DB,CD);
+draw byNamedLineSeq(0)(BE,AB,CA,CF);
+draw byLabelsOnPolygon(D, B, A, C)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{B}{issectar}{um ângulo retilíneo dado (\drawAngle{BAC}).}
+
+\begin{center}
+Tome $\drawUnitLine{AB} = \drawUnitLine{CA}$ \byref{prop:I.III}
+
+trace \drawUnitLine{BC}, sobre a qual descreva \drawLine{CD,DB,BC} \byref{prop:I.I},\\
+trace \drawUnitLine{AD}.
+
+$\because \drawUnitLine{AB} = \drawUnitLine{CA}$ \byref{\constref}\\ %Because
+e \drawUnitLine{AD} comum aos dois triângulos\\  % what triangles?
+e $\drawUnitLine{CD} = \drawUnitLine{DB}$ \byref{\constref},
+
+$\therefore \drawAngle{BAD} = \drawAngle{CAD}$ \byref{prop:I.VIII}.
+\end{center}
+
+\qed
+
+\startproblem{Prop X. Prob.}\bylabel{prop:I.X}
+\defineNewPicture{
+pair A, B, C, D;
+A := (0, 3u);
+B := (-ypart(A)/sqrt(3), 0);
+C := B xscaled -1;
+D := 1/2[B, C];
+byAngleDefine(B, A, D, byblue, SOLID_SECTOR);
+byAngleDefine(C, A, D, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,CA,CD,DB);
+draw byLabelsOnPolygon(B, A, C, D)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{B}{issectar}{uma linha reta finita dada (\drawUnitLine{BC}).}
+
+\begin{center}
+Construa \drawLine[bottom]{AB,CA,CD,DB} \byref{prop:I.I},\\
+trace \drawUnitLine{AD}, fazendo $\drawAngle{BAD} = \drawAngle{CAD}$ \byref{prop:I.IX}.
+
+Então $\drawUnitLine{BD} = \drawUnitLine{DC}$ por \byref{prop:I.IV},
+
+pois~$\drawUnitLine{AB} = \drawUnitLine{AC}$ \byref{\constref} $\drawAngle{BAD} = \drawAngle{CAD}$\\
+e \drawUnitLine{AD} comum aos dois triângulos. % what triangles? obviously DBA and DAC
+
+Portanto a linha dada está bissectada.
+\end{center}
+
+\qed
+
+\startproblem{Prop XI. Prob.}\bylabel{prop:I.XI}
+\defineNewPicture{
+pair A, B, C, D, E, F;
+A := (0, 5/2u);
+B := (-ypart(A)/sqrt(3), 0);
+C := B xscaled -1;
+D := 1/2[B, C];
+E := 3/2[D, B];
+F := 3/2[D, C];
+byAngleDefine(A, D, B, byred, SOLID_SECTOR);
+byAngleDefine(C, D, A, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,CA);
+byLineDefine(D, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, C, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(BE,DB,CD,FC);
+draw byLabelsOnPolygon(F, C, D, B, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(B, A, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{A}{partir}{de um ponto dado (\drawPointL[middle][AD]{D}), em uma linha reta dada (\drawUnitLine[3/2cm]{BD,DC}), traçar uma perpendicular.}
+
+\begin{center}
+Tome qualquer ponto (\drawPointL[middle][CA]{C}) na linha dada,\\
+corte fora $\drawUnitLine{DB} = \drawUnitLine{CD}$ \byref{prop:I.III},\\
+construa \drawLine[bottom]{AB,CA,CD,DB} \byref{prop:I.I},\\
+trace \drawUnitLine{AD} e ela será perpendicular à linha dada.
+
+Pois $\drawUnitLine{AB} = \drawUnitLine{CA}$ \byref{\constref}\\
+$\drawUnitLine{CD} = \drawUnitLine{DB}$ \byref{\constref}\\
+e \drawUnitLine{AD} comum aos dois triângulos. % what triangles? obviously DBA and DAC
+
+Portanto $\drawAngle{ADB} = \drawAngle{CDA}$ \byref{prop:I.VIII}
+
+$\therefore \drawUnitLine{AD} \perp \drawUnitLine{BC}$ \byref{def:I.X}.
+\end{center}
+
+\qed
+
+\startproblem{Prop XII. Prob.}\bylabel{prop:I.XII}
+\defineNewPicture{
+pair A, B, C, D, E, F;
+path c;
+numeric r, a[];
+A := (0, 2u);
+B := (-7/4u, 0);
+C := B xscaled -1;
+D := 1/2[B, C];
+E := 4/3[D, B];
+F := 4/3[D, C];
+r := abs(A-B);
+c := fullcircle scaled 2r shifted A;
+a1 := xpart(c intersectiontimes (F--1/2[B, C]));
+a2 := xpart(c intersectiontimes (E--1/2[B, C]));
+byAngleDefine(A, D, B, byyellow, SOLID_SECTOR);
+byAngleDefine(C, D, A, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,CA);
+draw byArc.O(A, B, C)(r, byred, 0, 0, 0, 0);
+draw byArcBE.Ol(A, a2-1/4, a2, r, byred, 1, 0, 0, 0);
+draw byArcBE.Or(A, a1, a1+1/4, r, byred, 1, 0, 0, 0);
+byLineDefine(D, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, C, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(BE, DB, CD,FC);
+draw byLabelsOnPolygon(B, A, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelLineEnd(B, A, 0);
+draw byLabelLineEnd(D, A, 0);
+draw byLabelLineEnd(C, A, 0);
+}
+\drawCurrentPictureInMargin
+\problem{T}{raçar}{uma linha reta perpendicular a uma linha reta indefinida dada (\drawUnitLine[1.2cm]{DB,CD}) a partir de um~ponto dado (\drawPointL{A}) fora dela.}
+
+\begin{center}
+Com o ponto dado \drawPointL{A} como centro, a um lado de uma linha, e qualquer distância \drawUnitLine{DB} capaz de estender-se ao outro lado, descreva \drawArc{O}. % improvement: the distance mentioned here seems not to be in the original drawing, it should either be drawn, or not be referenced graphically as DB
+
+Faça $\drawUnitLine{DB} = \drawUnitLine{CD}$ \byref{prop:I.X},\\
+trace \drawUnitLine{AB}, \drawUnitLine{CA} e \drawUnitLine{AD},\\
+então $\drawUnitLine{AD} \perp \drawUnitLine{BC}$.
+
+Pois por \byref{prop:I.VIII} já que $\drawUnitLine{DB} = \drawUnitLine{CD}$ \byref{\constref},\\
+\drawUnitLine{AD} comum a ambos,\\ % to both what? obviously DBA and DAC
+e $\drawUnitLine{AB} = \drawUnitLine{CA}$ \byref{def:I.XV},
+
+$\therefore \drawAngle{ADB} = \drawAngle{CDA}$, e
+
+$\therefore \drawUnitLine{AD} \perp \drawUnitLine{BC}$ \byref{def:I.X}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XIII. Teor.}\bylabel{prop:I.XIII}
+\defineNewPicture{
+pair A, B, C, D, E;
+A := (0, 5/2u);
+B := (-7/4u, 0);
+C := B xscaled -1;
+D := (xpart(A), ypart(B));
+E := (2/3xpart(C), 2/3ypart(A));
+byAngleDefine(A, D, B, byyellow, SOLID_SECTOR);
+byAngleDefine(E, D, A, byred, SOLID_SECTOR);
+byAngleDefine(C, D, E, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(C, D, B, noPoint)(ALL_LABELS, 0);
+draw byLabelLineEnd(E, D, 0);
+draw byLabelLineEnd(A, D, 0);
+}
+\drawCurrentPictureInMargin
+\problem{Q}{uando}{uma linha reta (\drawUnitLine{ED}) posta sobre outra linha reta (\drawUnitLine{BC}) fizer ângulos com ela; eles são ou dois ângulos retos ou juntos iguais a dois ângulos retos.}
+
+\begin{center}
+Se \drawUnitLine{ED} for $\perp$ a \drawUnitLine{BC} então,\\
+\drawAngle{EDB} e $\drawAngle{CDE} = \drawTwoRightAngles$ \byref{def:I.X}, % improvement: def. 7 in the original is likely to be a mistake
+
+mas se \drawUnitLine{ED} não for $\perp$ a \drawUnitLine{BC},\\
+trace $\drawUnitLine{AD} \perp \drawUnitLine{BC}$ \byref{prop:I.XI};\\
+$\drawAngle{ADB} +\drawAngle{CDA} = \drawTwoRightAngles$ \byref{\constref},\\
+$\drawAngle{ADB} = \drawAngle{CDA} = \drawAngle{EDA} + \drawAngle{CDE}$
+
+$\therefore \drawAngle{ADB} + \drawAngle{CDA} = \drawAngle{ADB} + \drawAngle{EDA} + \drawAngle{CDE}$ \byref{ax:I.II}
+
+$= \drawAngle{EDB} + \drawAngle{CDE} = \drawTwoRightAngles$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XIV. Teor.}\bylabel{prop:I.XIV}
+\defineNewPicture[1/4]{
+pair A, B, C, D, E;
+A := (u, 5/2u);
+B := (-7/4u, 0);
+C := B xscaled -1;
+D := (0, 0);
+E := (xpart(C), -1/2ypart(A));
+byAngleDefine(B, D, A, byyellow, SOLID_SECTOR);
+byAngleDefine(C, D, A, byblue, SOLID_SECTOR);
+byAngleDefine(E, D, C, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(E, D, B, noPoint)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(C, B, noPoint)(OMIT_LAST_LABEL, 0);
+draw byLabelLineEnd(A, D, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{duas linhas retas (\drawUnitLine{BD} e \drawUnitLine{DC}), encontrando uma terceira linha reta (\drawUnitLine{AD}), no mesmo ponto, e em lados opostos dela, fizerem com ela ângulos adjacentes (\offsetPicture{0pt}{15pt}{\drawAngle{BDA}} e \drawAngle{CDA}) iguais a dois ângulos retos; essas linhas retas jazem em uma linha reta contínua.}
+
+\begin{center}
+Pois, se possível seja \drawUnitLine{ED}, e não \drawUnitLine{DC},\\
+o prolongamento de \drawUnitLine{BD},\\
+então $\drawAngle{BDA} + \drawAngle{EDA} = \drawTwoRightAngles$
+
+mas pela hipótese $\drawAngle{BDA} + \drawAngle{CDA} = \drawTwoRightAngles$
+
+$\therefore\drawAngle{EDA} = \drawAngle{CDA}$ \byref{ax:I.III}; o que é absurdo \byref{ax:I.IX}.
+
+$\therefore \drawUnitLine{ED}$ não é o prolongamento de \drawUnitLine{BD}, e o mesmo pode ser demonstrado de qualquer outra linha reta exceto \drawUnitLine{DC}, $\therefore \drawUnitLine{DC}$ é o prolongamento de \drawUnitLine{BD}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XV. Teor.}\bylabel{prop:I.XV}
+\defineNewPicture{
+pair A, B, C, D, E;
+A := (7/4u, 3/2u);
+B := A scaled -1;
+C := A xscaled -1;
+D := C scaled -1;
+E := (A--B) intersectionpoint (C--D);
+byAngleDefine(B, E, C, byyellow, SOLID_SECTOR);
+byAngleDefine(C, E, A, byred, SOLID_SECTOR);
+byAngleDefine(A, E, D, byblack, SOLID_SECTOR);
+byAngleDefine(D, E, B, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(C, E, A, noPoint)(ALL_LABELS, 0);
+draw byLabelPoint(B, lineAngle.AB + 90, 1);
+draw byLabelPoint(D, lineAngle.CD - 90, 1);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{duas linhas retas (\drawUnitLine{AB} e \drawUnitLine{CD}) se cortarem mutuamente, os ângulos opostos pelo vértice \drawAngle{BEC} e \drawAngle{AED}, \drawAngle{CEA} e \drawAngle{DEB} são iguais.}
+
+\begin{center}
+$\drawAngle{BEC} + \drawAngle{CEA} = \drawTwoRightAngles$ % Here and in the next line should be a link to prop I.XIII
+
+$\drawAngle{AED} + \drawAngle{CEA} = \drawTwoRightAngles$ %
+
+$\therefore \drawAngle{BEC} = \drawAngle{AED}$. % And this is according to \byref{ax:I.III}
+
+Da mesma maneira pode-se mostrar que\\
+$\drawAngle{CEA} = \drawAngle{DEB}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XVI. Teor.}\bylabel{prop:I.XVI}
+\defineNewPicture[1/4]{
+pair A, B, C, D, E, F, G;
+A := (0, 0);
+B := A shifted (u, 7/2u);
+C := A shifted (3u, 0);
+D := B shifted (3u, 0);
+E = whatever[A, D] = whatever[B, C];
+F := (xpart(D), ypart(A));
+G := 4/3[B, C];
+byAngleDefine(B, A, C, byblue, SOLID_SECTOR);
+byAngleDefine(C, B, A, byblack, SOLID_SECTOR);
+byAngleDefine(A, E, B, byyellow, SOLID_SECTOR);
+byAngleDefine(D, E, C, byyellow, SOLID_SECTOR);
+byAngleDefine(E, C, D, byblack, SOLID_SECTOR);
+byAngleDefine(G, C, A, byred, SOLID_SECTOR);
+byAngleDefine(D, C, F, byblack, ARC_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(C, F, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, C, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, D, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byyellow, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AE,ED,CD);
+draw byNamedLineSeq(0)(EC,CG,noLine,CF,AC,AB,BE);
+draw byLabelsOnPolygon(F, A, B, E, D, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(F, C, G, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{um lado de um triângulo (\drawLine[bottom]{BE,EC,AC,AB}) for prolongado, o ângulo externo (\drawFromCurrentPicture[middle][anglesECDpDCF]{
+startAutoLabeling;
+draw byNamedAngleSides(ECD,DCF)(CF);
+stopAutoLabeling;
+}) é maior que qualquer um dos ângulos internos distantes (\drawAngle{B} ou \drawAngle{A}).
+}
+
+\begin{center}
+Faça $\drawUnitLine{BE} = \drawUnitLine{EC}$ \byref{prop:I.X};\\
+Trace \drawUnitLine{AE} e prolongue-a até que $\drawUnitLine{ED} = \drawUnitLine{AE}$;\\
+trace \drawUnitLine{CD}.
+
+Em \drawLine{BE,AE,AB} e \drawLine{EC,ED,CD};\\
+$\drawUnitLine{BE} = \drawUnitLine{EC}$, $\drawAngle{AEB} = \drawAngle{DEC}$ e $\drawUnitLine{AE} = \drawUnitLine{ED}$ \byref{\constref,prop:I.XV},\\
+$\therefore \drawAngle{B} = \drawAngle{ECD}$ \byref{prop:I.IV},\\
+$\therefore \anglesECDpDCF\ > \drawAngle{B}$.
+
+Do mesmo modo pode-se mostrar, que se \drawUnitLine{BC} for prolongada, $\drawAngle{GCA} > \drawAngle{A}$ \\
+e portanto \anglesECDpDCF\ que é $= \drawAngle{GCA}$ é $> \drawAngle{A}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XVII. Teor.}\bylabel{prop:I.XVII}
+\defineNewPicture{
+pair A, B, C, D;
+A := (0, 0);
+B := A shifted (2u, 5/2u);
+C := A shifted (5/2u, 0);
+D := C shifted (3/4u, 0);
+byAngleDefine(B, A, C, byblue, SOLID_SECTOR);
+byAngleDefine(A, B, C, byblack, SOLID_SECTOR);
+byAngleDefine(A, C, B, byred, SOLID_SECTOR);
+byAngleDefine(B, C, D, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(noLine,BC,AB,AC,CD);
+draw byLabelsOnPolygon(D, C, A, B)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{Q}{uaisquer}{dois ângulos de um triângulo \drawLine[bottom]{AB,BC,AC} tomados juntos são menores que dois ângulos retos.}
+
+\begin{center}
+Prolongue \drawUnitLine{AC}, então será\\
+$\drawAngle{ACB} + \drawAngle{BCD} = \drawTwoRightAngles$.
+
+Mas $\drawAngle{BCD} > \drawAngle{A}$ \byref{prop:I.XVI}
+
+$\therefore \drawAngle{ACB} + \drawAngle{A} < \drawTwoRightAngles$,
+\end{center}
+
+\noindent e da mesma maneira pode-se mostrar que quaisquer outros dois ângulos do triângulo tomados juntos são menores que dois ângulos retos.
+
+\qed
+
+\starttheorem{Prop XVIII. Teor.}\bylabel{prop:I.XVIII}
+\defineNewPicture[1/4]{
+pair A, B, C, D;
+numeric a;
+A := (0, 0);
+B := A shifted (5/2u, 2u);
+C := B shifted (-3/2u, 2u);
+D := C shifted (unitvector(A-C) scaled abs(B-C));
+a := angle(B-D);
+forsuffixes i=A, B, C, D:
+i := i rotated -a;
+endfor;
+byAngleDefine(C, D, B, byblue, SOLID_SECTOR);
+byAngleDefine(D, B, C, byblack, SOLID_SECTOR);
+byAngleDefine(A, B, D, byred, SOLID_SECTOR);
+byAngleDefine(B, A, D, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(D, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(DC,BC,BA,AD);
+draw byLabelsOnPolygon(D, C, B, A)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem[3]{E}{m}{qualquer triângulo \drawLine{DC,BC,BA,AD} se um lado \drawUnitLine{AC} for maior que outro \drawUnitLine{BC}, o ângulo oposto ao lado maior é maior que o ângulo oposto ao menor. Isto é $\drawAngle{CBA} > \drawAngle{A}$.}
+
+\begin{center}
+Faça $\drawUnitLine{DC} = \drawUnitLine{BC}$ \byref{prop:I.III}, trace \drawUnitLine{DB}.
+
+Então será $\drawAngle{D} = \drawAngle{DBC}$ \byref{prop:I.V};
+
+mas $\drawAngle{D} > \drawAngle{A}$ \byref{prop:I.XVI}
+
+$\therefore \drawAngle{DBC} > \drawAngle{A}$ e muito mais\\
+é $\drawAngle{CBA} > \drawAngle{A}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XIX. Teor.}\bylabel{prop:I.XIX}
+\defineNewPicture[1/4]{
+pair A, B, C;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+C := A shifted (u, 3u);
+byAngleDefine(C, A, B, byblue, SOLID_SECTOR);
+byAngleDefine(A, B, C, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CA,BC,AB);
+draw byLabelsOnPolygon(B, A, C)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{em qualquer triângulo \drawLine[bottom]{CA,BC,AB} um ângulo \drawAngle{A} for maior que outro \drawAngle{B} o lado \drawUnitLine{BC} que é oposto ao ângulo maior, é maior que o lado \drawUnitLine{CA} oposto ao menor.}
+
+\begin{center}
+Se \drawUnitLine{BC} não for maior que \drawUnitLine{CA} então deve ser\\
+$\drawUnitLine{BC} =$ ou $< \drawUnitLine{CA}$.
+
+Se $\drawUnitLine{BC} = \drawUnitLine{CA}$ então\\
+$\drawAngle{A} = \drawAngle{B}$ \byref{prop:I.V};\\
+o que é contrário à hipótese.
+
+\drawUnitLine{BC} não é menor que \drawUnitLine{CA}; pois se fosse,\\
+$\drawAngle{A} < \drawAngle{B}$ \byref{prop:I.XVIII}\\
+o que é contrário à hipótese:
+
+$\therefore \drawUnitLine{BC} > \drawUnitLine{CA}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XX. Teor.}\bylabel{prop:I.XX}
+\defineNewPicture{
+pair A, B, C, D;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+D := A shifted (4/3u, 3/2u);
+C := ((fullcircle scaled 2arclength(D--B)) shifted D) intersectionpoint (D--10[A, D]);
+byAngleDefine(B, C, A, byred, SOLID_SECTOR);
+byAngleDefine(C, B, D, byblue, SOLID_SECTOR);
+byAngleDefine(D, B, A, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(D, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(BD);
+draw byNamedLineSeq(0)(DA,CD,BC,AB);
+draw byLabelsOnPolygon(D, C, B, A)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{Q}{uaisquer}{dois lados \drawUnitLine{DA} e \drawUnitLine{BD} de um triângulo \drawLine[bottom]{DA,BD,AB} tomados juntos são maiores que o terceiro lado (\drawUnitLine{AB}).}
+
+\begin{center}
+Prolongue \drawUnitLine{DA}, e\\
+faça $\drawUnitLine{CD} = \drawUnitLine{BD}$ \byref{prop:I.III};\\
+trace \drawUnitLine{BC}.
+
+Então $\because \drawUnitLine{CD} = \drawUnitLine{BD}$ \byref{\constref},\\ %because
+$\drawAngle{CBD} = \drawAngle{C}$ \byref{prop:I.V}
+
+$\therefore \drawAngle{CBA} > \drawAngle{C}$ \byref{ax:I.IX}
+
+$\therefore \drawUnitLine{DA} + \drawUnitLine{CD} > \drawUnitLine{AB}$ \byref{prop:I.XIX}
+
+e $\therefore \drawUnitLine{DA} + \drawUnitLine{BD} > \drawUnitLine{AB}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXI. Teor.}\bylabel{prop:I.XXI}
+\defineNewPicture[1/5]{
+pair A, B, C, D, E;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+C := A shifted (3u, 4u);
+D := 1/2[1/2[A, B], C];
+E = whatever[A, D] = whatever[B, C];
+byAngleDefine(B, D, A, byred, SOLID_SECTOR);
+byAngleDefine(B, E, D, byblue, SOLID_SECTOR);
+byAngleDefine(B, C, A, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLine(BD);
+draw byNamedLineSeq(0)(AD,DE);
+draw byNamedLineSeq(0)(CA,EC,BE,AB);
+draw byLabelsOnPolygon(A, C, E, B)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(A, D, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem[2]{S}{e}{a partir de qualquer ponto (\drawPointL[middle][DE]{D}) dentro de um triângulo \drawLine[bottom]{CA,EC,BE,AB} linhas retas forem traçadas até as extremidades de um lado (\drawSizedLine{AB}), essas linhas devem ser juntas menores que os outros dois lados, mas devem conter um ângulo maior.}
+
+\begin{center}
+Prolongue \drawSizedLine{AD},\\
+$\drawSizedLine{CA} + \drawSizedLine{EC} > \drawSizedLine{AE}$ \byref{prop:I.XX},\\
+adicione \drawSizedLine{BE} a cada um,\\
+$\drawSizedLine{CA} + \drawSizedLine{CB} > \drawSizedLine{AE} + \drawSizedLine{BE}$ \byref{ax:I.IV}
+
+da mesma maneira pode-se mostrar que\\
+$\drawSizedLine{AE} + \drawSizedLine{BE} > \drawSizedLine{AD} + \drawSizedLine{BD}$,\\
+$\therefore \drawSizedLine{CA} + \drawSizedLine{CB} > \drawSizedLine{AD} + \drawSizedLine{BD}$,\\
+o que devia ser provado.
+
+Novamente $\drawAngle{E} > \drawAngle{C}$ \byref{prop:I.XVI},\\
+e também $\drawAngle{D} > \drawAngle{E}$ \byref{prop:I.XVI},
+
+$\therefore \drawAngle{D} > \drawAngle{C}$.
+\end{center}
+
+\qed
+
+\startproblem{Prop XXII. Prob.}\bylabel{prop:I.XXII}
+\defineNewPicture[1/2]{
+scaleFactor := 5/6;
+numeric r[], d;
+pair A, B, C, D, E, LI, LII, LIII, LIV, LV, LVI;
+path q[];
+r1 := 2u;
+r2 := 4/3u;
+r3 := (1/2)*(r1+r2);
+d := 1/3u;
+A := (0, 0);
+B := A shifted (r3, 0);
+q1 := (fullcircle scaled 2r1) shifted A;
+q2 := (fullcircle scaled 2r2) shifted B;
+C := q1 intersectionpoint q2;
+D := point 11/2 of q1;
+E := point 3/4 of q2;
+LI := (xpart(point 0 of q2), ypart(point 6 of q1) - 1/2d);
+LII := LI shifted (-r3, 0);
+LIII := LI shifted (0, -d);
+LIV := LIII shifted (-r2, 0);
+LV := LIII shifted (0, -d);
+LVI := LV shifted (-r1, 0);
+draw byCircle.A(A, D, byblue, 0, 0, 0);
+byLineDefine(A, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(BC,CA);
+draw byNamedLineSeq(0)(AD,AB,BE);
+draw byLineWithName (LII, LI, byblack, 1, 0)(L');
+draw byLineWithName (LIV, LIII, byred, 1, 0)(L'');
+draw byLineWithName (LVI, LV, byblue, 1, 0)(L''');
+draw byCircle.B(B, E, byred, 0, 0, 0);
+draw byLabelsOnPolygon(D, A, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(E, B, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, C, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnCircle(D)(A);
+draw byLabelsOnCircle(E)(B);
+draw byLabelLine(0)(L', L'', L''');
+}
+\drawCurrentPictureInMargin
+\problem[4]{D}{adas}{três linhas retas $\left\{\vcenter{
+\nointerlineskip\hbox{\drawSizedLine{L'}}
+\nointerlineskip\hbox{\drawSizedLine{L''}}
+\nointerlineskip\hbox{\drawSizedLine{L'''}}}\right.$
+sendo a soma de quaisquer duas maior que a terceira, construir um triângulo cujos lados sejam respectivamente iguais às linhas dadas.}
+
+\begin{center}
+Assuma $\drawSizedLine{AB} = \drawSizedLine{L'}$ \byref{prop:I.III}.
+
+$\left.
+	\begin{aligned}
+		\mbox{Trace } \drawSizedLine{BE} &= \drawSizedLine{L''}\\
+		\mbox{e } \drawSizedLine{AD} &= \drawSizedLine{L'''}
+	\end{aligned}
+	\right\}\mbox{\byref{prop:I.II}.}$
+
+Com \drawSizedLine{AD} e \drawSizedLine{BE} como raios, descreva
+\drawFromCurrentPicture{
+draw byNamedLine(AD); draw byNamedCircle(A);
+draw byLabelLineEnd(A, D, 0);
+draw byLabelLineEnd(D, A, 0);
+} e
+\offsetPicture{12pt}{0pt}{\drawFromCurrentPicture{
+draw byNamedLine(BE); draw byNamedCircle(B);
+draw byLabelLineEnd(B, E, 0);
+draw byLabelLineEnd(E, B, 0);
+}} \byref{post:I.III};\\
+trace \drawSizedLine{CA} e \drawSizedLine{BC},\\
+então será \drawLine[bottom]{CA,BC,AB} o triângulo requerido.
+
+$\left.
+	\begin{aligned}
+		\mbox{Pois } \drawSizedLine{AB} &= \drawSizedLine{L'} \mbox{,} \\
+		\drawSizedLine{BC} &= \drawSizedLine{BE} = \drawSizedLine{L''} \mbox{,} \\
+		\mbox{e } \drawSizedLine{CA} &= \drawSizedLine{AD} = \drawSizedLine{L'''} \mbox{.} \\
+	\end{aligned}
+	\right\}\mbox{\byref{\constref}}$
+\end{center}
+
+\qed
+
+\startproblem{Prop XXIII. Prob.}\bylabel{prop:I.XXIII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, J, d;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+C := A shifted (3u, 11/5u);
+D := 5/4[A, B];
+E := 7/6[A, C];
+d := (0, -3u);
+F := A shifted d;
+G := B shifted d;
+H := C shifted d;
+J := D shifted d;
+byAngleDefine(B, A, C, byred, SOLID_SECTOR);
+byAngleDefine(G, F, H, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(B, D, byblack, DASHED_LINE, THIN_WIDTH);
+byLineDefine(C, E, byblue, DASHED_LINE, THIN_WIDTH);
+byLineDefine(A, B, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, THIN_WIDTH);
+draw byLine(B, C, byred, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(CE,CA,AB,BD);
+byLineDefine(G, J, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(G, H, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, F, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(noLine,GH,HF,FG,GJ);
+draw byLabelsOnPolygon(D, B, A, C, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(noPoint,J, G, F, H, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{E}{m}{um ponto dado (\drawPointL{F}) em uma linha reta dada (\drawUnitLine{FJ}), fazer um ângulo igual a um ângulo retilíneo dado (\drawAngle{A}).}
+
+Trace \drawUnitLine{BC} entre quaisquer dois pontos nas pernas do ângulo dado.
+
+\begin{center}
+Construa \drawLine[bottom]{HF,GH,FG} \byref{prop:I.XXII}\\
+de modo que $\drawUnitLine{FG} = \drawUnitLine{AB}$, $\drawUnitLine{HF} = \drawUnitLine{CA}$\\
+e $\drawUnitLine{GH} = \drawUnitLine{BC}$.
+
+Então $\drawAngle{A} = \drawAngle{F}$ \byref{prop:I.VIII}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXIV. Teor.}\bylabel{prop:I.XXIV}
+\defineNewPicture{
+byAngleMacroName[3] := "byAngleMArcs";
+vardef byAngleMArcs (expr angleArc, angleColor)(suffix angleOptionalColors) =
+    save p;
+    path p;
+    p := angleArc scaled ((angleSize*angleScale) - lineWidthThin);
+    image(
+        for i := 1 step -1/floor((angleSize*angleScale)/2mm) until (2mm/(angleSize*angleScale)):
+            draw (p scaled i) withpen pencircle scaled lineWidthThin withcolor angleColor;
+        endfor;
+    )
+enddef;
+pair A, B, C, D, E, F, G, d;
+A := (0, 0);
+B := A shifted (u, -5/2u);
+C := A shifted (-u, -7/2u);
+D := ((fullcircle scaled 2abs(C-A)) shifted A) intersectionpoint (B--B shifted (-2abs(C-A), 0));
+d := (0, -4u);
+E := A shifted d;
+F := B shifted d;
+G := C shifted d;
+byAngleDefine(B, A, C, byblack, DASHED_ARC_SECTOR);
+byAngleDefine(C, A, D, byblack, 3);
+byAngleDefine(F, E, G, byblack, DASHED_ARC_SECTOR);
+byAngleDefine(B, D, A, byblue, SOLID_SECTOR);
+byAngleDefine(C, D, B, byred, SOLID_SECTOR);
+byAngleDefine(D, C, A, byyellow, SOLID_SECTOR);
+byAngleDefine(A, C, B, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(B, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,AD,CD,BC);
+byLineDefine(E, F, byblue, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, G, byyellow, SOLID_LINE, THIN_WIDTH);
+byLineDefine(G, E, byred, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(EF,FG,GE);
+draw byLabelsOnPolygon(D, A, B, C)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(G, E, F)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{dois triângulos tiverem dois lados de um respectivamente iguais a dois lados do outro (\drawUnitLine{AB} a \drawUnitLine{EF} e \drawUnitLine{AD} a \drawUnitLine{GE}), e se um dos ângulos
+(\drawFromCurrentPicture[bottom]{
+startAutoLabeling;
+draw byNamedAngleSides(BAC,CAD)(AB,CA,AD);
+stopAutoLabeling;
+})
+contidos pelos lados iguais for maior que o outro
+(\drawFromCurrentPicture[bottom][angleFEG]{
+startAutoLabeling;
+draw byNamedAngleSides(FEG)(EF, GE);
+stopAutoLabeling;
+}),
+o lado (\drawUnitLine{DB}) que é oposto ao ângulo maior é maior que o lado (\drawUnitLine{FG}) que é oposto ao ângulo menor.
+}
+
+\begin{center}
+Faça $\drawFromCurrentPicture[bottom][angleBAC]{
+startAutoLabeling;
+draw byNamedAngleSides(BAC)(AB, CA);
+stopAutoLabeling;
+} = \angleFEG$ \byref{prop:I.XXIII},\\
+e $\drawUnitLine{CA} = \drawUnitLine{GE}$ \byref{prop:I.III},\\
+trace \drawUnitLine{CD} e \drawUnitLine{BC}.
+
+$\because \drawUnitLine{CA} = \drawUnitLine{AD}$ \byref{ax:I.I,\hypref,\constref}\\ %because
+$\therefore \drawAngle{CDA} = \drawAngle{DCA}$ \byref{prop:I.V}\\
+mas $\drawAngle{CDB} < \drawAngle{DCA}$,\\
+e $\therefore \drawAngle{CDB} < \drawAngle{BCD}$,
+
+$\therefore \drawUnitLine{DB} > \drawUnitLine{BC}$ \byref{prop:I.XIX}
+
+mas $\drawUnitLine{BC} = \drawUnitLine{FG}$ \byref{prop:I.IV}
+
+$\therefore \drawUnitLine{DB} > \drawUnitLine{FG}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXV. Teor.}\bylabel{prop:I.XXV}
+\defineNewPicture{
+pair A, B, C, D, E, F, d;
+A := (0, 0);
+B := A shifted (u, -3u);
+C := A shifted (-7/4u, -4u);
+d := (0, -9/2u);
+D := A shifted d;
+E := ((B shifted -A) rotated -10) shifted d;
+F := C shifted d;
+byAngleDefine(B, A, C, byyellow, SOLID_SECTOR);
+byAngleDefine(E, D, F, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BC,CA);
+byLineDefine(D, E, byblue, SOLID_LINE, THIN_WIDTH);
+byLineDefine(E, F, byyellow, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, D, byred, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(DE,EF,FD);
+draw byLabelsOnPolygon(A, B, C)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(D, E, F)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{dois triângulos tiverem dois lados (\drawUnitLine[0.7cm]{AB} e \drawUnitLine[0.7cm]{CA}) de um respectivamente iguais a dois lados (\drawUnitLine{DE} e \drawUnitLine{FD}) do outro, mas as suas bases desiguais, o ângulo subtendido pela base maior (\drawUnitLine{BC}) de um, deve ser maior que o ângulo subtendido pela base menor (\drawUnitLine{EF}) do outro.}
+
+\begin{center}
+$\drawAngle{A} =\mbox{, } > \mbox{ ou } < \drawAngle{D}$
+
+\drawAngle{A} não é igual a \drawAngle{D}\\
+pois se $\drawAngle{A} = \drawAngle{D}$ então $\drawUnitLine{CB} = \drawUnitLine{FE}$ \byref{prop:I.IV}\\
+o que é contrário à hipótese;
+
+\drawAngle{A} não é menor que \drawAngle{D}\\
+pois se $\drawAngle{A} < \drawAngle{D}$\\
+então $\drawUnitLine{CB} < \drawUnitLine{FE}$ \byref{prop:I.XXIV},\\
+o que é também contrário à hipótese:
+
+$\therefore \drawAngle{A} > \drawAngle{D}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXVI. Teor.}\bylabel{prop:I.XXVI}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, d;
+A := (0, 0);
+B := A shifted (3u, 0);
+C := A shifted (5/2u, 3u);
+d := (0, -4u);
+D := A shifted d;
+E := B shifted d;
+F := C shifted d;
+G := 3/4[D, F];
+byAngleDefine(B, A, C, byyellow, SOLID_SECTOR);
+byAngleDefine(C, B, A, byred, SOLID_SECTOR);
+byAngleDefine(A, C, B, byblack, ARC_SECTOR);
+draw byNamedAngleResized(BAC, CBA, ACB);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CA,BC,AB);
+byAngleDefine(E, D, F, byyellow, SOLID_SECTOR);
+byAngleDefine(G, E, D, byblack, SOLID_SECTOR);
+byAngleDefine(F, E, G, byblue, SOLID_SECTOR);
+byAngleDefine(D, F, E, byblack, ARC_SECTOR);
+draw byNamedAngleResized(EDF, GED, FEG, DFE);
+draw byLine(E, G, byyellow, SOLID_LINE, THIN_WIDTH);
+byLineDefine(D, E, byblue, SOLID_LINE, THIN_WIDTH);
+byLineDefine(E, F, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, G, byred, DASHED_LINE, THIN_WIDTH);
+byLineDefine(G, D, byred, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(GD,FG,EF,DE);
+draw byLabelsOnPolygon(C, B, A)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(D, G, F, E)(ALL_LABELS, 0);
+}
+\problem{S}{e}{dois triângulos tiverem dois ângulos de um respectivamente iguais a dois ângulos do outro ($\drawAngle{A} = \drawAngle{D}$ e $\drawAngle{B} = \drawAngle{FED}$), e um lado de um igual a um lado do outro similarmente posto com respeito aos ângulos iguais, os lados e ângulos restantes são respectivamente iguais entre si.}
+\drawCurrentPictureInMargin
+\startsubproposition{Caso I.}
+\begin{center}
+Sejam \drawUnitLine{AB} e \drawUnitLine{DE} que jazem entre os ângulos iguais iguais,\\
+então $\drawUnitLine{CA} = \drawUnitLine{DF}$.
+
+Pois se for possível, seja um deles \drawUnitLine{DF} maior que o outro;\\
+faça $\drawUnitLine{CA} = \drawUnitLine{GD}$, trace \drawUnitLine{EG}.
+
+Em \drawLine[bottom]{CA,BC,AB} e
+\drawLine[bottom]{GD,EG,DE} temos\\
+$\drawUnitLine{CA} = \drawUnitLine{GD}$, $\drawAngle{A} = \drawAngle{D}$, $\drawUnitLine{AB} = \drawUnitLine{DE}$;\\
+$\therefore \drawAngle{B} = \drawAngle{GED}$ \byref{prop:I.IV}\\
+mas $\drawAngle{B} = \drawAngle{FED}$ \byref{\hypref}
+
+e portanto $\drawAngle{GED} = \drawAngle{FED}$, o que é absurdo;\\
+donde nenhum dos lados \drawUnitLine{CA} e \drawUnitLine{DF} é maior que o outro;\\
+e $\therefore$ eles são iguais;
+
+$\therefore \drawUnitLine{BC} = \drawUnitLine{EF}$, e $\drawAngle{C} = \drawAngle{F}$, \byref{prop:I.IV}.
+\end{center}
+
+\vfill\pagebreak
+
+\defineNewPicture{
+pair A, B, C, D, E, F, G, d;
+d := (0, -4u);
+A := (0, 0);
+B := A shifted (3u, 0);
+C := A shifted (1/2u, 3u);
+D := A shifted d;
+E := B shifted d;
+F := C shifted d;
+G := 3/4[D, E];
+byAngleDefine(B, A, C, byyellow, SOLID_SECTOR);
+byAngleDefine(C, B, A, byred, SOLID_SECTOR);
+draw byNamedAngleResized(BAC, CBA);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CA,AB,BC);
+byAngleDefine(F, D, E, byyellow, SOLID_SECTOR);
+byAngleDefine(F, G, D, byblack, SOLID_SECTOR);
+byAngleDefine(F, E, D, byred, SOLID_SECTOR);
+draw byNamedAngleResized(FDE, FGD, FED);
+draw byLine(F, G, byyellow, SOLID_LINE, THIN_WIDTH);
+byLineDefine(D, G, byblue, SOLID_LINE, THIN_WIDTH);
+byLineDefine(G, E, byblue, DASHED_LINE, THIN_WIDTH);
+byLineDefine(E, F, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(F, D, byred, SOLID_LINE, THIN_WIDTH);
+draw byNamedLineSeq(0)(FD,EF,GE,DG);
+draw byLabelsOnPolygon(C, B, A)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(D, F, E, G)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\startsubproposition{Caso II.}
+\begin{center}
+Novamente, seja $\drawUnitLine{CA} = \drawUnitLine{FD}$, que jazem opostos aos ângulos iguais \drawAngle{B} e \drawAngle{E}.\\
+Se for possível, seja $\drawUnitLine{DE} > \drawUnitLine{AB}$, então tome $\drawUnitLine{DG} = \drawUnitLine{AB}$, trace \drawUnitLine{FG}.
+
+Então em \drawLine[bottom]{CA,BC,AB} e \drawLine[bottom]{FD,FG,DG} temos $\drawUnitLine{CA} = \drawUnitLine{FD}$, $\drawUnitLine{AB} = \drawUnitLine{DG}$ e $\drawAngle{A} = \drawAngle{D}$,
+
+$\therefore \drawAngle{B} = \drawAngle{G}$ \byref{prop:I.IV}\\
+mas $\drawAngle{B} = \drawAngle{E}$ \byref{\hypref}
+
+$\therefore \drawAngle{G} = \drawAngle{E}$ o que é absurdo \byref{prop:I.XVI}.
+
+Consequentemente, nenhum dos lados \drawUnitLine{AB} ou \drawUnitLine{DE} é maior que o outro, donde eles devem ser iguais. Segue-se (por \byref{prop:I.IV}) que os triângulos são iguais em todos os sentidos.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXVII. Teor.}\bylabel{prop:I.XXVII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, d;
+A := (0, 0);
+B := A shifted (8/3u, 0);
+d := (0, -7/4u);
+C := A shifted d;
+D := B shifted d;
+E := 1/3[A, B];
+F := 2/3[C, D];
+G := 3/2[F, E];
+H := 3/2[E, F];
+I := 1/2[A, C] shifted (-2u, 0);
+byAngleDefine(A, E, H, byyellow, SOLID_SECTOR);
+byAngleDefine(H, E, B, byred, SOLID_SECTOR);
+byAngleDefine(C, F, G, byblue, SOLID_SECTOR);
+byAngleDefine(G, F, D, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(I, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(I, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CD,IC,IA,AB);
+draw byLine(G, H, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelLine(0)(AB, CD, GH);
+draw byLabelsOnPolygon(G, E, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(H, F, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta (\drawUnitLine{GH}) encontrando duas outras linhas retas (\drawUnitLine{CD} e \drawUnitLine{AB}) fizer com elas os ângulos alternos (\drawAngle{CFG} e \drawAngle{HEB}; \drawAngle{GFD} e \drawAngle{AEH}) iguais, essas duas linhas retas são paralelas.}
+
+Se \drawUnitLine{CD} não for paralela a \drawUnitLine{AB} elas se encontrarão quando prolongadas.
+
+Se for possível, sejam essas linhas não paralelas, mas encontrem-se quando prolongadas; então o ângulo externo \drawAngle{HEB} é maior que \drawAngle{CFG} \byref{prop:I.XVI}, mas eles são também iguais \byref{\hypref}, o que é absurdo: da mesma maneira pode-se mostrar que elas não podem encontrar-se do outro lado; $\therefore$ elas são paralelas.
+
+\qed
+
+\starttheorem{Prop XXVIII. Teor.}\bylabel{prop:I.XXVIII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, d;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+d := (0, -3/2u);
+C := A shifted d;
+D := B shifted d;
+E := 9/20[A, B];
+F := 11/20[C, D];
+G := 7/4[F, E];
+H := 4/3[E, F];
+byAngleDefine(G, E, A, byblack, SOLID_SECTOR);
+byAngleDefine(B, E, G, byyellow, SOLID_SECTOR);
+byAngleDefine(A, E, H, byred, SOLID_SECTOR);
+byAngleDefine(H, E, B, byblue, SOLID_SECTOR);
+byAngleDefine(C, F, G, byblue, SOLID_SECTOR);
+byAngleDefine(G, F, D, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelLine(0)(AB, CD, GH);
+draw byLabelsOnPolygon(G, E, B)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(H, F, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{uma linha reta (\drawUnitLine{GH}), cortando duas outras linhas retas (\drawUnitLine{AB} e \drawUnitLine{CD}), fizer o externo igual ao interno e ângulo oposto, do mesmo lado da linha cortante (a saber $\drawAngle{GEA} = \drawAngle{CFG}$ ou $\drawAngle{BEG} = \drawAngle{GFD}$), ou se fizer os dois ângulos internos do mesmo lado (\drawAngle{GFD} e \drawAngle{HEB}, ou \drawAngle{CFG} e \drawAngle{AEH}) juntos iguais a dois ângulos retos, essas duas linhas retas são paralelas.}
+
+\begin{center}
+Primeiro, se $\drawAngle{GEA} = \drawAngle{CFG}$, então $\drawAngle{GEA} = \drawAngle{HEB}$ \byref{prop:I.XV},\\
+$\therefore \drawAngle{CFG} = \drawAngle{HEB} \therefore \drawUnitLine{AB} \parallel \drawUnitLine{CD}$ \byref{prop:I.XXVII}.
+
+Em segundo lugar, se $\drawAngle{CFG} + \drawAngle{AEH} = \drawTwoRightAngles$,\\
+então $\drawAngle{AEH} + \drawAngle{HEB} = \drawTwoRightAngles$ \byref{prop:I.XIII},\\
+$\therefore \drawAngle{CFG} + \drawAngle{AEH} = \drawAngle{AEH} + \drawAngle{HEB}$ \byref{ax:I.III}
+
+$\therefore \drawAngle{CFG} = \drawAngle{HEB}$
+
+$\therefore \drawUnitLine{AB} \parallel \drawUnitLine{CD}$ \byref{prop:I.XXVII}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXIX. Teor.}\bylabel{prop:I.XXIX}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, J, d[];
+A := (0, 0);
+B := A shifted (7/2u, 0);
+d1 := (0, -2u);
+C := A shifted d1;
+D := B shifted d1;
+E := 11/20[A, B];
+F := 9/20[C, D];
+G := 7/4[F, E];
+H := 4/3[E, F];
+d2 := (3/2u, 1/2u);
+I := E shifted -d2;
+J := E shifted d2;
+byAngleDefine(I, E, A, byblue, SOLID_SECTOR);
+byAngleDefine(H, E, I, byyellow, SOLID_SECTOR);
+byAngleDefine(B, E, H, byblack, SOLID_SECTOR);
+byAngleDefine(G, E, B, byred, SOLID_SECTOR);
+byAngleDefine(G, F, D, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(I, E, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, J, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(G, H, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelLine(0)(AB, CD, GH);
+draw byLabelsOnPolygon(A, E, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(H, F, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelPoint(I, lineAngle.IE - 90, 1);
+draw byLabelPoint(J, lineAngle.EJ + 90, 1);
+}
+\drawCurrentPictureInMargin
+\problem{U}{ma}{linha reta (\drawUnitLine{GH}) caindo sobre duas linhas retas paralelas (\drawUnitLine{AB} e \drawUnitLine{CD}), faz os ângulos alternos iguais entre si; e também o externo igual ao interno e ângulo oposto do mesmo lado; e os dois ângulos internos do mesmo lado juntos iguais a dois ângulos retos.}
+
+Pois se os ângulos alternos \drawAngle{AEH} e \drawAngle{GFD} não forem iguais, trace \drawUnitLine{IE}, fazendo $\drawAngle{HEI} = \drawAngle{GFD}$ \byref{prop:I.XXIII}.
+
+Portanto $\drawUnitLine{IJ} \parallel \drawUnitLine{CD}$ \byref{prop:I.XXVII} e portanto duas linhas retas que se interceptam são paralelas a uma mesma linha reta, o que é impossível \byref{ax:I.XII}.
+
+Donde \drawAngle{AEH} e \drawAngle{GFD} não são desiguais, isto é, eles são iguais: $\drawAngle{AEH} = \drawAngle{GEB}$ \byref{prop:I.XV}; $\therefore \drawAngle{GEB} = \drawAngle{GFD}$, o ângulo externo igual ao interno e oposto do mesmo lado: se \drawAngle{BEH} for adicionado a ambos, então $\drawAngle{GFD} + \drawAngle{BEH} = \drawAngle{HEG} = \drawTwoRightAngles$ \byref{prop:I.XIII}. Isto é, os dois ângulos internos do mesmo lado da linha cortante são iguais a dois ângulos retos.
+
+\qed
+
+\starttheorem{Prop XXX. Teor.}\bylabel{prop:I.XXX}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, J, K, d;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+d := (0, -u);
+C := A shifted d;
+D := B shifted d;
+E := C shifted d;
+F := D shifted d;
+G := 13/20[A, B];
+H := 7/20[E, F];
+I := (G--H) intersectionpoint (C--D);
+J := 3/2[H, G];
+K := 5/4[G, H];
+byAngleDefine(B, G, J, byyellow, SOLID_SECTOR);
+byAngleDefine(D, I, J, byblue, SOLID_SECTOR);
+byAngleDefine(F, H, J, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(C, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(J, K, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelLine(0)(AB, CD, EF, JK);
+draw byLabelsOnPolygon(J, G, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(J, I, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(J, H, E)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{L}{inhas}{retas (\drawUnitLine{AB} e \drawUnitLine{EF}) que são paralelas a uma mesma linha reta (\drawUnitLine{CD}), são paralelas umas às outras.}
+
+\begin{center}
+Seja \drawUnitLine{JK} interceptando $\left\{\vcenter{\nointerlineskip\hbox{\drawUnitLine{AB}}\nointerlineskip\hbox{\drawUnitLine{CD}}\nointerlineskip\hbox{\drawUnitLine{EF}}}\right\}$;
+
+Então, $\drawAngle{G} = \drawAngle{I} = \drawAngle{H}$ \byref{prop:I.XXIX},
+
+$\therefore \drawAngle{G} = \drawAngle{H}$
+
+$\therefore \drawUnitLine{AB} \parallel \drawUnitLine{EF}$ \byref{prop:I.XXVIII}. % improvement: byrne references I.XXVII here, which is wrong https://github.com/jemmybutton/byrne-euclid/issues/27#issuecomment-507012558
+\end{center}
+
+\qed
+
+\startproblem{Prop XXXI. Prob.}\bylabel{prop:I.XXXI}
+\defineNewPicture[1/6]{
+pair A, B, C, D, E, F, d;
+A := (0, 0);
+B := A shifted (7/2u, 0);
+d := (0, -3u);
+C := A shifted d;
+D := B shifted d;
+E := 4/5[A, B];
+F := 1/5[C, D];
+byAngleDefine(F, E, A, byyellow, SOLID_SECTOR);
+byAngleDefine(E, F, D, byred, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(E, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, B, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, F, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AE, EB);
+draw byNamedLineSeq(0)(CF, FD);
+draw byLabelsOnPolygon(A, E, B, noPoint, D, F, C, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{A}{partir}{de um ponto dado \drawPointL[middle][EB]{E} traçar uma linha reta paralela a uma linha reta dada (\drawUnitLine{CD}).}
+
+\begin{center}
+Trace \drawUnitLine{EF} do ponto \drawPointL[middle][EB]{E} a qualquer ponto  \drawPointL[middle][CF]{F} em \drawUnitLine{CD},
+
+faça $\drawAngle{E} = \drawAngle{F}$ \byref{prop:I.XXIII},
+
+então $\drawUnitLine{AB} \parallel \drawUnitLine{CD}$ \byref{prop:I.XXVII}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXII. Teor.}\bylabel{prop:I.XXXII}
+\defineNewPicture[1/6]{
+pair A, B, C, D, E;
+A := (0, 0);
+B := A shifted (-1u, -3u);
+C := A shifted (5/2u, -3u);
+D := 4/3[B, A];
+E := A shifted (unitvector(C-B) scaled 3/2u);
+byAngleDefine(D, A, E, byred, SOLID_SECTOR);
+byAngleDefine(E, A, C, byblack, SOLID_SECTOR);
+byAngleDefine(C, A, B, byblue, SOLID_SECTOR);
+byAngleDefine(A, B, C, byyellow, SOLID_SECTOR);
+byAngleDefine(B, C, A, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, E, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CA,noLine,AD,AB,BC);
+draw byLabelsOnPolygon(C, B, A, D, noPoint, E, A)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem[3]{S}{e}{qualquer lado (\drawUnitLine{AB}) de um triângulo for prolongado, o ângulo externo (\drawAngle{CAD}) é igual à soma dos dois ângulos internos e opostos (\drawAngle{B} e \drawAngle{C}), e os três ângulos internos de qualquer triângulo tomados juntos são iguais a dois ângulos retos.}
+
+\begin{center}
+Pelo ponto \drawPointL[middle][AD,AE]{A} trace\\
+$\drawUnitLine{AE} \parallel \drawUnitLine{BC}$ \byref{prop:I.XXXI}.
+
+Então $\left\{
+	\begin{aligned}
+		\drawAngle{DAE} &= \drawAngle{B}\\
+		\drawAngle{EAC} &= \drawAngle{C}
+	\end{aligned}
+	\right\}$ \byref{prop:I.XXIX},
+
+$\therefore \drawAngle{B} + \drawAngle{C} = \drawAngle{CAD}$ \byref{ax:I.II},
+
+e portanto\\
+$\drawAngle{B} + \drawAngle{CAB} + \drawAngle{C} = \drawAngle{BAD} = \drawTwoRightAngles$ \byref{prop:I.XIII}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXIII. Teor.}\bylabel{prop:I.XXXIII}
+\defineNewPicture[1/4]{
+pair A, B, C, D, d[];
+d1 := (5/2u, 0);
+d2 := (-7/8u, -3u);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+byAngleDefine(B, A, D, byyellow, SOLID_SECTOR);
+byAngleDefine(D, A, C, byred, SOLID_SECTOR);
+byAngleDefine(C, D, A, byblack, SOLID_SECTOR);
+byAngleDefine(A, D, B, byblue, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BD,CD,AC);
+draw byLabelsOnPolygon(A, B, D, C)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{L}{inhas}{retas (\drawUnitLine{AC} e \drawUnitLine{BD}) que unem as extremidades adjacentes de duas linhas retas iguais e paralelas (\drawUnitLine{AB} e \drawUnitLine{CD}), são elas mesmas iguais e paralelas.}
+
+\begin{center}
+Trace \drawUnitLine{AD} a diagonal.
+
+$\drawUnitLine{AB} = \drawUnitLine{CD}$ \byref{\hypref}\\
+$\drawAngle{BAD} = \drawAngle{CDA}$ \byref{prop:I.XXIX}\\
+e \drawUnitLine{AD} comum aos dois triângulos; % what triangles?
+
+$\therefore \drawUnitLine{AC} = \drawUnitLine{BD}$, e $\drawAngle{ADB} = \drawAngle{DAC}$ \byref{prop:I.IV};
+
+e $\therefore \drawUnitLine{AC} \parallel \drawUnitLine{BD}$ \byref{prop:I.XXVII}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXIV. Teor.}\bylabel{prop:I.XXXIV}
+\defineNewPicture{
+pair A, B, C, D, d[];
+d1 := (5/2u, 0);
+d2 := (-7/8u, -3u);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+byAngleDefine(B, A, D, byblue, SOLID_SECTOR);
+byAngleDefine(D, A, C, byred, SOLID_SECTOR);
+byAngleDefine(C, D, A, byyellow, SOLID_SECTOR);
+byAngleDefine(A, D, B, byred, SOLID_SECTOR);
+byAngleDefine(A, C, D, byblack, SOLID_SECTOR);
+byAngleDefine(D, B, A, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BD,CD,AC);
+draw byLabelsOnPolygon(A, B, D, C)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{O}{s}{lados opostos e ângulos de qualquer paralelogramo são iguais, e a diagonal (\drawUnitLine{AD}) divide-o em duas partes iguais.}
+
+\begin{center}
+Já que $\left\{
+	\begin{aligned}
+		\drawAngle{BAD} &= \drawAngle{CDA}\\
+		\drawAngle{DAC} &= \drawAngle{ADB}
+	\end{aligned}
+	\right\}$ \byref{prop:I.XXIX}
+
+\vspace{0.25cm}
+e \drawUnitLine{AD} comum aos dois triângulos.
+\vspace{0.25cm}
+
+$\therefore \left\{
+	\begin{aligned}
+		\drawUnitLine{AB} &= \drawUnitLine{CD}\\
+		\drawUnitLine{AC} &= \drawUnitLine{BD}\\ 
+		\drawAngle{B} &= \drawAngle{C}
+	\end{aligned}
+	\right\}$ \byref{prop:I.XXVI}\\
+  \vspace{0.25cm}
+e $\drawAngle{CAB} = \drawAngle{BDC}$ \byref{ax:I.II}.
+\end{center}
+
+Portanto os lados opostos e ângulos do paralelogramo são iguais: e como os triângulos \drawLine{AD,CD,AC} e \drawLine{AB,BD,AD} são iguais em todos os sentidos \byref{prop:I.IV}, a diagonal divide o paralelogramo em duas partes iguais.
+
+\qed
+
+\starttheorem{Prop XXXV. Teor.}\bylabel{prop:I.XXXV}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, d[];
+d1 := (7/4u, 0);
+d2 := (u, -3u);
+d3 := (-2u, -3u);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+E := C shifted -d3;
+F := D shifted -d3;
+G := (B--D) intersectionpoint (C--E);
+draw byPolygon(A,B,G,C)(byyellow);
+draw byPolygon(E,F,D,G)(byyellow);
+draw byPolygon(B,E,G)(byyellow);
+draw byPolygon(C,D,G)(byblue);
+byAngleDefine(E, A, C, byred, SOLID_SECTOR);
+byAngleDefine(F, B, D, byblue, SOLID_SECTOR);
+byAngleDefine(A, E, C, byblack, SOLID_SECTOR);
+byAngleDefine(B, F, D, white, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byNamedAngleDummySides(BFD);
+byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AC,CD,BD);
+draw byLabelsOnPolygon(C, A, B, E, F, D)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{P}{aralelogramos}{sobre a mesma base, e entre as mesmas paralelas, são (em área) iguais.}
+
+\begin{center}
+Por causa das paralelas,\\
+$\left.
+	\begin{aligned}
+		\drawAngle{A} &= \drawAngle{B};\\
+		\drawAngle{E} &= \drawAngle{F};\\
+		\mbox{e } \drawUnitLine{AC} &= \drawUnitLine{BD}
+	\end{aligned}
+	\right\}
+	\begin{aligned}
+	&\mbox{\byref{prop:I.XXIX}}\\
+	&\mbox{\byref{prop:I.XXIX}}\\
+	&\mbox{\byref{prop:I.XXXIV}.}\\
+	\end{aligned}
+	$
+
+Mas
+$\drawFromCurrentPicture[middle][polygonABC]{
+startAutoLabeling;
+draw byNamedPolygon (ABGC, BEG);
+stopAutoLabeling;
+draw byNamedLine (AC);
+}
+=
+\drawFromCurrentPicture[middle][polygonEFD]{
+startAutoLabeling;
+draw byNamedPolygon (EFDG, BEG);
+stopAutoLabeling;
+draw byNamedLine (BD);
+}$ \byref{prop:I.VIII}
+
+$\therefore
+\drawFromCurrentPicture[middle][polygonAFDC]{
+startAutoLabeling;
+draw byNamedPolygon (ABGC, EFDG, BEG, CDG);
+stopAutoLabeling;
+draw byNamedLine (AC);
+} - \polygonEFD =
+\drawPolygon{ABGC, CDG}$,\\
+e $\polygonAFDC - \polygonABC =
+\drawPolygon{EFDG, CDG}$;
+
+$\therefore \drawPolygon{ABGC, CDG} = \drawPolygon{EFDG, CDG}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXVI. Teor.}\bylabel{prop:I.XXXVI}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, J, I, d[];
+numeric h;
+h := 3u;
+d1 := (3/2u, 0);
+d2 := (2/3u, -h);
+d3 := (-8/3u, -h);
+d4 := (-1/2u, -h);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+E := C shifted -d3;
+F := D shifted -d3;
+G := E shifted d4;
+H := F shifted d4;
+I := (B--D) intersectionpoint (C--E);
+J := (E--G) intersectionpoint (D--F);
+draw byPolygon(A,B,I,C)(byred);
+draw byPolygon(C,D,I)(byred);
+draw byPolygon(I,D,J,E)(byblue);
+draw byPolygon(E,F,J)(byyellow);
+draw byPolygon(J,F,H,G)(byyellow);
+byLineDefine(C, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, F, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, F, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CE,EF,DF,CD);
+draw byLineFull(G, H, byblue, 0, 0)(E, F, 1, 1, 0);
+draw byLabelsOnPolygon(A, B, D, C)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(E, F, H, G)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{P}{aralelogramos}{(\drawPolygon[bottom][polygonABDC]{ABIC, CDI}~e~\drawPolygon[bottom][polygonEFHG]{EFJ, JFHG}) sobre bases iguais, e entre as mesmas paralelas, são iguais.}
+
+\begin{center}
+Trace \drawUnitLine{CE} e \drawUnitLine{DF}\\
+$\drawUnitLine{CD} = \drawUnitLine{GH} = \drawUnitLine{EF}$ por \byref{prop:I.XXXIV,\hypref};
+
+$\therefore \drawUnitLine{CD} = \mbox{ e } \parallel \drawUnitLine{EF}$;
+
+$\therefore \drawUnitLine{CE} = \mbox{ e } \parallel \drawUnitLine{DF}$ \byref{prop:I.XXXIII}
+
+E portanto
+\drawPolygon[bottom][polygonCDFE]{CDI, IDJE, EFJ}
+é um paralelogramo:
+
+mas $\polygonABDC = \polygonCDFE = \polygonEFHG$ \byref{prop:I.XXXV}
+
+$\therefore \polygonABDC = \polygonEFHG$ \byref{ax:I.I}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXVII. Teor.}\bylabel{prop:I.XXXVII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, d[];
+d1 := (3/2u, 0);
+d2 := (1/2u, -3u);
+d3 := (-7/4u, -3u);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+E := C shifted -d3;
+F := D shifted -d3;
+G := (B--D) intersectionpoint (C--E);
+H := 11/10[F, A];
+I := 11/10[A, F];
+draw byPolygon(A,B,C)(byblue);
+draw byPolygon(B,C,G)(byyellow);
+draw byPolygon(C,D,G)(byyellow);
+draw byPolygon(D,G,E)(byblack);
+draw byPolygon(E,F,D)(byred);
+draw byLine(B, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, D, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AC,CD,FD);
+draw byLine(H, I, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(H, A, B, E, F, I, noPoint)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, D, C, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{T}{riângulos}{
+\drawPolygon[bottom][polygonBCD]{BCG, CDG} e~\drawPolygon[bottom][polygonCDE]{DGE, CDG}
+sobre a mesma base (\drawUnitLine{CD}) e entre as mesmas paralelas são iguais.
+}
+
+\begin{center}
+$\left.
+	\begin{aligned}
+		\mbox{Trace } \drawUnitLine{AC} &\parallel \drawUnitLine{BD}\\
+		\drawUnitLine{FD} &\parallel \drawUnitLine{EC}
+	\end{aligned}
+	\right\}\mbox{\byref{prop:I.XXXI}}$
+
+Prolongue \drawUnitLine{HI}.
+
+\drawPolygon[bottom][polygonABDC]{ABC, BCG, CDG}
+e
+\drawPolygon[bottom][polygonEFDC]{DGE, CDG, EFD}
+são paralelogramos sobre a mesma base e entre as mesmas paralelas, e portanto iguais. \byref{prop:I.XXXV}
+
+$\therefore \left\{
+	\begin{aligned}
+		\polygonABDC &= \mbox{ o dobro de } \polygonBCD\\
+		\polygonEFDC &= \mbox{ o dobro de } \polygonCDE
+	\end{aligned}
+	\right\}$ \byref{prop:I.XXXIV}
+$\therefore \polygonBCD = \polygonCDE$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXVIII. Teor.}\bylabel{prop:I.XXXVIII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, J, I, d[];
+numeric h;
+h := 5/2u;
+d1 := (3/2u, 0);
+d2 := (3/4u, -h);
+d3 := (7/3u, h);
+d4 := (-1/4u, -h);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+E := C shifted d3;
+F := D shifted d3;
+G := E shifted d4;
+H := F shifted d4;
+I := (xpart(A), ypart(C));
+J := (xpart(F), ypart(C));
+draw byPolygon(A,B,C)(byyellow);
+draw byPolygon(B,C,D)(byred);
+draw byPolygon(E,F,H)(byblack);
+draw byPolygon(E,G,H)(byblue);
+draw byLine(B, D, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, G, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, H, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, F, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AC,AF,FH);
+draw byLine(I, J, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(A, B, E, F, noPoint)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(H, G, D, C, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{T}{riângulos}{(\drawPolygon[bottom][polygonBCD]{BCD} e \drawPolygon[bottom][polygonEGH]{EGH}) sobre bases iguais e entre as mesmas paralelas são iguais.}
+
+\begin{center}
+$\left.
+	\begin{aligned}
+		\mbox{Trace } \drawUnitLine{AC} &\parallel \drawUnitLine{BD}\\
+		\mbox{e } \drawUnitLine{FH} &\parallel \drawUnitLine{EG}
+	\end{aligned}
+	\right\}\mbox{\byref{prop:I.XXXI}}$\\
+$\drawPolygon[bottom][polygonABDC]{ABC, BCD} = \drawPolygon[bottom][polygonEFHG]{EFH, EGH}$ \byref{prop:I.XXXVI};
+
+mas $\polygonABDC = \mbox{ o dobro de } \polygonBCD$ \byref{prop:I.XXXIV},\\
+e $\polygonEFHG = \mbox{ o dobro de } \polygonEGH$ \byref{prop:I.XXXIV},
+
+$\therefore \polygonBCD = \polygonEGH$ \byref{ax:I.VII}.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XXXIX. Teor.}\bylabel{prop:I.XXXIX}
+\defineNewPicture{
+% textLabels := true;
+% textLabelScaleFactor := 7/10;
+pair A, B, C, D, E, F, G;
+A := (0, 0);
+B := A shifted (5/2u, 0);
+C := A shifted (3/4u, -5/2u);
+D := C shifted (3u, 0);
+E = whatever[A, D] = whatever[B, C];
+F := 11/8[C, B];
+G := 13/8[C, B];
+draw byPolygon(A,B,E)(byred);
+draw byPolygon(A,E,C)(byyellow);
+draw byPolygon(B,E,D)(byblack);
+draw byPolygon(E,C,D)(byyellow);
+draw byPolygon(F,B,D)(byblue);
+byLineDefine(A, F, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, F, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(-4/5)(AB,AF,DF,CD,CG);
+draw byLabelsOnPolygon(F, D, C, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, B, F)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, F, G, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{T}{riângulos}{iguais
+\drawPolygon[bottom][polygonADC]{AEC, ECD} e~\drawPolygon[bottom][polygonBDC]{BED, ECD}
+sobre a mesma base (\drawUnitLine{CD}) e do mesmo lado dela, estão entre as mesmas paralelas.}
+
+\begin{center}
+Se \drawUnitLine{AB}, que une os vértices dos triângulos, não for $\parallel \drawUnitLine{CD}$, trace $\drawUnitLine{AF} \parallel \drawUnitLine{CD}$ \byref{prop:I.XXXI}, encontrando \drawUnitLine{CG}.
+
+Trace \drawUnitLine{DF}.
+
+$\because \drawUnitLine{AF} \parallel \drawUnitLine{CD}$ \byref{\constref}\\ %Because
+$\polygonADC =
+\drawPolygon[bottom][polygonFDC]{BED, ECD, FBD}$ \byref{prop:I.XXXVII};\\
+mas $\polygonADC = \polygonBDC$ \byref{\hypref};
+
+$\therefore \polygonBDC = \polygonFDC$, uma parte igual ao todo, o que é absurdo.
+
+$\therefore \drawUnitLine{AF} \nparallel \drawUnitLine{CD}$; e da mesma maneira pode ser demonstrado, que nenhuma outra linha exceto \drawUnitLine{AB} é $\parallel \drawUnitLine{CD}$; $\therefore \drawUnitLine{AB} \parallel \drawUnitLine{CD}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XL. Teor.}\bylabel{prop:I.XL}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, d;
+A := (0, 0);
+B := A shifted (3/2u, 0);
+C := A shifted (-3/2u, -9/4u);
+d := (7/4u, 0);
+D := C shifted d;
+E := B shifted (-2/3u, -9/4u);
+F := E shifted d;
+G := 5/4[E, B];
+H := 2[B, G];
+draw byPolygon(A,C,D)(byyellow);
+draw byPolygon(B,E,F)(byred);
+draw byPolygon(G,B,F)(byblue);
+draw byLine(E, H, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(A, G, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, G, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, F, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(-4/5)(AB,AG,FG,EF,DE,CD);
+draw byLabelsOnPolygon(G, F, E, D, C, A)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, B, G)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+draw byLabelsOnPolygon(A, G, H, noPoint)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{T}{riângulos}{iguais
+(\drawFromCurrentPicture[bottom][polygonACD]{
+startAutoLabeling;
+draw byNamedPolygon (ACD);
+stopAutoLabeling;
+draw byNamedLineFull(A, A, 1, 1, 0, 0)(CD);
+}
+e
+\drawFromCurrentPicture[bottom][polygonBEF]{
+startAutoLabeling;
+draw byNamedPolygon (BEF);
+stopAutoLabeling;
+draw byNamedLineFull(B, B, 1, 1,  0, 0)(EF);
+}) sobre bases iguais, e do mesmo lado, estão entre as mesmas paralelas.}
+
+\begin{center}
+Se \drawSizedLine{AB} que une os vértices dos triângulos não for $\parallel \drawSizedLine{CF}$,\\
+trace \drawSizedLine{AG} $\parallel \drawSizedLine{CF}$ \byref{prop:I.XXXI},\\
+encontrando \drawSizedLine{EH}.\\
+Trace \drawSizedLine{FG}.
+
+$\because \drawSizedLine{AG} \parallel \drawSizedLine{CF}$ \byref{\constref}\\ %Because
+$\polygonACD =
+\drawFromCurrentPicture[bottom][polygonGEF]{
+startAutoLabeling;
+draw byNamedPolygon (BEF, GBF);
+stopAutoLabeling;
+draw byNamedLineFull(G, G, 1, 1,  0, 0)(EF);
+}$ mas $\polygonACD = \polygonBEF$
+
+$\therefore \polygonBEF = \polygonGEF$, uma parte igual ao todo, o que é absurdo.
+
+$\therefore \drawSizedLine{AG} \nparallel \drawSizedLine{CF}$: e da mesma maneira pode ser demonstrado, que nenhuma outra linha exceto \drawSizedLine{AB} é $\parallel \drawSizedLine{CF}$: $\therefore \drawSizedLine{AB} \parallel \drawSizedLine{CF}$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XLI. Teor.}\bylabel{prop:I.XLI}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, d;
+A := (0, 0);
+d := (2u, 0);
+B := A shifted d;
+C := B shifted (2u, 0);
+D := A shifted (4/3u, -5/2u);
+E := D shifted d;
+F = whatever[B, E] = whatever[D, C];
+G = whatever[A, E] = whatever[D, C];
+draw byPolygon(A,B,F,G)(byyellow);
+draw byPolygon(G,F,E)(byyellow);
+draw byPolygon(A,G,D)(byblue);
+draw byPolygon(D,E,G)(byblue);
+draw byPolygon(C,F,E)(byred);
+draw byLine(A, E, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLineFull(A, C, byblack, 1, 0)(D, E, 1, 1, 0);
+draw byLineFull(D, E, byblack, 0, 0)(A, C, 1, 1, 0);
+draw byLabelsOnPolygon(E, D, A, B, C)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem[3]{S}{e}{um paralelogramo
+\drawPolygon[bottom][polygonABED]{ABFG,GFE,AGD,DEG}
+e um triângulo
+\drawPolygon[bottom][polygonCED]{GFE,DEG,CFE}
+estiverem sobre a mesma base \drawUnitLine{DE} e entre as mesmas paralelas \drawUnitLine{AC} e \drawUnitLine{DE}, o paralelogramo é o dobro do triângulo.}
+
+\begin{center}
+Trace \drawUnitLine{AE} a diagonal.
+
+Então
+$\drawPolygon[bottom][polygonAED]{AGD,DEG} = \polygonCED$ \byref{prop:I.XXXVII}\\
+$\polygonABED = \mbox{ o dobro de } \polygonAED$ \byref{prop:I.XXXIV}
+
+$\therefore \polygonABED = \mbox{ o dobro de } \polygonCED$.
+\end{center}
+
+\qed
+
+\startproblem{Prop XLII. Prob.}\bylabel{prop:I.XLII}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, J, d[];
+A := (0, 0);
+d1 := (8/5u, 0);
+B := A shifted d1;
+C := B shifted (3/2u, 0);
+D := A shifted (u, -13/5u);
+E := D shifted d1;
+F := (B--E) intersectionpoint (D--C);
+G := 2[D, E];
+d2 := (-xpart(E)+xpart(D)-1/2u, 0);
+H := B shifted d2;
+I := E shifted d2;
+J := D shifted d2;
+draw byPolygon(A,B,F,D)(byyellow);
+draw byPolygon(D,E,F)(byyellow);
+draw byPolygon(C,F,E)(byblue);
+draw byPolygon(E,C,G)(byblack);
+byAngleDefine(B, E, D, byblue, SOLID_SECTOR);
+byAngleDefine(H, I, J, byyellow, SOLID_SECTOR);
+setAttribute("angle", "Standalone", "HIJ", 1);
+draw byNamedAngleResized();
+draw byLine(B, E, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, E, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, E, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(E, G, byblack, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CE,AC,AD,DE,EG,noLine);
+draw byLabelsOnPolygon(G, E, D, A, B, C)(ALL_LABELS, 0);
+startAutoLabeling;
+draw byNamedAngleSidesFull(HIJ)();
+stopAutoLabeling;
+}
+\drawCurrentPictureInMargin
+\problem[3]{C}{onstruir}{um paralelogramo igual a um triângulo dado
+\drawPolygon[bottom][polygonCDG]{DEF,CFE,ECG} e tendo um ângulo igual a um ângulo retilíneo dado \drawAngle{I}.}
+
+\begin{center}
+Faça $\drawUnitLine{DE} = \drawUnitLine{EG}$ \byref{prop:I.X}\\
+Trace \drawUnitLine{CE}.
+
+Faça $\drawAngle{E} = \drawAngle{I}$ \byref{prop:I.XXIII}\\
+\vspace{0.25cm}
+Trace $\left\{
+	\begin{aligned}
+		\drawUnitLine{AD} &\parallel \drawUnitLine{BE}\\
+		\drawUnitLine{AC} &\parallel \drawUnitLine{DE}
+	\end{aligned}
+	\right\}$ \byref{prop:I.XXXI}
+\vspace{0.25cm}
+
+$\drawPolygon[bottom][polygonABED]{ABFD,DEF}
+= \mbox{ o dobro de }
+\drawPolygon[bottom][polygonCED]{DEF,CFE}$ \byref{prop:I.XLI}\\
+mas $\polygonCED =
+\drawPolygon[bottom][polygonDCG]{ECG}$ \byref{prop:I.XXXVIII}
+
+$\therefore \polygonABED = \polygonCDG$.
+\end{center}
+
+\qed
+
+\starttheorem{Prop XLIII. Teor.}\bylabel{prop:I.XLIII}
+\defineNewPicture[1/2]{
+pair A, B, C, D, E, F, G, H, I, d[];
+path q[];
+d1 := (5/2u, 0);
+d2 := (-u, -3u);
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+E := 2/5[A, D];
+q1 := (E shifted d1) -- (E shifted -d1);
+q2 := (E shifted d2) -- (E shifted -d2);
+F := q1 intersectionpoint (A--C);
+G := q1 intersectionpoint (B--D);
+H := q2 intersectionpoint (A--B);
+I := q2 intersectionpoint (C--D);
+draw byPolygon(A,E,H)(byyellow);
+draw byPolygon(A,E,F)(byyellow);
+draw byPolygon(H,B,G,E)(byblue);
+draw byPolygon(F,C,I,E)(byblack);
+draw byPolygon(I,D,E)(byred);
+draw byPolygon(G,D,E)(byred);
+draw byLabelsOnPolygon(C, F, A, H, B, G, D, I)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, E, H)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+}
+\drawCurrentPictureInMargin
+\problem{O}{s}{complementos
+\drawPolygon[bottom][polygonHBGE]{HBGE}
+e
+\drawPolygon[bottom][polygonFCIE]{FCIE}
+dos paralelogramos que estão em torno da diagonal de um paralelogramo são iguais.}
+
+\begin{center}
+$\drawPolygon[bottom][polygonADC]{AEF,FCIE,IDE} = \drawPolygon[bottom][polygonABD]{AEH,HBGE,GDE}$ \byref{prop:I.XXXIV}\\
+e $\drawPolygon[bottom][polygonAEFpIDE]{AEF,IDE} = \drawPolygon[bottom][polygonAEHpGDE]{AEH,GDE}$ \byref{prop:I.XXXIV}
+
+$\therefore \polygonFCIE = \polygonHBGE$ \byref{ax:I.III}.
+\end{center}
+
+\qed
+
+\startproblem{Prop XLIV. Prob.}\bylabel{prop:I.XLIV}
+\defineNewPicture{
+% textLabels := true;
+% textLabelScaleFactor := 7/10;
+pair A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, d[];
+path q[];
+d1 := (3u, 0);
+d2 := (-3/2u, -3u);
+d3 := (3/2u, 5/2u);
+d4 := -d2 +1/2d1;
+A := (0, 0);
+B := A shifted d1;
+C := A shifted d2;
+D := C shifted d1;
+E := 2/5[C, B];
+q1 := (E shifted d1) -- (E shifted -d1);
+q2 := (E shifted d2) -- (E shifted -d2);
+F := q1 intersectionpoint (A--C);
+G := q1 intersectionpoint (B--D);
+H := q2 intersectionpoint (A--B);
+I := q2 intersectionpoint (C--D);
+J := A shifted d3;
+K := J shifted (2(xpart(A)-xpart(H)), 0);
+L := (xpart(1/3[J, K]), ypart(F)-ypart(A)+ypart(J));
+M := A shifted d4;
+N := F shifted d4;
+O := E shifted d4;
+draw byPolygon(J,K,L)(byred);
+draw byPolygon(A,H,E,F)(byyellow);
+draw byPolygon(E,G,D,I)(byblue);
+byAngleDefine(A, F, E, byblue, SOLID_SECTOR);
+byAngleDefine(F, E, I, byred, SOLID_SECTOR);
+byAngleDefine(E, I, D, byblack, SOLID_SECTOR);
+byAngleDefine(M, N, O, byyellow, SOLID_SECTOR);
+setAttribute("angle", "Standalone", "MNO", 1);
+draw byNamedAngleResized();
+draw byLine(B, E, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(E, C, byblack, SOLID_LINE, THIN_WIDTH);
+byLineDefine(A, F, byred, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(F, C, byblack, SOLID_LINE, THIN_WIDTH);
+draw byLine(H, E, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, G, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, H, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(H, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(F, E, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(E, G, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, D, byyellow, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(FE,EG,BG,HB,AH,AF,FC,CD);
+draw byLabelsOnPolygon(K, J, L)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, A, H, B, G, D, I, C)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, E, H)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 0);
+startAutoLabeling;
+draw byNamedAngleSidesFull(MNO)();
+stopAutoLabeling;
+}
+\drawCurrentPictureInMargin
+\problem[4]{A}{uma}{linha reta dada (\drawUnitLine{EG}) aplicar um paralelogramo igual a um triângulo dado (\drawPolygon[middle][polygonJKL]{JKL}), e tendo um ângulo igual a um ângulo retilíneo dado (\drawAngle{N}).}
+
+\begin{center}
+Faça $\drawPolygon[middle][polygonAHEF]{AHEF} = \polygonJKL$ com $\drawAngle{F} = \drawAngle{N}$ \byref{prop:I.XLII}\\
+e tendo um dos seus lados \drawUnitLine{FE} adjacente com e em continuação de \drawUnitLine{EG}.
+
+Prolongue \drawUnitLine{AH} até que encontre $\drawUnitLine{BG} \parallel \drawUnitLine{HE}$\\
+trace \drawUnitLine{BE} prolongue-a até que encontre \drawUnitLine{AF} continuada;\\
+trace $\drawUnitLine{CD} \parallel \drawUnitLine{FG}$ encontrando \drawUnitLine{BG} prolongada e prolongue \drawUnitLine{HE}.
+
+$\polygonAHEF = \drawPolygon[middle][polygonEGDI]{EGDI}$ \byref{prop:I.XLIII}\\
+mas $\polygonAHEF = \polygonJKL$ \byref{\constref}
+
+$\therefore \polygonEGDI = \polygonJKL$;
+
+e $\drawAngle{F} = \drawAngle{E} =\drawAngle{I} = \drawAngle{N}$ \byref{prop:I.XXIX,\constref}. % improvement: proposition 19 in the original seems to be a typo
+\end{center}
+
+\qed
+
+\startproblem{Prop XLV. Prob.}\bylabel{prop:I.XLV}
+\defineNewPicture{
+pair A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, d[];
+numeric a, h[], b[], s[];
+a := 15;
+A := (0, 0);
+B := A shifted (0, 2u);
+C := A shifted (4/3u, u);
+D := A shifted (2u, -3/2u);
+E := A shifted (-6/5u, -u);
+b1 := arclength(B--C);
+h1 := distanceToLine(A, B--C);
+s1 := (b1 * h1)/2;
+b2 := arclength(C--D);
+h2 := distanceToLine(A, C--D);
+s2 := (b2 * h2)/2;
+b3 := arclength(D--E);
+h3 := distanceToLine(A, D--E);
+s3 := (b3 * h3)/2;
+d1 := (0, ypart(D)-u);
+d2 := (0, -b3/2) rotated -a;
+d3 := (h3*(1/cosd(a)), 0);
+d6 := (u, 0);
+F := (-u, 0) shifted d1;
+G := F shifted d3;
+H := F shifted d2;
+I := G shifted d2;
+d4 := (2*(s2/b3)*(1/cosd(a)), 0);
+J := G shifted d4;
+K := J shifted d2;
+d5 := (2*(s1/b3)*(1/cosd(a)), 0);
+L := J shifted d5;
+M := L shifted d2;
+N := L shifted d6;
+O := M shifted d6;
+P := K shifted d6;
+draw byPolygon(A,B,C)(byred);
+draw byPolygon(A,C,D)(byyellow);
+draw byPolygon(A,D,E)(byblue);
+byLineDefine(A, C, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AC,AD);
+draw byPolygon(F,G,I,H)(byblue);
+draw byPolygon(G,J,K,I)(byyellow);
+draw byPolygon(J,L,M,K)(byred);
+byAngleDefine(G, I, H, byyellow, SOLID_SECTOR);
+byAngleDefine(J, K, I, byblack, SOLID_SECTOR);
+byAngleDefine(L, M, K, byblue, SOLID_SECTOR);
+byAngleDefine(N, O, P, byred, SOLID_SECTOR);
+setAttribute("angle", "Standalone", "NOP", 1);
+draw byNamedAngleResized();
+draw byLine(G, I, byred, SOLID_LINE, REGULAR_WIDTH);
+draw byLine(J, K, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byLabelsOnPolygon(A, B, C, D, E)(ALL_LABELS, 0);
+draw byLabelsOnPolygon(F, G, J, L, M, K, I, H)(ALL_LABELS, 0);
+startAutoLabeling;
+draw byNamedAngleSidesFull(NOP)();
+stopAutoLabeling;
+}
+\drawCurrentPictureInMargin
+\problem[2]{C}{onstruir}{um paralelogramo igual a uma figura retilínea dada (\drawPolygon[middle][polygonABCDE]{ABC,ACD,ADE}) e tendo um ângulo igual a um ângulo retilíneo dado (\drawAngle{O}).}
+
+\begin{center}
+Trace \drawUnitLine{AD} e \drawUnitLine{AC} dividindo a figura retilínea em triângulos.
+
+Construa $\drawPolygon{FGIH} = \drawPolygon{ADE}$\\
+tendo $\drawAngle{I} = \drawAngle{O}$ \byref{prop:I.XLII}
+
+a \drawUnitLine{GI} aplique $\drawPolygon{GJKI} = \drawPolygon{ACD}$\\
+tendo $\drawAngle{K} = \drawAngle{O}$ \byref{prop:I.XLIV}
+
+a \drawUnitLine{JK} aplique $\drawPolygon{JLMK} = \drawPolygon{ABC}$\\
+tendo $\drawAngle{M} = \drawAngle{O}$ \byref{prop:I.XLIV}
+
+$\therefore \drawPolygon[middle][polygonFLMH]{FGIH,GJKI,JLMK} = \polygonABCDE$
+
+e \polygonFLMH é um paralelogramo. \byref{prop:I.XXIX,prop:I.XIV,prop:I.XXX}\\
+tendo $\drawAngle{M} = \drawAngle{O}$.
+\end{center}
+
+\qed
+
+\startproblem{Prop XLVI. Prob.}\bylabel{prop:I.XLVI}
+\defineNewPicture{
+pair A, B, C, D;
+numeric d;
+d := 7/2u;
+A := (0, 0);
+B := A shifted (d, 0);
+C := A shifted (0, -d);
+D := A shifted (d, -d);
+byAngleDefine(B, A, C, byblack, SOLID_SECTOR);
+byAngleDefine(D, B, A, byblue, SOLID_SECTOR);
+byAngleDefine(C, D, B, byred, SOLID_SECTOR);
+byAngleDefine(A, C, D, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+byLineDefine(A, B, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(D, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AB,BD,DC,CA);
+draw byLabelsOnPolygon(A, B, D, C)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{obre}{uma linha reta dada (\drawUnitLine{DC}) construir um quadrado.}
+
+\begin{center}
+Trace $\drawUnitLine{CA} \perp \mbox{ e } = \drawUnitLine{DC}$ \byref{prop:I.XI,prop:I.III}
+
+Trace $\drawUnitLine{AB} \parallel \drawUnitLine{DC}$,\\
+e encontrando \drawUnitLine{BD} traçada $\parallel \drawUnitLine{CA}$.
+
+Em
+\drawFromCurrentPicture[bottom][polygonABDC]{
+startTempAngleScale(angleScale*3/4);
+draw byNamedAngle(A,B,C,D);
+draw byNamedLineSeq(0)(AB,BD,DC,CA);
+draw byLabelsOnPolygon(A, B, D, C)(ALL_LABELS, 0);
+stopTempAngleScale;
+}
+$\drawUnitLine{CA} = \drawUnitLine{DC}$ \byref{\constref}\\
+$\drawAngle{C} = \mbox{um ângulo reto}$ \byref{\constref}
+
+$\therefore \drawAngle{D} = \drawAngle{C} = \mbox{um ângulo reto}$ \byref{prop:I.XXIX},\\
+e~os~restantes lados e~ângulos devem ser iguais \byref{prop:I.XXXIV}.
+
+E $\therefore \polygonABDC$ é um quadrado \byref{def:I.XXX}. % improvement: in the original definition 27 was wrongly referenced
+\end{center}
+
+\qed
+
+\starttheorem{Prop XLVII. Teor.}\bylabel{prop:I.XLVII}
+\defineNewPicture{
+% textLabels := true;
+% textLabelScaleFactor := 7/10;
+pair A, B, C, D, E, F, G, H, I, J, K, L, M, d[];
+%byPointLabelDefine(A, "α");
+%byPointLabelDefine(B, "β");
+%byPointLabelDefine(C, "γ");
+%byPointLabelDefine(D, "δ");
+%byPointLabelDefine(E, "ε");
+%byPointLabelDefine(F, "ζ");
+%byPointLabelDefine(G, "η");
+%byPointLabelDefine(H, "θ");
+%byPointLabelDefine(I, "ι");
+%byPointLabelDefine(J, "κ");
+%byPointLabelDefine(K, "λ");
+%byPointLabelDefine(L, "μ");
+%byPointLabelDefine(M, "ν");
+A := (0, 0);
+B := A shifted (-7/10u, -8/7u);
+C = whatever[A, A shifted ((A-B) rotated 90)] = whatever[B, B shifted dir(0)];
+d1 := (B-A) rotated -90;
+D := A shifted d1;
+E := B shifted d1;
+d2 := (A-C) rotated -90;
+F := C shifted d2;
+G := A shifted d2;
+d3 := (C-B) rotated -90;
+H := B shifted d3;
+I := C shifted d3;
+J = whatever[A, A shifted dir(90)];
+J = whatever[B, C];
+K = whatever[A, A shifted dir(90)];
+K = whatever[H, I];
+L = whatever[B, F];
+L = whatever[A, C];
+M = whatever[A, I];
+M = whatever[B, C];
+draw byPolygon(A,B,E,D)(byblack);
+draw byPolygon(L,A,G,F)(byred);
+draw byPolygon(C,L,F)(byred);
+draw byPolygon(J,M,I,K)(byblue);
+draw byPolygon (M,C,I)(byblue);
+draw byPolygon(B,J,K,H)(byyellow);
+byAngleDefine(F, C, A, byyellow, SOLID_SECTOR);
+byAngleDefine(B, C, I, byyellow, SOLID_SECTOR);
+byAngleDefine(A, C, B, byblack, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLineFull(A, K, byblack, 1, 0)(I, I, 1, 1, -1);
+draw byLineFull(B, F, byblack, 0, 0)(G, G, 1, 1, -1);
+draw byLineFull(A, I, byblack, 0, 0)(K, K, 1, 1, 1);
+byLineDefine(C, F, byblue, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(C, I, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(CF,CI);
+byLineDefine(A, B, byyellow, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(C, A, byblue, SOLID_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(1)(AB,BC,CA);
+byLineDefine.CAb(C, A, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (M, M, 1, 0, -1) (CAb);
+byLineDefine.AMb(A, M, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (C, C, 0, 1, -1) (AMb);
+byLineDefine.BCb(B, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (L, L, 0, 1, -1) (BCb);
+byLineDefine.BLb(L, B, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineStylize (C, C, 1, 0, -1) (BLb);
+draw byLabelsOnPolygon(B, E, D, A, G, F, C, I, K, H)(ALL_LABELS, -1);
+draw byLabelsOnPolygon(A, J, C)(OMIT_FIRST_LABEL+OMIT_LAST_LABEL, 1);
+}
+\drawCurrentPictureInMargin
+ 
+\problem[4]{E}{m}{um triângulo retângulo \drawLine[bottom][triangleABC]{CA,BC,AB} o quadrado sobre a hipotenusa \drawUnitLine{BC} é igual à soma dos quadrados dos lados (\drawUnitLine{CA} e \drawUnitLine{AB}).}
+
+\begin{center}
+Sobre \drawUnitLine{BC}, \drawUnitLine{CA}, \drawUnitLine{AB} descreva quadrados, \byref{prop:I.XLVI}
+
+Trace $\drawUnitLine{AK} \parallel \drawUnitLine{CI}$ \byref{prop:I.XXXI}\\
+também trace \drawUnitLine{BF} e \drawUnitLine{AI}.\\
+$\drawAngle{BCI} = \drawAngle{FCA}$.
+
+A cada um adicione \drawAngle{ACB} $\therefore \drawAngle{ACI} = \drawAngle{FCB}$,\\
+$\drawUnitLine{BC} = \drawUnitLine{CI}$ e $\drawUnitLine{CA} = \drawUnitLine{CF}$;
+
+$\therefore
+\drawFromCurrentPicture[middle][polygonAFC]{
+draw byNamedPolygon(MCI);
+draw byNamedAngle(ACB);
+draw byNamedLine(CAb,AMb);
+draw byLabelsOnPolygon(I,A,C)(OMIT_LABELS_AT_STRAIGHT_ANGLES, -1);
+}
+=
+\drawFromCurrentPicture[middle][polygonBLC]{
+draw byNamedPolygon(CLF);
+draw byNamedAngle(ACB);
+draw byNamedLine(BCb,BLb);
+draw byLabelsOnPolygon(B,F,C)(OMIT_LABELS_AT_STRAIGHT_ANGLES, -1);
+}
+$.
+
+Novamente, $\because \drawUnitLine{AB} \parallel \drawUnitLine{CF}$\\ %because
+$\drawPolygon[middle][polygonACFG]{LAGF,CLF} = \mbox{ o dobro de } \polygonBLC$,\\
+e $\drawPolygon[middle][polygonJMCK]{JMIK,MCI} = \mbox{ o dobro de } \polygonAFC$;
+
+$\therefore \polygonACFG = \polygonJMCK$.
+
+Da mesma maneira pode-se mostrar que $\drawPolygon[middle][polygonABED]{ABED} = \drawPolygon[middle][polygonBJKH]{BJKH}$;
+
+donde $\drawPolygon[middle][polygonABEDpACFG]{ABED,LAGF,CLF} = \drawPolygon[middle][polygonBCIH]{JMIK,MCI,BJKH}$.
+
+\end{center}
+
+\qed
+
+\starttheorem{Prop XLVIII. Teor.}\bylabel{prop:I.XLVIII}
+\defineNewPicture{
+pair A, B, C, D;
+numeric d;
+d := 7/4u;
+A := (0, 0);
+B := A shifted (0, 4u);
+C := A shifted (d, 0);
+D := A shifted (-d, 0);
+byAngleDefine(B, A, C, byred, SOLID_SECTOR);
+byAngleDefine(D, A, B, byyellow, SOLID_SECTOR);
+draw byNamedAngleResized();
+draw byLine(A, B, byblue, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, C, byblack, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(A, D, byblack, DASHED_LINE, REGULAR_WIDTH);
+byLineDefine(B, C, byred, SOLID_LINE, REGULAR_WIDTH);
+byLineDefine(B, D, byred, DASHED_LINE, REGULAR_WIDTH);
+draw byNamedLineSeq(0)(AC,AD,BD,BC);
+draw byLabelsOnPolygon(D, B, C, A)(ALL_LABELS, 0);
+}
+\drawCurrentPictureInMargin
+\problem{S}{e}{o quadrado de um lado (\drawUnitLine{BC}) de um triângulo for igual aos quadrados dos outros dois lados (\drawUnitLine{AB} e \drawUnitLine{AC}), o ângulo (\drawAngle{BAC}) subtendido por aquele lado é um ângulo reto.} % improvement: DAB sould be BAC https://github.com/jemmybutton/byrne-euclid/issues/31#issuecomment-350511743
+
+\begin{center}
+Trace $\drawUnitLine{AD} \perp \drawUnitLine{AB}$ e $= \drawUnitLine{AC}$ \byref{prop:I.XI,prop:I.III}\\
+e trace \drawUnitLine{BD} também.
+
+Já que $\drawUnitLine{AD} = \drawUnitLine{AC}$ \byref{\constref}\\
+$\drawUnitLine{AD}^2 = \drawUnitLine{AC}^2$;
+
+$\therefore \drawUnitLine{AD}^2 + \drawUnitLine{AB}^2 = \drawUnitLine{AC}^2 + \drawUnitLine{AB}^2$
+
+mas $\drawUnitLine{AD}^2 + \drawUnitLine{AB}^2 = \drawUnitLine{BD}^2$ \byref{prop:I.XLVII},\\
+e $\drawUnitLine{AC}^2 + \drawUnitLine{AB}^2 = \drawUnitLine{BC}^2$ \byref{\hypref}
+
+$\therefore \drawUnitLine{BD}^2 = \drawUnitLine{BC}^2$,
+
+$\therefore \drawUnitLine{BD} = \drawUnitLine{BC}$;
+
+e $\therefore \drawAngle{DAB} = \drawAngle{BAC}$ \byref{prop:I.VIII},
+
+consequentemente \drawAngle{BAC} é um ângulo reto.
+\end{center}
+
+\qed
